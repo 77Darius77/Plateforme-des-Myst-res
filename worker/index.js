@@ -7,6 +7,7 @@
 import { handleContact } from './contact.js';
 import { handleRapport } from './rapport.js';
 import { SECURITY_HEADERS } from './security-headers.js';
+import { estEditionInterne, servirAccueil } from './accueil-fetes.js';
 
 function withSecurityHeaders(response) {
   const res = new Response(response.body, response);
@@ -20,6 +21,13 @@ export default {
 
     if (pathname === '/api/contact')         return withSecurityHeaders(await handleContact(request, env));
     if (pathname === '/api/generer-rapport') return withSecurityHeaders(await handleRapport(request, env));
+
+    if (estEditionInterne(pathname)) {
+      return withSecurityHeaders(new Response(null, { status: 404 }));
+    }
+    if (pathname === '/' && (request.method === 'GET' || request.method === 'HEAD')) {
+      return withSecurityHeaders(await servirAccueil(request, env.ASSETS));
+    }
 
     const asset = await env.ASSETS.fetch(request);
 

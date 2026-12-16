@@ -27,3 +27,6 @@ jobs:
 
       - name: Check for broken internal links
         run: node scripts/check-links.mjs
+
+      - name: Check seasonal homepage switch
+        run: node --test scripts/test-accueil-fetes.mjs

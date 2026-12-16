@@ -1,6 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import AtlasAccueil from '../components/AtlasAccueil.astro';
+import AccueilFetes from '../components/AccueilFetes.astro';
+
+interface Props { edition?: 'fetes'; apercu?: boolean }
+const fetes = Astro.props.edition === 'fetes';
+const apercu = Astro.props.apercu === true;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -13,13 +18,16 @@ const jsonLd = {
 ---
 
 <Layout
-  title="Plateforme des Mystères — Sagesses Ésotériques"
+  title={apercu ? "Les Nuits de décembre — Aperçu des fêtes" : "Plateforme des Mystères — Sagesses Ésotériques"}
   description="Explorez les sagesses ancestrales : numérologie cabalistique, tarologie, astrologie et oracles. Chemin de vie, ticún, 22 archétypes. Sans pub, sans tracking."
   keywords="numérologie, cabalistique, tarologie, astrologie, oracles, ésotérisme, chemin de vie, ticún, Raúl Durán, archétypes, kabbale, Belline, Gé, runes, Yi King"
   canonicalPath=""
+  noIndex={apercu}
+  mainClass={fetes ? "accueil-fetes" : undefined}
   jsonLd={jsonLd}
 >
 
+{fetes ? <AccueilFetes path={apercu ? Astro.url.pathname : '/'} /> : <>
 <!-- ═══════════ HERO ═══════════ -->
 <section id="hero-landing">
   <div class="hero-badge">◈ Sagesses Ésotériques · Gratuit · Sans tracking</div>
@@ -40,6 +48,7 @@ const jsonLd = {
 </section>
 
 <AtlasAccueil />
+</>}
 
 <!-- ═══════════ TIRAGE DU JOUR ═══════════ -->
 <section id="tirage-jour">

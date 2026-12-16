@@ -1,0 +1,91 @@
+<div class="fetes-paillettes" data-fetes-paillettes aria-hidden="true"></div>
+
+<style>
+  @media (prefers-reduced-motion: reduce) {
+    .fetes-paillettes { display: none; }
+  }
+  .fetes-paillettes {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .fetes-paillettes :global(.fetes-paillette) {
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    width: var(--taille);
+    height: var(--taille);
+    color: var(--teinte);
+    background: currentColor;
+    border-radius: 50%;
+    box-shadow: 0 0 7px currentColor;
+    animation: poussiere-fetes var(--duree) ease-out both;
+  }
+  .fetes-paillettes :global(.fetes-eclat) {
+    background: none;
+    box-shadow: none;
+  }
+  .fetes-paillettes :global(.fetes-eclat)::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: currentColor;
+    clip-path: polygon(50% 0, 59% 40%, 100% 50%, 59% 60%, 50% 100%, 41% 60%, 0 50%, 41% 40%);
+  }
+  @keyframes poussiere-fetes {
+    0% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--angle)) scale(.45); }
+    18% { opacity: .92; }
+    100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) rotate(calc(var(--angle) + 50deg)) scale(.14); }
+  }
+</style>
+
+<script>
+  const couche = document.querySelector<HTMLElement>('[data-fetes-paillettes]');
+  if (couche) {
+    const mouvement = matchMedia('(prefers-reduced-motion: no-preference)');
+    const teintes = ['#ffe4a7', '#ffbcdf', '#d7bcff', '#fff4d6'];
+    const hasard = (min: number, max: number) => min + Math.random() * (max - min);
+    const vider = () => couche.replaceChildren();
+    let dernierInstant = -Infinity;
+    let dernierX = -100;
+    let dernierY = -100;
+
+    function semer(event: PointerEvent) {
+      if (event.pointerType !== 'mouse' || !couche || document.hidden) return;
+      if (event.timeStamp - dernierInstant < 26 || Math.hypot(event.clientX - dernierX, event.clientY - dernierY) < 7) return;
+      dernierInstant = event.timeStamp;
+      dernierX = event.clientX;
+      dernierY = event.clientY;
+
+      for (let i = 0; i < 2; i++) {
+        if (couche.childElementCount >= 48) couche.firstElementChild?.remove();
+        const grain = document.createElement('span');
+        const etoile = i === 0 && Math.random() < .65;
+        grain.className = etoile ? 'fetes-paillette fetes-eclat' : 'fetes-paillette';
+        grain.style.setProperty('--x', `${dernierX + hasard(-8, 8)}px`);
+        grain.style.setProperty('--y', `${dernierY + hasard(-7, 7)}px`);
+        grain.style.setProperty('--dx', `${hasard(-21, 21)}px`);
+        grain.style.setProperty('--dy', `${hasard(12, 29)}px`);
+        grain.style.setProperty('--taille', `${etoile ? hasard(8, 15) : hasard(2.5, 4.5)}px`);
+        grain.style.setProperty('--angle', `${hasard(-37, 37)}deg`);
+        grain.style.setProperty('--duree', `${hasard(420, 670)}ms`);
+        grain.style.setProperty('--teinte', teintes[Math.floor(Math.random() * teintes.length)]);
+        grain.addEventListener('animationend', () => grain.remove(), { once: true });
+        couche.append(grain);
+      }
+    }
+
+    function appliquerPreference() {
+      window.removeEventListener('pointermove', semer);
+      if (mouvement.matches) window.addEventListener('pointermove', semer, { passive: true });
+      else vider();
+    }
+
+    mouvement.addEventListener('change', appliquerPreference);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) vider(); });
+    appliquerPreference();
+  }
+</script>

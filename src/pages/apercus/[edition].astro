@@ -1,0 +1,10 @@
+---
+import Accueil from '../index.astro';
+
+export function getStaticPaths() {
+  return process.env.APERCU_ACCUEIL_FETES === '1'
+    ? [{ params: { edition: 'fetes' } }]
+    : [];
+}
+---
+<Accueil edition="fetes" apercu />

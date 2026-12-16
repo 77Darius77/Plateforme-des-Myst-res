@@ -19,6 +19,8 @@ interface Props {
   section?: 'numerologie' | 'tarologie' | 'astrologie' | 'oracles' | 'blog';
   breadcrumb?: Array<{ name: string; item: string }>;
   ogImage?: string;
+  noIndex?: boolean;
+  mainClass?: string;
 }
 
 const {
@@ -37,7 +39,9 @@ const {
   footerSources,
   section,
   breadcrumb,
-  ogImage
+  ogImage,
+  noIndex = false,
+  mainClass
 } = Astro.props;
 
 // CSS de composants scindé par domaine (voir docs/analyse-couverture-css.md) :
@@ -89,7 +93,7 @@ const defaultJsonLd = (!jsonLd && !noJsonLd) ? {
   <meta name="description" content={description}>
   <meta name="keywords" content={keywords}>
   <meta name="author" content="Plateforme des Mystères">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content={noIndex ? "noindex, follow" : "index, follow"}>
   <link rel="canonical" href={canonicalUrl}>
 
   <!-- Open Graph -->
@@ -178,7 +182,7 @@ const defaultJsonLd = (!jsonLd && !noJsonLd) ? {
   <Header logo={headerLogo} navLinks={headerNavLinks} currentPath={canonicalPath} />
 
   <!-- Main Content Wrapper -->
-  <main id="content">
+  <main id="content" class={mainClass}>
     <slot />
     {useBlogStyles && (
       <div style="max-width:720px;margin:0 auto 3rem;padding:0 1.5rem;text-align:center;">

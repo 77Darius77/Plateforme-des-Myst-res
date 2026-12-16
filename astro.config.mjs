@@ -11,5 +11,5 @@ export default defineConfig({
     prefetchAll: true,
     defaultStrategy: 'hover'
   },
-  integrations: [sitemap()]
+  integrations: [sitemap({ filter: (url) => !/^\/(?:apercus|editions-internes)\//.test(new URL(url).pathname) })]
 });

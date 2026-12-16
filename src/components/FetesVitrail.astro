@@ -1,0 +1,47 @@
+---
+// Illustration originale, déterministe, sans image ni police externe.
+const dots = Array.from({ length: 77 }, (_, i) => ({ x: 18 + ((i * 113 + i * i * 17) % 548), y: 12 + ((i * 219 + i * i * 31) % 501), r: i % 13 === 0 ? 2.2 : i % 4 === 0 ? 1.2 : .7, a: .26 + (i % 7) / 11 }));
+const snow = [[126,110,20],[438,79,13],[480,255,23],[105,320,13],[138,431,20],[419,425,15]];
+const strands = [[105,164],[147,191],[204,208],[268,209],[334,185],[393,155],[452,143]];
+const bough = [[120,25,-20],[166,31,-10],[461,38,165],[510,26,155]];
+---
+<svg class="fetes-vitrail" viewBox="0 0 580 525" fill="none" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="fetes-encre" cx="48%" cy="53%" r="55%"><stop stop-color="#241134"/><stop offset=".58" stop-color="#1e133e"/><stop offset="1" stop-color="#0c1027"/></radialGradient>
+    <radialGradient id="fetes-lueur"><stop offset=".38" stop-color="#7944ce" stop-opacity="0"/><stop offset=".54" stop-color="#cb67cc" stop-opacity=".42"/><stop offset=".8" stop-color="#6d48d0" stop-opacity=".12"/><stop offset="1" stop-color="#6d48d0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fetes-cuivre" x1="0%" y1="0%" x2="86%" y2="100%"><stop stop-color="#8ce8ef"/><stop offset=".43" stop-color="#aa80f0"/><stop offset=".72" stop-color="#f7a6c8"/><stop offset="1" stop-color="#ffe2a0"/></linearGradient>
+    <linearGradient id="fetes-bord" x1="40%" y1="0%" x2="70%" y2="100%"><stop stop-color="#ccabff"/><stop offset=".45" stop-color="#604490"/><stop offset=".8" stop-color="#d365a6"/><stop offset="1" stop-color="#ffe2a0"/></linearGradient>
+    <radialGradient id="fetes-etoile"><stop stop-color="#ffe8b9" stop-opacity=".8"/><stop offset="1" stop-color="#ffb775" stop-opacity="0"/></radialGradient>
+    <clipPath id="fetes-boule"><circle cx="291" cy="294" r="151"/></clipPath>
+    <g id="fetes-flocon"><path d="M0 -14V14M-12 -7L12 7M-12 7L12 -7M-3 -11L0 -8 3 -11M-3 11L0 8 3 11M-10 -3L-7 -4 -8 -8M10 -3L7 -4 8 -8M-10 3L-7 4 -8 8M10 3L7 4 8 8" stroke="currentColor" stroke-width=".85" stroke-linecap="round"/></g>
+    <g id="fetes-brindille"><path d="M0 0Q31 5 68 25M13 3Q22-2 28-10M21 6Q26 19 38 26M33 11Q46 8 58 3M45 15Q46 27 62 32M53 18Q63 16 71 13" stroke="#a5decf" stroke-width="1"/><path d="M17 4L25 -7M23 6L29 -5M24 7L35 20M31 9L41 22M34 10L48 4M39 12L54 7M43 14L55 24M48 16L60 27M49 16L64 13M57 20L69 16" stroke="#9cbdc8" stroke-width=".9"/></g>
+  </defs>
+  <ellipse cx="291" cy="290" rx="239" ry="230" fill="url(#fetes-lueur)"/>
+  <g fill="#eadfff">{dots.map(d => <circle cx={d.x} cy={d.y} r={d.r} opacity={d.a}/>)}</g>
+  <g opacity=".65">{bough.map(([x,y,a]) => <use href="#fetes-brindille" transform={`translate(${x} ${y}) rotate(${a})`}/>)}</g>
+  <path d="M14 121C118 213 218 256 335 185C391 149 471 123 568 160" stroke="url(#fetes-cuivre)" stroke-width="1" opacity=".74"/>
+  {strands.map(([x,y], i) => <g><circle cx={x} cy={y} r="13" fill="url(#fetes-etoile)" opacity=".73"/><path d={`M${x} ${y-7}v5`} stroke="#dfb9db"/><circle cx={x} cy={y} r="3.2" fill={['#ffe4a8','#f7afd8','#9cecf1'][i%3]}/></g>)}
+  <g style="color:#c5ddff" opacity=".68">{snow.map(([x,y,s]) => <use href="#fetes-flocon" transform={`translate(${x} ${y}) scale(${s/14})`}/>)}</g>
+  <path d="M291 0V112" stroke="#ffe4b0" stroke-opacity=".74"/><path d="M288 0V112" stroke="#b48edb" stroke-opacity=".44"/>
+  <circle cx="291" cy="116" r="9" stroke="#f7d6a7" stroke-width="1.4"/>
+  <rect x="267" y="123" width="48" height="27" rx="6" fill="#171229" stroke="url(#fetes-cuivre)" stroke-width="1.5"/>
+  <path d="M274 129v13m8-13v13m9-13v13m9-13v13m8-13v13" stroke="#e4b2d5" stroke-opacity=".6"/>
+  <circle cx="291" cy="294" r="152" fill="url(#fetes-encre)" stroke="url(#fetes-bord)" stroke-width="3"/>
+  <g clip-path="url(#fetes-boule)">
+    <path d="M122 425L182 333l61 39 47-25 71 22 51-57 59 99v48H113z" fill="#22234a"/>
+    <path d="M113 420l67-47 64 34 62-28 61 16 43-36 59 48v45H113z" fill="#513868" opacity=".73"/>
+    <path d="M103 427l82-29 92 25 86-29 75 11 31 43H103z" fill="#c1afd4" opacity=".21"/>
+    <path d="M138 412l39-6 31 9m117 7l32-16 56 4" stroke="#bcb9e2" opacity=".58"/>
+    <g stroke="#a5decf" stroke-opacity=".65" stroke-linecap="round"><path d="M184 409v-48m0 2l-8 16 8-3 9 3-9-16m0 9l-12 19 12-3 12 3-12-19m201 37v-64m0 3l-10 20 10-4 10 4-10-20m0 11l-14 23 14-4 14 4-14-23m22 42v-34m0 0l-9 16 9-2 10 2-10-16"/></g>
+    <path d="M139 303h305M291 147v295m-106-254l213 213m0-213L185 401" stroke="#c2a5eb" opacity=".19" stroke-dasharray="2 5"/>
+    <ellipse cx="291" cy="294" rx="167" ry="48" transform="rotate(-24 291 294)" stroke="url(#fetes-cuivre)" opacity=".57"/>
+    <ellipse cx="291" cy="294" rx="167" ry="54" transform="rotate(-24 291 294)" stroke="url(#fetes-cuivre)" opacity=".24"/>
+  </g>
+  <circle cx="291" cy="294" r="136" stroke="#c5a8e4" stroke-opacity=".28" stroke-dasharray="1.5 5"/>
+  <circle cx="291" cy="294" r="104" fill="#150d2d" fill-opacity=".91" stroke="url(#fetes-cuivre)" stroke-opacity=".64"/>
+  <path d="M291 220l3 11 11 3-11 3-3 11-3-11-11-3 11-3z" fill="#ffe6ad"/>
+  <text x="291" y="313" fill="#f8e2ee" font-family="Georgia, serif" font-size="66" text-anchor="middle" letter-spacing="1">2027</text>
+  <text x="291" y="339" fill="#e7bee4" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" letter-spacing="3.4">LES NUITS DE DÉCEMBRE</text>
+  <circle cx="408" cy="376" r="29" fill="url(#fetes-etoile)"/>
+  <path d="M408 359l2 14 14 3-14 2-2 14-3-14-14-2 14-3z" fill="#fff0be"/>
+</svg>
