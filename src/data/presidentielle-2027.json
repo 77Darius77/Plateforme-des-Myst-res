@@ -1,0 +1,1046 @@
+{
+ "maj": "2026-12-16",
+ "scrutin": {
+  "premier_tour": "18/04/2027",
+  "second_tour": "02/05/2027"
+ },
+ "candidats": [
+  {
+   "nom": "Nathalie Arthaud",
+   "slug": "nathalie-arthaud",
+   "parti": "Lutte ouvrière",
+   "naissance": "23/02/1970",
+   "bio": "Porte-parole de Lutte ouvrière depuis 2008, elle est candidate pour la quatrième fois après 2012, 2017 et 2022, toujours sous la barre des 1 %. Elle porte un programme anticapitaliste, dont un smic à 2 200 euros net.",
+   "profil": {
+    "jour": 5,
+    "mois": 2,
+    "annee": 17,
+    "chemin": 6,
+    "ticun": 10,
+    "guematrie": 24
+   },
+   "arcanes": {
+    "chemin": "Les Amoureux",
+    "ticun": "La Roue de Fortune",
+    "annee": "L'Étoile",
+    "mois": "La Papesse",
+    "jour": "L'Hiérophante"
+   },
+   "verdict": "Convergence",
+   "chemin_texte": "Le 6 des Amoureux est l'arcane du choix, de la responsabilité et du service aux autres. Quatre candidatures de suite avec la même parole anticapitaliste : chez Nathalie Arthaud, la fidélité est le moteur, et la tribune un engagement de conscience plutôt qu'une conquête.",
+   "ticun_texte": "Son ticún 10 — La Roue de Fortune — lui rappelle qu'on ne tourne jamais seul : le défi est de transformer le cri collectif en compréhension partagée, sans rester dans la solitude du porte-voix.",
+   "croisement_texte": "Son chemin de vie est exactement l'arcane du premier tour, le 6 des Amoureux (18/04/2027). La carte du scrutin est la sienne : elle incarne le choix de valeur. Mais le 6 promet l'alliance plutôt que la majorité, et le second tour — 18, La Lune — reste hors de sa portée symbolique.",
+   "pronostic": "Convergence. Profil d'éveilleuse plus que de vainqueur : elle est l'arcane même du 18 avril, mais la Lune du 2 mai ne lui parle pas. La victoire reste dans le brouillard.",
+   "meta_description": "Nathalie Arthaud : chemin de vie 6 (Les Amoureux), ticún 10 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de février donne un nombre central 2 — La Papesse : l'écoute, la patience, la ténacité de celle qui tient un savoir sans le hurler. C'est la face discrète d'une candidature qui répète la même leçon depuis douze ans.",
+   "droit_texte": "Son côté droit est un 17 — L'Étoile : le don de l'espoir et de la fidélité à une lumière lointaine. Arthaud tient un cap que rien n'ébranle, et cette étoile est sa boussole.",
+   "guematrie_texte": "La guématrie 24 correspond à Kaf-Dalet (כד), la « cruche » — le récipient qui porte l'eau. Réduite, elle donne 6, l'arcane même de son chemin de vie : la fidélité au contenu qu'elle transporte."
+  },
+  {
+   "nom": "François Asselineau",
+   "slug": "francois-asselineau",
+   "parti": "Union populaire républicaine",
+   "naissance": "14/09/1957",
+   "bio": "Président de l'UPR, souverainiste, il prône la sortie de l'Union européenne, de l'Otan et de l'euro ainsi que le référendum d'initiative citoyenne. Il avait recueilli moins de 1 % des voix en 2017.",
+   "profil": {
+    "jour": 14,
+    "mois": 9,
+    "annee": 22,
+    "chemin": 9,
+    "ticun": 1,
+    "guematrie": 36
+   },
+   "arcanes": {
+    "chemin": "L'Ermite",
+    "ticun": "Le Bateleur",
+    "annee": "Le Joker",
+    "mois": "L'Ermite",
+    "jour": "Tempérance"
+   },
+   "verdict": "Épreuve",
+   "chemin_texte": "L'Ermite : la vérité lente, tenue à l'écart des modes médiatiques. Le souverainisme d'Asselineau est une longue marche solitaire, celle d'un magistère qui préfère avoir raison seul qu'être suivi à tout prix.",
+   "ticun_texte": "Le ticún 1 — Le Bateleur — lui demande d'oser l'outil et le commencement : sortir du commentaire d'un monde qu'il analyse depuis vingt ans pour prendre l'initiative.",
+   "croisement_texte": "Aucun de ses nombres ne rejoint les quatre arcanes du scrutin (4 L'Empereur, 6 Les Amoureux, 11 La Force, 18 La Lune). Sa route d'Ermite ne croise pas le 6 de l'alliance ni la Lune du second tour.",
+   "pronostic": "Épreuve. La structure solitaire du 9 ne convertit pas l'électorat qui doit choisir entre des récits d'union.",
+   "meta_description": "François Asselineau : chemin de vie 9 (L'Ermite), ticún 1 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de septembre donne un nombre central 9 — L'Ermite : l'étude, le retrait, la vérité que l'on porte seul. Asselineau est un 9 de la démonstration patiente.",
+   "droit_texte": "Son côté droit est un 22 — Le Joker : toutes les possibilités, le libre arbitre. C'est le don de celui qui peut tout reconstruire sur des fondations souveraines — et le risque de la dispersion.",
+   "guematrie_texte": "La guématrie 36 correspond aux Lamed-Vav, les 36 justes de la tradition juive, et se réduit à 9. Asselineau se vit en veilleur solitaire : le nombre dit la fidélité à une vérité tenue à l'écart des modes."
+  },
+  {
+   "nom": "Gabriel Attal",
+   "slug": "gabriel-attal",
+   "parti": "Renaissance",
+   "naissance": "16/03/1989",
+   "bio": "Ancien Premier ministre d'Emmanuel Macron de janvier à septembre 2024, il préside le groupe Ensemble pour la République à l'Assemblée nationale et le parti Renaissance. Il concourt pour la première fois à la présidentielle.",
+   "profil": {
+    "jour": 16,
+    "mois": 3,
+    "annee": 9,
+    "chemin": 10,
+    "ticun": 4,
+    "guematrie": 37
+   },
+   "arcanes": {
+    "chemin": "La Roue de Fortune",
+    "ticun": "L'Empereur",
+    "annee": "L'Ermite",
+    "mois": "L'Impératrice",
+    "jour": "La Maison-Dieu"
+   },
+   "verdict": "Passage",
+   "chemin_texte": "La Roue de Fortune (10) : la carrière qui monte, tourne et revient. Précocité, Matignon, dissolution, retour — le destin d'Attal est fait de rotations plus que de lignes droites.",
+   "ticun_texte": "Son ticún 4 — L'Empereur — est son vrai examen : incarner l'ordre et la solidité sans étouffer le choix et l'initiative.",
+   "croisement_texte": "Le 4 de son ticún est la carte même du mois d'avril (L'Empereur) et celle que le second tour, 18 La Lune, vient déchiffrer. Le défi d'Attal est inscrit dans le calendrier : tenir la structure sans perdre le cœur.",
+   "pronostic": "Passage. Ses nombres le placent à la porte du scrutin — le 6 du premier tour (son centre 3 le complète) — mais la Force 11, qui gouverne l'année 2027, lui manque au chemin de vie.",
+   "meta_description": "Gabriel Attal : chemin de vie 10 (La Roue de Fortune), ticún 4 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de mars donne un nombre central 3 — L'Impératrice : la créativité, la communication, la fécondité du lien. Il se lit dans son goût de la parole rapide et des projets portés à bout de bras.",
+   "droit_texte": "Son côté droit est un 9 — L'Ermite : le don de l'analyse et de la distance intérieure. Derrière l'agitation du pouvoir, il y a une capacité de retrait et de calcul.",
+   "guematrie_texte": "La guématrie 37 se réduit à 1 — Le Bateleur. L'outil et l'initiative : le nombre de celui qui commence tôt et doit apprendre à durer."
+  },
+  {
+   "nom": "Delphine Batho",
+   "slug": "delphine-batho",
+   "parti": "Génération écologie",
+   "naissance": "23/03/1973",
+   "bio": "Ancienne ministre de l'Écologie, députée des Deux-Sèvres, elle porte désormais une « écologie de gouvernement » après avoir défendu l'idée de décroissance.",
+   "profil": {
+    "jour": 5,
+    "mois": 3,
+    "annee": 20,
+    "chemin": 10,
+    "ticun": 12,
+    "guematrie": 28
+   },
+   "arcanes": {
+    "chemin": "La Roue de Fortune",
+    "ticun": "Le Pendu",
+    "annee": "Le Jugement",
+    "mois": "L'Impératrice",
+    "jour": "L'Hiérophante"
+   },
+   "verdict": "Épreuve",
+   "chemin_texte": "La Roue de Fortune : traverser les retournements. Ministre passée du pouvoir à la dissidence, Batho incarne les révolutions douces que le 10 impose à ceux qui restent debout.",
+   "ticun_texte": "Son ticún 12 — Le Pendu — est sa signature : la décroissance est une vision à l'envers, un sacrifice volontaire pour renverser le regard. Le défi est de ne pas s'y épuiser.",
+   "croisement_texte": "Ses nombres (10, 12, 3, 20) ne rencontrent pas les arcanes du scrutin 2027 (4, 6, 11, 18). Sa perspective inversée n'accroche ni l'Empereur d'avril ni la Lune de mai.",
+   "pronostic": "Épreuve. Conscience d'une écologie de rupture, pas la forme que demande le scrutin : l'année 11 réclame de la Force, pas du renversement.",
+   "meta_description": "Delphine Batho : chemin de vie 10 (La Roue de Fortune), ticún 12 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de mars lui donne un nombre central 3 — L'Impératrice : la parole créatrice et le souci de faire vivre des idées. C'est la même source qui inspire son écologie politique.",
+   "droit_texte": "Son côté droit est un 20 — Le Jugement : le don de la reconnaissance — et sa question : que vaut un engagement au-delà des titres et des postes ?",
+   "guematrie_texte": "La guématrie 28 correspond à Koah (כח), « la force », et se réduit à 1. La force discrète d'une conviction qui a survécu au pouvoir perdu."
+  },
+  {
+   "nom": "Olivier Becht",
+   "slug": "olivier-becht",
+   "parti": "Centre",
+   "naissance": "28/04/1976",
+   "bio": "Député du Haut-Rhin depuis 2017, ancien ministre du Commerce extérieur, il se présente comme candidat d'« extrême centre » et propose notamment un « CDI universel ».",
+   "profil": {
+    "jour": 10,
+    "mois": 4,
+    "annee": 5,
+    "chemin": 19,
+    "ticun": 1,
+    "guematrie": 37
+   },
+   "arcanes": {
+    "chemin": "Le Soleil",
+    "ticun": "Le Bateleur",
+    "annee": "L'Hiérophante",
+    "mois": "L'Empereur",
+    "jour": "La Roue de Fortune"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "Le Soleil (19) : rayonnement, exemplarité, envie de montrer. Sa candidature d'« extrême centre » veut éclairer le centre politique, quitte à éblouir plus qu'à convaincre.",
+   "ticun_texte": "Le ticún 1 — Le Bateleur — l'appelle à devenir initiateur : son défi est de passer du poste de ministre à la création politique pure.",
+   "croisement_texte": "Son nombre central est 4 — L'Empereur, la carte du mois d'avril. Le candidat du centre est littéralement accordé au nombre du calendrier ; le 11 de l'année reste sa limite.",
+   "pronostic": "Résonance. Accordé au mois du scrutin par son centre 4, il manque de la Force 11 et de la Lune 18 pour l'horizon du second tour.",
+   "meta_description": "Olivier Becht : chemin de vie 19 (Le Soleil), ticún 1 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'avril donne un nombre central 4 — L'Empereur : l'ordre, la structure, la tenue institutionnelle. Son « extrême centre » est littéralement inscrit dans son mois de naissance.",
+   "droit_texte": "Son côté droit est un 5 — L'Hiérophante : le don de la parole qui transmet, du savoir qui relie. L'ancien ministre du Commerce extérieur écoute et négocie avant de trancher.",
+   "guematrie_texte": "La guématrie 37 se réduit à 1 — Le Bateleur : l'outil et le commencement. Le nombre de celui qui apprend le pouvoir par les dossiers."
+  },
+  {
+   "nom": "Augustin Billetdoux",
+   "slug": "augustin-billetdoux",
+   "parti": "Divers",
+   "naissance": null,
+   "bio": "Romancier, dramaturge et cadre dans une ONG, il défend un « capitalisme de service public » et une candidature de gauche sans étiquette, déclarée en septembre 2025.",
+   "verdict": "Non calculable",
+   "note": "Date de naissance non publique à ce jour."
+  },
+  {
+   "nom": "Juan Branco",
+   "slug": "juan-branco",
+   "parti": "Les Ruches",
+   "naissance": "26/08/1989",
+   "bio": "Avocat et essayiste, il a été conseiller de WikiLeaks et de Julian Assange, a soutenu les gilets jaunes et mène sa deuxième tentative avec son mouvement Les Ruches, prônant notamment des nationalisations et le RIC.",
+   "profil": {
+    "jour": 8,
+    "mois": 8,
+    "annee": 9,
+    "chemin": 7,
+    "ticun": 7,
+    "guematrie": 43
+   },
+   "arcanes": {
+    "chemin": "Le Mystère / Le Chariot",
+    "ticun": "Le Mystère / Le Chariot",
+    "annee": "L'Ermite",
+    "mois": "La Justice",
+    "jour": "La Justice"
+   },
+   "verdict": "Épreuve",
+   "chemin_texte": "Le 7 — Le Mystère / Le Chariot : la stratégie du combattant, l'avocat qui attaque le pouvoir par les tribunaux et les médias. La roue tourne, pour le meilleur et pour le pire.",
+   "ticun_texte": "Son ticún est aussi 7 : le double 7 est le piège du solitaire. Le défi est de ne pas confondre le combat avec le soi.",
+   "croisement_texte": "Ses nombres (7, 8, 9) ne rejoignent aucun des quatre arcanes du scrutin. Le 6 de l'alliance et le 18 de la Lune ne lui offrent pas de passage.",
+   "pronostic": "Épreuve. Sa carte est celle du procès et de la contre-offensive ; le calendrier 2027 demande le choix et la structure.",
+   "meta_description": "Juan Branco : chemin de vie 7 (Le Mystère), ticún 7 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la balance, l'équilibre et la décision tranchante. L'avocat plaide et tranche dans le même souffle.",
+   "droit_texte": "Son côté droit est un 9 — L'Ermite : le don de l'analyse froide et de la solitude intellectuelle. C'est ce qui rend sa parole incisive, et ce qui le rend seul.",
+   "guematrie_texte": "La guématrie 43 se réduit à 7 — Le Mystère / Le Chariot. La stratégie et la trajectoire propre : le nombre de celui qui trace sa route contre les appareils."
+  },
+  {
+   "nom": "Joël Chevé",
+   "slug": "joel-cheve",
+   "parti": "La France adulte",
+   "naissance": "29/03/1991",
+   "bio": "Masseur-kinésithérapeute dans la Manche, il a créé en 2023 l'association La France adulte, un laboratoire politique consacré à une « nouvelle gouvernance démocratique ».",
+   "profil": {
+    "jour": 11,
+    "mois": 3,
+    "annee": 20,
+    "chemin": 7,
+    "ticun": 6,
+    "guematrie": 34
+   },
+   "arcanes": {
+    "chemin": "Le Mystère / Le Chariot",
+    "ticun": "Les Amoureux",
+    "annee": "Le Jugement",
+    "mois": "L'Impératrice",
+    "jour": "La Force"
+   },
+   "verdict": "Passage",
+   "chemin_texte": "Le 7 — Le Mystère / Le Chariot : la recherche d'un chemin inédit, la stratégie du citoyen qui veut sortir des cadres. Sa « France adulte » est un laboratoire, pas encore une machine électorale.",
+   "ticun_texte": "Son ticún 6 — Les Amoureux — est son défi : réussir à fédérer les siens et à porter la responsabilité d'une équipe, au lieu de rester seul avec ses idées.",
+   "croisement_texte": "Le 6 de son ticún est exactement la carte du premier tour (18/04/2027), et son jour 11 rejoint la Force de l'année. Le scrutin lui demande ce qu'il n'a pas encore : l'alliance.",
+   "pronostic": "Passage. Porte d'entrée réelle vers le 18 avril — mais le 6 du scrutin exige l'union, et sa dispersion actuelle reste son obstacle.",
+   "meta_description": "Joël Chevé : chemin de vie 7 (Le Mystère), ticún 6 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de mars donne un nombre central 3 — L'Impératrice : la créativité généreuse, l'envie de faire naître des formes nouvelles — ici, une « nouvelle gouvernance » à inventer.",
+   "droit_texte": "Son côté droit est un 20 — Le Jugement : le don de la reconnaissance et de la vocation. Le nombre de celui qui veut être reconnu pour ce qu'il propose.",
+   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la recherche d'un chemin inédit, hors des routes déjà tracées."
+  },
+  {
+   "nom": "Christian Collovati",
+   "slug": "christian-collovati",
+   "parti": "Divers",
+   "naissance": "06/02/1967",
+   "bio": "Ancien officier de la marine et salarié du secteur privé, habitant de Brest, il porte un projet sécuritaire et institutionnel sur son site « Le Peuple français ».",
+   "profil": {
+    "jour": 6,
+    "mois": 2,
+    "annee": 5,
+    "chemin": 13,
+    "ticun": 1,
+    "guematrie": 31
+   },
+   "arcanes": {
+    "chemin": "L'Arcane Sans Nom",
+    "ticun": "Le Bateleur",
+    "annee": "L'Hiérophante",
+    "mois": "La Papesse",
+    "jour": "Les Amoureux"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "Le 13 — L'Arcane Sans Nom : la transformation, le Phénix. Ancien officier reconverti dans le privé, il porte le désir d'une métamorphose radicale par la sécurité et l'ordre.",
+   "ticun_texte": "Son ticún 1 — Le Bateleur — lui demande d'oser le commencement et les outils : le défi d'un candidat qui se présente comme le porte-voix du « Peuple français ».",
+   "croisement_texte": "Son jour de naissance est un 6 — la carte du premier tour. Il en porte l'écho personnel, mais son chemin 13 et son centre 2 ne relient ni l'Empereur ni la Lune.",
+   "pronostic": "Résonance. Un 6 de naissance comme un écho au 18 avril : il lui manque la Force 11 pour transformer l'appel en vote.",
+   "meta_description": "Christian Collovati : chemin de vie 13 (L'Arcane Sans Nom), ticún 1 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de février donne un nombre central 2 — La Papesse : l'écoute et le savoir secret, la mémoire de l'ordre. L'ancien officier de marine porte la discipline du veilleur.",
+   "droit_texte": "Son côté droit est un 5 — L'Hiérophante : le don de la parole doctrinale, du projet qui s'énonce comme un credo. Il détaille son programme comme un manuel.",
+   "guematrie_texte": "La guématrie 31 correspond à Lo (לא), le « non » — la limite qu'on oppose. Réduite à 4, elle rejoint L'Empereur : l'ordre comme refus du désordre."
+  },
+  {
+   "nom": "Dominique de Villepin",
+   "slug": "dominique-de-villepin",
+   "parti": "La France humaniste",
+   "naissance": "14/11/1953",
+   "bio": "Ancien Premier ministre de Jacques Chirac (2005-2007) et ancien ministre des Affaires étrangères, il a fondé en 2025 son parti La France humaniste.",
+   "profil": {
+    "jour": 14,
+    "mois": 11,
+    "annee": 18,
+    "chemin": 7,
+    "ticun": 7,
+    "guematrie": 25
+   },
+   "arcanes": {
+    "chemin": "Le Mystère / Le Chariot",
+    "ticun": "Le Mystère / Le Chariot",
+    "annee": "La Lune",
+    "mois": "La Force",
+    "jour": "Tempérance"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "Le 7 — Le Mystère / Le Chariot : la diplomatie, la vision de loin, le verbe qui tient debout contre l'air du temps. Villepin cultive la distance de l'homme d'État qui regarde le monde depuis l'ONU de 2003.",
+   "ticun_texte": "Son ticún double 7 est sa faille et sa noblesse : la solitude du tribun. Le défi est de faire alliance sans se dissoudre.",
+   "croisement_texte": "Son nombre central est 11 — La Force, l'arcane de l'année 2027 — et son côté droit 18 — La Lune, celle du second tour. Deux cartes du scrutin le traversent, comme un appel tardif.",
+   "pronostic": "Résonance. Accordé à l'année (11) et au second tour (18) par ses nombres, il lui manque le 6 du 18 avril : l'alliance électorale.",
+   "meta_description": "Dominique de Villepin : chemin de vie 7 (Le Mystère), ticún 7 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de novembre donne un nombre central 11 — La Force : la maîtrise et la tenue. Le tribun à l'ONU en 2003 en a fait la démonstration : dire non sans trembler.",
+   "droit_texte": "Son côté droit est un 18 — La Lune : le don de lire l'inconscient des peuples et des foules, avec le risque de l'illusion. C'est ce qui fit sa grandeur et sa fragilité.",
+   "guematrie_texte": "La guématrie 25 se réduit à 7 — Le Mystère / Le Chariot. La trajectoire propre, celle de l'homme d'État qui revient hors des partis après les avoir servis."
+  },
+  {
+   "nom": "Nicolas Dupont-Aignan",
+   "slug": "nicolas-dupont-aignan",
+   "parti": "Debout la France",
+   "naissance": "07/03/1961",
+   "bio": "Président de Debout la France, gaulliste et souverainiste, maire de Yerres, il est candidat pour la quatrième fois à la présidentielle.",
+   "profil": {
+    "jour": 7,
+    "mois": 3,
+    "annee": 17,
+    "chemin": 9,
+    "ticun": 7,
+    "guematrie": 27
+   },
+   "arcanes": {
+    "chemin": "L'Ermite",
+    "ticun": "Le Mystère / Le Chariot",
+    "annee": "L'Étoile",
+    "mois": "L'Impératrice",
+    "jour": "Le Mystère / Le Chariot"
+   },
+   "verdict": "Épreuve",
+   "chemin_texte": "L'Ermite (9) : le gaullisme solitaire, la vérité qu'on répète hors des clous. Quatre candidatures, une même obstination — la souveraineté comme ascèse.",
+   "ticun_texte": "Son ticún 7 — Le Mystère / Le Chariot — lui donne le goût de la trajectoire propre. Le défi : ne pas s'enfermer dans la révélation solitaire.",
+   "croisement_texte": "Ses nombres (9, 17, 3, 7) ne touchent aucun des quatre arcanes du scrutin. Le 6 de l'alliance et le 18 de la Lune lui restent étrangers.",
+   "pronostic": "Épreuve. Le 9 de l'Ermite dit la constance, pas la conquête : le calendrier 2027 ne lui ouvre pas de porte.",
+   "meta_description": "Nicolas Dupont-Aignan : chemin de vie 9 (L'Ermite), ticún 7 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de mars donne un nombre central 3 — L'Impératrice : la parole qui féconde et le goût de la création politique. Sa constance depuis 2012 en est la face visible.",
+   "droit_texte": "Son côté droit est un 17 — L'Étoile : le don de l'espérance et de la fidélité à une idée. La souveraineté comme étoile fixe.",
+   "guematrie_texte": "La guématrie 27 se réduit à 9 — L'Ermite : la vérité solitaire, tenue hors des grands médias. Le nombre épouse sa position de témoin."
+  },
+  {
+   "nom": "Sylvain Durif",
+   "slug": "sylvain-durif",
+   "parti": "Elvita",
+   "naissance": "23/08/1969",
+   "bio": "Personnalité médiatique connue sous le surnom de « l'Homme vert », il annonce sa candidature fin août 2026 dans une vidéo où il se présente comme « le Grand monarque ».",
+   "profil": {
+    "jour": 5,
+    "mois": 8,
+    "annee": 7,
+    "chemin": 20,
+    "ticun": 4,
+    "guematrie": 38
+   },
+   "arcanes": {
+    "chemin": "Le Jugement",
+    "ticun": "L'Empereur",
+    "annee": "Le Mystère / Le Chariot",
+    "mois": "La Justice",
+    "jour": "L'Hiérophante"
+   },
+   "verdict": "Passage",
+   "chemin_texte": "Le 20 — Le Jugement : la quête de reconnaissance et de titres. Celui qui se présente comme « le Grand monarque » et « le roi et le pape Pierre » pousse à l'extrême la question du 20 : qui suis-je pour être reconnu ?",
+   "ticun_texte": "Son ticún 4 — L'Empereur — est son défi d'âme : bâtir une structure réelle, un ordre vérifiable, derrière la posture messianique.",
+   "croisement_texte": "Le 4 de son ticún est la carte du mois d'avril (L'Empereur). Son écho au scrutin existe, mais il passe par la mise à l'épreuve de la réalité institutionnelle.",
+   "pronostic": "Passage. Le scrutin touche son défi (4), mais la Lune 18 du second tour — les illusions — est justement la mise en garde qui le concerne.",
+   "meta_description": "Sylvain Durif : chemin de vie 20 (Le Jugement), ticún 4 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : le jugement, la balance, la loi. Celui qui se présente comme « le Grand monarque » revendique la justice cosmique.",
+   "droit_texte": "Son côté droit est un 7 — Le Mystère : le don de percevoir un monde invisible, revendiqué jusqu'au délire. Le 7 de la vision intérieure non filtrée.",
+   "guematrie_texte": "La guématrie 38 se réduit à 2 — La Papesse : le savoir clos, le mystère gardé. Le nombre de celui qu'on écoute comme un oracle et qu'on ne peut vérifier."
+  },
+  {
+   "nom": "Clara Egger",
+   "slug": "clara-egger",
+   "parti": "Solution démocratique",
+   "naissance": "02/01/1988",
+   "bio": "Politologue et enseignante-chercheuse à l'université de Rotterdam, originaire de l'Ardèche, elle veut promouvoir le référendum d'initiative citoyenne et donner plus de pouvoir aux maires.",
+   "profil": {
+    "jour": 2,
+    "mois": 1,
+    "annee": 8,
+    "chemin": 11,
+    "ticun": 5,
+    "guematrie": 29
+   },
+   "arcanes": {
+    "chemin": "La Force",
+    "ticun": "L'Hiérophante",
+    "annee": "La Justice",
+    "mois": "Le Bateleur",
+    "jour": "La Papesse"
+   },
+   "verdict": "Convergence",
+   "chemin_texte": "La Force (11) : la maîtrise tranquille, la force douce qui convainc sans crier. Politologue et enseignante, elle avance ses institutions citoyennes avec la patience de celle qui connaît ses dossiers.",
+   "ticun_texte": "Son ticún 5 — L'Hiérophante — lui demande de porter un enseignement, de transmettre un savoir : le référendum d'initiative citoyenne et le pouvoir des maires comme pédagogie.",
+   "croisement_texte": "Son chemin de vie est le 11 — La Force, l'arcane de l'année 2027. Elle est littéralement accordée à l'année du scrutin, et son centre 1 (Le Bateleur) lui donne l'outil pour initier.",
+   "pronostic": "Convergence. Accordée à l'année 2027 et portée par une parole d'enseignement (5), elle reste loin du 6 du 18 avril : la Force ne suffit pas sans la majorité.",
+   "meta_description": "Clara Egger : chemin de vie 11 (La Force), ticún 5 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de janvier donne un nombre central 1 — Le Bateleur : l'outil, le commencement, l'initiative. Ses institutions citoyennes sont des outils proposés tels quels.",
+   "droit_texte": "Son côté droit est un 8 — La Justice : le don de la mesure et de la règle juste. La politologue enseigne précisément ce que le 8 demande : des règles vérifiables.",
+   "guematrie_texte": "La guématrie 29 se réduit à 11 — La Force. Le nombre même de l'année 2027 : sa cause porte le sceau du calendrier."
+  },
+  {
+   "nom": "Raphaël Glucksmann",
+   "slug": "raphael-glucksmann",
+   "parti": "Place publique",
+   "naissance": "15/10/1979",
+   "bio": "Essayiste et eurodéputé, il a fondé Place publique en 2018 et a mené les listes communes avec le Parti socialiste aux européennes de 2019 et 2024. Il a remporté la primaire socialiste d'octobre 2026.",
+   "profil": {
+    "jour": 15,
+    "mois": 10,
+    "annee": 8,
+    "chemin": 6,
+    "ticun": 3,
+    "guematrie": 33
+   },
+   "arcanes": {
+    "chemin": "Les Amoureux",
+    "ticun": "L'Impératrice",
+    "annee": "La Justice",
+    "mois": "La Roue de Fortune",
+    "jour": "Le Diable"
+   },
+   "verdict": "Convergence",
+   "chemin_texte": "Le 6 — Les Amoureux : le choix de valeur, la responsabilité, le service. L'essayiste devenu eurodéputé a fait de l'engagement moral une carrière et de la primaire socialiste une alliance.",
+   "ticun_texte": "Son ticún 3 — L'Impératrice — est son défi : créer, rayonner, faire fructifier la communauté plutôt que rappeler la règle.",
+   "croisement_texte": "Son chemin de vie est le 6 des Amoureux, la carte même du premier tour (18/04/2027). Le 10 de son centre et le 3 de son ticún dessinent le choix et sa mise au monde : il porte le scrutin dans son profil.",
+   "pronostic": "Convergence. L'arcane du 18 avril le porte, et le 11 de la Force de l'année exige de lui la fermeté qu'il n'a pas naturellement. Second tour à portée symbolique.",
+   "meta_description": "Raphaël Glucksmann : chemin de vie 6 (Les Amoureux), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'octobre donne un nombre central 10 — La Roue de Fortune : la compréhension qui ne se fait jamais seul. Le 10 éclaire sa trajectoire d'intellectuel devenu homme de rassemblement.",
+   "droit_texte": "Son côté droit est un 8 — La Justice : le don de l'équité, de la règle et de la dénonciation des abus. C'est la matrice de son engagement européen.",
+   "guematrie_texte": "La guématrie 33 correspond à Lag — Lag BaOmer, la lumière qui jaillit de l'épreuve. Le nombre même d'Albert Einstein sur ce site : l'éclaireur."
+  },
+  {
+   "nom": "Anasse Kazib",
+   "slug": "anasse-kazib",
+   "parti": "Révolution permanente",
+   "naissance": "02/01/1987",
+   "bio": "Syndicaliste cheminot, membre de Révolution permanente, courant issu du NPA, il avait déjà tenté de se présenter en 2022 faute de parrainages suffisants.",
+   "profil": {
+    "jour": 2,
+    "mois": 1,
+    "annee": 7,
+    "chemin": 10,
+    "ticun": 4,
+    "guematrie": 28
+   },
+   "arcanes": {
+    "chemin": "La Roue de Fortune",
+    "ticun": "L'Empereur",
+    "annee": "Le Mystère / Le Chariot",
+    "mois": "Le Bateleur",
+    "jour": "La Papesse"
+   },
+   "verdict": "Passage",
+   "chemin_texte": "La Roue de Fortune (10) : le destin qui tourne, le mouvement qui emporte les individus. Le syndicaliste cheminot incarne le 10 de celui qui ne veut pas être seul et transforme la colère collective en lutte organisée.",
+   "ticun_texte": "Son ticún 4 — L'Empereur — lui demande l'inverse de son tempérament : bâtir une structure durable, ordonnée, capable de durer après le conflit.",
+   "croisement_texte": "Le 4 de son ticún est la carte du mois d'avril, et son droit 7 frôle le Mystère. Le scrutin lui impose l'ordre et l'institution comme exigence.",
+   "pronostic": "Passage. Le calendrier touche son défi (4 Empereur) ; sans la Force 11, la Roue du 10 reste un tourbillon.",
+   "meta_description": "Anasse Kazib : chemin de vie 10 (La Roue de Fortune), ticún 4 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de janvier donne un nombre central 1 — Le Bateleur : l'initiative pure, la main qui organise. Le syndicaliste cheminot construit le rapport de force comme un outil.",
+   "droit_texte": "Son côté droit est un 7 — Le Mystère : le don de l'analyse stratégique et de la solitude du meneur. Le 7 ne marche jamais tout à fait avec les autres.",
+   "guematrie_texte": "La guématrie 28 correspond à Koah (כח), « la force », et se réduit à 1. La force du nombre, comme celle d'une grève bien tenue."
+  },
+  {
+   "nom": "Selma Labib",
+   "slug": "selma-labib",
+   "parti": "NPA - Révolutionnaires",
+   "naissance": "25/08/1995",
+   "bio": "Porte-parole du NPA-Révolutionnaires, issu de l'ex-Nouveau Parti anticapitaliste, conductrice de bus, elle a conduit la liste de son parti aux européennes de 2024.",
+   "profil": {
+    "jour": 7,
+    "mois": 8,
+    "annee": 6,
+    "chemin": 21,
+    "ticun": 5,
+    "guematrie": 39
+   },
+   "arcanes": {
+    "chemin": "Le Monde",
+    "ticun": "L'Hiérophante",
+    "annee": "Les Amoureux",
+    "mois": "La Justice",
+    "jour": "Le Mystère / Le Chariot"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "Le 21 — Le Monde : la vision large, le besoin de liberté, la capacité à relier des réalités très différentes. La porte-parole du NPA-Révolutionnaires porte un idéal internationaliste.",
+   "ticun_texte": "Son ticún 5 — L'Hiérophante — est son défi : transmettre, populariser, faire école sans rester dans le cercle initié.",
+   "croisement_texte": "Son côté droit est un 6 — Les Amoureux, la carte du premier tour. Son année de naissance porte un écho du 18 avril ; la Force 11 lui reste à conquérir.",
+   "pronostic": "Résonance. Un 6 dans son côté droit comme un pont vers le 18 avril, mais le 6 exige l'alliance : elle a le camp, pas encore le passage.",
+   "meta_description": "Selma Labib : chemin de vie 21 (Le Monde), ticún 5 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la balance, la mesure et la sévérité. La porte-parole du NPA-Révolutionnaires tranche et dénonce.",
+   "droit_texte": "Son côté droit est un 6 — Les Amoureux : le don du choix de valeur, la fidélité à un engagement. Son 6 porte la carte du premier tour.",
+   "guematrie_texte": "La guématrie 39 se réduit à 3 — L'Impératrice : la parole qui crée et fait naître. Le nombre de celle qui rend la lutte présente au public."
+  },
+  {
+   "nom": "Francis Lalanne",
+   "slug": "francis-lalanne",
+   "parti": "France Libre",
+   "naissance": "08/08/1958",
+   "bio": "Chanteur, auteur-compositeur-interprète et acteur, il s'est investi en politique dès 2007 et fait campagne avec le polémiste Dieudonné, qu'il présenterait comme Premier ministre.",
+   "profil": {
+    "jour": 8,
+    "mois": 8,
+    "annee": 5,
+    "chemin": 21,
+    "ticun": 5,
+    "guematrie": 39
+   },
+   "arcanes": {
+    "chemin": "Le Monde",
+    "ticun": "L'Hiérophante",
+    "annee": "L'Hiérophante",
+    "mois": "La Justice",
+    "jour": "La Justice"
+   },
+   "verdict": "Épreuve",
+   "chemin_texte": "Le 21 — Le Monde : l'ampleur du champ, la facilité des langues, l'attrait pour la scène globale. Lalanne est un 21 d'estrade plus que d'assemblée.",
+   "ticun_texte": "Son ticún 5 — L'Hiérophante — lui demande de transmettre une sagesse, d'enseigner. Le défi est de faire passer la parole d'Église universelle au sérieux du contrat.",
+   "croisement_texte": "Ses nombres (21, 5, 8) ne rejoignent aucun des quatre arcanes du scrutin. Le 6 de l'alliance et le 18 de la Lune ne croisent pas sa route.",
+   "pronostic": "Épreuve. Le 21 porte la voix du Monde ; le scrutin 2027, lui, demande la Force et l'alliance.",
+   "meta_description": "Francis Lalanne : chemin de vie 21 (Le Monde), ticún 5 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : l'équilibre et le jugement, tendance à la sentence tranchée. Sa parole politique procède par verdicts.",
+   "droit_texte": "Son côté droit est un 5 — L'Hiérophante : le don du verbe qui transmet et qui élève. Le chanteur sait porter une parole plus grande que lui.",
+   "guematrie_texte": "La guématrie 39 se réduit à 3 — L'Impératrice : la création, la scène, la parole féconde. Le nombre du chanteur orateur."
+  },
+  {
+   "nom": "Jean Lassalle",
+   "slug": "jean-lassalle",
+   "parti": "Résistons !",
+   "naissance": "03/05/1955",
+   "bio": "Maire de Lourdios-Ichère pendant quarante ans et député des Pyrénées-Atlantiques de 2002 à 2022, il a créé Résistons ! en 2016 et a obtenu 1,21 % en 2017 puis 3,13 % en 2022.",
+   "profil": {
+    "jour": 3,
+    "mois": 5,
+    "annee": 20,
+    "chemin": 10,
+    "ticun": 12,
+    "guematrie": 28
+   },
+   "arcanes": {
+    "chemin": "La Roue de Fortune",
+    "ticun": "Le Pendu",
+    "annee": "Le Jugement",
+    "mois": "L'Hiérophante",
+    "jour": "L'Impératrice"
+   },
+   "verdict": "Épreuve",
+   "chemin_texte": "La Roue de Fortune (10) : une vie politique qui tourne, entre Assemblée et transhumance. Lassalle incarne le 10 du témoin qui traverse les cycles sans se fixer.",
+   "ticun_texte": "Son ticún 12 — Le Pendu — est son défi : accepter de suspendre la parole pour laisser l'autre exister, plutôt que de renverser la scène.",
+   "croisement_texte": "Ses nombres (10, 20, 5, 12) ne touchent pas les arcanes du scrutin. Le 6 de l'alliance et le 18 de la Lune ne croisent pas sa Roue.",
+   "pronostic": "Épreuve. Le paysan-tribun garde sa stature de témoin ; le calendrier 2027 ne lui ouvre pas de passage.",
+   "meta_description": "Jean Lassalle : chemin de vie 10 (La Roue de Fortune), ticún 12 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de mai donne un nombre central 5 — L'Hiérophante : la parole qui transmet, le témoignage. Lassalle a fait de ses marches et de sa voix un enseignement.",
+   "droit_texte": "Son côté droit est un 20 — Le Jugement : le don de la reconnaissance publique, et la question du père qui l'accompagne. Le tribun des vallées en vit la lumière et l'ombre.",
+   "guematrie_texte": "La guématrie 28 correspond à Koah (כח), « la force », et se réduit à 1. La force du terroir, celle d'un homme qui tient debout devant l'Assemblée."
+  },
+  {
+   "nom": "Marine Le Pen",
+   "slug": "marine-le-pen",
+   "parti": "Rassemblement national",
+   "naissance": "05/08/1968",
+   "bio": "Ancienne présidente du groupe RN à l'Assemblée nationale, elle participe à sa quatrième présidentielle après avoir été battue au second tour en 2017 et 2022.",
+   "profil": {
+    "jour": 5,
+    "mois": 8,
+    "annee": 6,
+    "chemin": 19,
+    "ticun": 3,
+    "guematrie": 37
+   },
+   "arcanes": {
+    "chemin": "Le Soleil",
+    "ticun": "L'Impératrice",
+    "annee": "Les Amoureux",
+    "mois": "La Justice",
+    "jour": "L'Hiérophante"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "Le Soleil (19) : rayonnement et conscience — mais aussi l'ombre du 19, l'implosion et le doute d'estime de soi. La favorite naturelle du scrutin porte l'arcane de celui que l'on regarde.",
+   "ticun_texte": "Son ticún 3 — L'Impératrice — lui demande de faire fructifier, de créer du lien et de l'abondance partagée : transformer la conquête du pouvoir en œuvre de maternité politique.",
+   "croisement_texte": "Son côté droit est un 6 — Les Amoureux, la carte du premier tour. Le 18 avril la porte, mais le second tour du 2 mai est un 18 — La Lune : l'épreuve des illusions et de l'image collective, précisément le risque du Soleil.",
+   "pronostic": "Résonance. Le 6 du premier tour est dans sa naissance, le Soleil éclaire sa route ; la Lune du second tour reste son juge de paix : l'image suffira-t-elle, ou l'ombre du 19 se réveillera-t-elle ?",
+   "meta_description": "Marine Le Pen : chemin de vie 19 (Le Soleil), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la loi, la balance, la fermeté. C'est l'axe de son discours sur l'ordre et l'autorité — et l'épreuve judiciaire qui a marqué sa trajectoire.",
+   "droit_texte": "Son côté droit est un 6 — Les Amoureux : le don du choix de valeur et de la responsabilité familiale. Le 6 est la carte du premier tour : il est inscrit dans sa naissance.",
+   "guematrie_texte": "La guématrie 37 se réduit à 1 — Le Bateleur : l'outil et l'initiative. Le nombre du chef qui a pris la main du parti de son père."
+  },
+  {
+   "nom": "Jean-François Legendre",
+   "slug": "jean-francois-legendre",
+   "parti": "À nous maintenant",
+   "naissance": null,
+   "bio": "Ancien chef d'entreprise des Alpes-de-Haute-Provence, il porte une candidature citoyenne centrée sur la démocratie participative et le pouvoir local.",
+   "verdict": "Non calculable",
+   "note": "Date de naissance non publique à ce jour."
+  },
+  {
+   "nom": "David Lisnard",
+   "slug": "david-lisnard",
+   "parti": "Nouvelle Énergie",
+   "naissance": "02/02/1969",
+   "bio": "Maire de Cannes depuis 2014 et président de l'Association des maires de France, il porte les couleurs de son parti Nouvelle Énergie, avec une ligne libérale sur le plan économique.",
+   "profil": {
+    "jour": 2,
+    "mois": 2,
+    "annee": 7,
+    "chemin": 11,
+    "ticun": 3,
+    "guematrie": 29
+   },
+   "arcanes": {
+    "chemin": "La Force",
+    "ticun": "L'Impératrice",
+    "annee": "Le Mystère / Le Chariot",
+    "mois": "La Papesse",
+    "jour": "La Papesse"
+   },
+   "verdict": "Convergence",
+   "chemin_texte": "La Force (11) : la maîtrise, la capacité de tenir un cap sans crier. Le maire de Cannes a construit sa candidature sur la rigueur budgétaire et la gestion, l'archétype même de la Force incarnée.",
+   "ticun_texte": "Son ticún 3 — L'Impératrice — est son défi : faire naître la chaleur du lien et de la prospérité partagée au-delà de la seule ordonnance de gestion.",
+   "croisement_texte": "Son chemin de vie est le 11 — La Force, l'arcane de l'année 2027. Son centre 2 (La Papesse) ajoute l'intuition et le calme de celui qui écoute avant de trancher.",
+   "pronostic": "Convergence. L'année 2027 porte son propre nombre : le scrutin est écrit dans sa carte. Le 6 du 18 avril demande cependant l'alliance, que sa ligne libérale rend difficile.",
+   "meta_description": "David Lisnard : chemin de vie 11 (La Force), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de février donne un nombre central 2 — La Papesse : l'écoute, la réserve, le savoir gardé. Le maire de Cannes cultive la discrétion de celui qui travaille ses dossiers.",
+   "droit_texte": "Son côté droit est un 7 — Le Mystère : le don de l'analyse et de la vision stratégique. Sa rigueur budgétaire est une lecture du réel à froid.",
+   "guematrie_texte": "La guématrie 29 se réduit à 11 — La Force. Le nombre de l'année 2027 : le calendrier porte son nom."
+  },
+  {
+   "nom": "Mira Markovic",
+   "slug": "mira-markovic",
+   "parti": "Parti animaliste",
+   "naissance": null,
+   "bio": "Psychologue de formation, cofondatrice du Parti animaliste, élue municipale dans le 18e arrondissement de Paris, elle défend la fin de l'élevage intensif, de la chasse et de la corrida.",
+   "verdict": "Non calculable",
+   "note": "Date de naissance non publique à ce jour."
+  },
+  {
+   "nom": "Benoît Mathieu",
+   "slug": "benoit-mathieu",
+   "parti": "Sans étiquette",
+   "naissance": null,
+   "bio": "Ingénieur de formation, il parcourt la France à vélo depuis mars 2026 pour récolter les 500 parrainages nécessaires et défend une démocratie plus directe.",
+   "verdict": "Non calculable",
+   "note": "Date de naissance non publique à ce jour."
+  },
+  {
+   "nom": "Jean-Luc Mélenchon",
+   "slug": "jean-luc-melenchon",
+   "parti": "La France insoumise",
+   "naissance": "19/08/1951",
+   "bio": "Ministre délégué sous Lionel Jospin puis figure de la gauche de la gauche, il a fondé La France insoumise en 2016 et se présente pour la quatrième fois, après 3e place en 2022.",
+   "profil": {
+    "jour": 19,
+    "mois": 8,
+    "annee": 16,
+    "chemin": 7,
+    "ticun": 5,
+    "guematrie": 34
+   },
+   "arcanes": {
+    "chemin": "Le Mystère / Le Chariot",
+    "ticun": "L'Hiérophante",
+    "annee": "La Maison-Dieu",
+    "mois": "La Justice",
+    "jour": "Le Soleil"
+   },
+   "verdict": "Épreuve",
+   "chemin_texte": "Le 7 — Le Mystère / Le Chariot : la trajectoire solitaire, la stratégie du tribun qui lit les rapports de forces. Mélenchon incarne le 7 de celui qui voit la structure derrière les événements.",
+   "ticun_texte": "Son ticún 5 — L'Hiérophante — est son défi : transmettre à une relève, faire école, accepter que le mouvement survive au maître.",
+   "croisement_texte": "Ses nombres (7, 16, 8, 5) ne rejoignent aucun des quatre arcanes du scrutin. Ni le 6 de l'alliance, ni le 11 de l'année, ni la Lune du second tour ne figurent dans son profil.",
+   "pronostic": "Épreuve. Le 7 du Chariot pousse à la conquête ; le calendrier 2027, lui, réclame l'alliance (6) et la Force (11) — deux arcanes absents de sa carte.",
+   "meta_description": "Jean-Luc Mélenchon : chemin de vie 7 (Le Mystère), ticún 5 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : l'équité, la répartition, la sanction des abus. C'est la matrice de son discours social et de sa colère froide.",
+   "droit_texte": "Son côté droit est un 16 — La Maison-Dieu : le don de la rupture, de la foudre qui renverse l'ordre ancien. Le tribun est fait pour briser, moins pour bâtir.",
+   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la trajectoire propre, la stratégie du solitaire qui lit les rapports de forces."
+  },
+  {
+   "nom": "Antoine Mikolajczak",
+   "slug": "antoine-mikolajczak",
+   "parti": "Équinoxe",
+   "naissance": "28/07/1998",
+   "bio": "Ingénieur de formation, il est le candidat d'Équinoxe, parti créé en 2021 qui défend une écologie pragmatique.",
+   "profil": {
+    "jour": 10,
+    "mois": 7,
+    "annee": 9,
+    "chemin": 8,
+    "ticun": 6,
+    "guematrie": 44
+   },
+   "arcanes": {
+    "chemin": "La Justice",
+    "ticun": "Les Amoureux",
+    "annee": "L'Ermite",
+    "mois": "Le Mystère / Le Chariot",
+    "jour": "La Roue de Fortune"
+   },
+   "verdict": "Passage",
+   "chemin_texte": "La Justice (8) : l'équilibre, la mesure, la décision droite. L'ingénieur du parti Équinoxe porte une écologie de la réparation et de l'arbitrage plutôt que du combat.",
+   "ticun_texte": "Son ticún 6 — Les Amoureux — est son défi : passer de la décision juste au choix d'alliance, porter la responsabilité d'un groupe.",
+   "croisement_texte": "Le 6 de son ticún est la carte du premier tour (18/04/2027). La Justice 8, son chemin, peut s'entendre avec l'Empereur d'avril : c'est le scrutin qui lui demande le choix.",
+   "pronostic": "Passage. Le 18 avril le croise par son défi (6), mais son chemin 8 reste trop jeune pour la Force 11 de l'année.",
+   "meta_description": "Antoine Mikolajczak : chemin de vie 8 (La Justice), ticún 6 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de juillet donne un nombre central 7 — Le Mystère : le recueillement, l'analyse, la spiritualité. Le jeune ingénieur écologiste parle peu et calcule beaucoup.",
+   "droit_texte": "Son côté droit est un 9 — L'Ermite : le don de la étude et de la mesure. Le 9 donne à son écologie une tonalité de sagesse plutôt que de combat.",
+   "guematrie_texte": "La guématrie 44 se réduit à 8 — La Justice : la règle et l'équilibre. Le nombre de celui qui veut réparer plutôt que renverser."
+  },
+  {
+   "nom": "Manolo Mlekuz",
+   "slug": "manolo-mlekuz",
+   "parti": "Trajectoire",
+   "naissance": null,
+   "bio": "À 20 ans, le plus jeune candidat de l'élection parcourt la France en van pour récolter ses parrainages et propose une assemblée constituante tirée au sort.",
+   "verdict": "Non calculable",
+   "note": "Date de naissance non publique à ce jour."
+  },
+  {
+   "nom": "Édouard Philippe",
+   "slug": "edouard-philippe",
+   "parti": "Horizons",
+   "naissance": "28/11/1970",
+   "bio": "Ancien Premier ministre d'Emmanuel Macron de 2017 à 2020, maire du Havre depuis 2010, il a fondé Horizons en 2021 et se situe au centre droit.",
+   "profil": {
+    "jour": 10,
+    "mois": 11,
+    "annee": 17,
+    "chemin": 11,
+    "ticun": 4,
+    "guematrie": 29
+   },
+   "arcanes": {
+    "chemin": "La Force",
+    "ticun": "L'Empereur",
+    "annee": "L'Étoile",
+    "mois": "La Force",
+    "jour": "La Roue de Fortune"
+   },
+   "verdict": "Convergence",
+   "chemin_texte": "La Force (11) : l'intuition, la connexion entre les mondes, la capacité de tenir un cap. Double 11 — chemin et centre — chez Philippe : la maîtrise est chez lui une structure, pas un effort.",
+   "ticun_texte": "Son ticún 4 — L'Empereur — est son défi personnel : incarner l'ordre, la chaise du pouvoir, après Matignon et la mairie du Havre.",
+   "croisement_texte": "Son chemin et son centre sont tous deux un 11 — la carte de l'année 2027 — et son ticún 4 est celle du mois d'avril (L'Empereur). Trois arcanes du scrutin répondent en lui.",
+   "pronostic": "Convergence. Le profil le plus accordé au calendrier : année 11, mois 4, centre 11. Reste le 6 du premier tour — l'alliance — et la Lune du second tour, qui juge les certitudes.",
+   "meta_description": "Édouard Philippe : chemin de vie 11 (La Force), ticún 4 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de novembre donne un nombre central 11 — La Force : la même carte que son chemin de vie. Chez lui, la maîtrise est double : tenue extérieure et intuition intérieure.",
+   "droit_texte": "Son côté droit est un 17 — L'Étoile : le don de l'espoir mesuré et de la rectitude. Le maire du Havre cultive une lumière sans éclat.",
+   "guematrie_texte": "La guématrie 29 se réduit à 11 — La Force. Le nombre de l'année 2027 répété : le calendrier semble écrit pour lui."
+  },
+  {
+   "nom": "Florian Philippot",
+   "slug": "florian-philippot",
+   "parti": "Les Patriotes",
+   "naissance": "24/10/1981",
+   "bio": "Ancien vice-président du Front national, il a quitté le Rassemblement national en 2017 pour fonder Les Patriotes, parti souverainiste.",
+   "profil": {
+    "jour": 6,
+    "mois": 10,
+    "annee": 19,
+    "chemin": 8,
+    "ticun": 3,
+    "guematrie": 26
+   },
+   "arcanes": {
+    "chemin": "La Justice",
+    "ticun": "L'Impératrice",
+    "annee": "Le Soleil",
+    "mois": "La Roue de Fortune",
+    "jour": "Les Amoureux"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "La Justice (8) : l'équilibre et la mesure, tendance à trancher sévèrement. Philippot a fait de la ligne droite souverainiste son identité.",
+   "ticun_texte": "Son ticún 3 — L'Impératrice — lui demande le contraire de la rigueur : créer, faire rayonner, séduire l'abondance.",
+   "croisement_texte": "Son jour réduit est un 6 — la carte du premier tour — et son centre 10 évoque le calendrier qui tourne. Le 6 du 18 avril est inscrit dans sa naissance.",
+   "pronostic": "Résonance. Un écho au 18 avril, mais la Lune 18 du second tour ne trouve rien dans ses nombres pour se raccrocher.",
+   "meta_description": "Florian Philippot : chemin de vie 8 (La Justice), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'octobre donne un nombre central 10 — La Roue de Fortune : le destin qui tourne, le besoin de ne pas être seul. Sa trajectoire politique est une rotation permanente.",
+   "droit_texte": "Son côté droit est un 19 — Le Soleil : le don du rayonnement et de l'exemplarité — avec le risque de l'ombre du 19, l'implosion et l'isolement.",
+   "guematrie_texte": "La guématrie 26 correspond au Nom YHVH (יהוה = 26), et se réduit à 8 — La Justice. Le nombre de la droiture et de la fidélité à une ligne."
+  },
+  {
+   "nom": "Gilles Platret",
+   "slug": "gilles-platret",
+   "parti": "Divers droite",
+   "naissance": "19/04/1973",
+   "bio": "Maire de Chalon-sur-Saône depuis 2014, ancien vice-président des Républicains, il veut notamment abroger les 35 heures et « rétablir les frontières ».",
+   "profil": {
+    "jour": 19,
+    "mois": 4,
+    "annee": 20,
+    "chemin": 7,
+    "ticun": 3,
+    "guematrie": 34
+   },
+   "arcanes": {
+    "chemin": "Le Mystère / Le Chariot",
+    "ticun": "L'Impératrice",
+    "annee": "Le Jugement",
+    "mois": "L'Empereur",
+    "jour": "Le Soleil"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "Le 7 — Le Mystère / Le Chariot : la trajectoire d'un maire qui construit son propre chemin hors des appareils. Le 7 est l'arcane de l'homme qui ne doit rien à l'institution qui l'a formé.",
+   "ticun_texte": "Son ticún 3 — L'Impératrice — est son défi : élargir au-delà de sa base municipale, créer du lien à l'échelle nationale.",
+   "croisement_texte": "Son nombre central est un 4 — L'Empereur, la carte du mois d'avril : son programme d'ordre et de rétablissement des frontières résonne avec cette carte. Le 6 de l'alliance, lui, n'est pas dans ses nombres.",
+   "pronostic": "Résonance. Accordé au mois (4 Empereur) mais sans la Force 11 de l'année : un 7 qui tente sa chance sans le nombre du passage.",
+   "meta_description": "Gilles Platret : chemin de vie 7 (Le Mystère), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'avril donne un nombre central 4 — L'Empereur : l'ordre, l'autorité, la loi. Son programme d'abrogation et de rétablissement des frontières en porte la marque.",
+   "droit_texte": "Son côté droit est un 20 — Le Jugement : le don de la reconnaissance et de la vocation. Le maire de Chalon-sur-Saône se vit en homme qui a mérité sa place.",
+   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la trajectoire propre, hors des appareils qui l'ont formé."
+  },
+  {
+   "nom": "Natacha Polony",
+   "slug": "natacha-polony",
+   "parti": "Sans étiquette",
+   "naissance": "15/04/1975",
+   "bio": "Journaliste et essayiste, directrice de la rédaction de Marianne de 2018 à 2024, elle se revendique d'un « gaullisme social » et lance en 2026 un mouvement « pour tous les orphelins de la politique ».",
+   "profil": {
+    "jour": 15,
+    "mois": 4,
+    "annee": 22,
+    "chemin": 5,
+    "ticun": 3,
+    "guematrie": 32
+   },
+   "arcanes": {
+    "chemin": "L'Hiérophante",
+    "ticun": "L'Impératrice",
+    "annee": "Le Joker",
+    "mois": "L'Empereur",
+    "jour": "Le Diable"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "Le 5 — L'Hiérophante : la transmission d'un savoir, la parole qui fait autorité. Journaliste devenue candidate, elle porte le 5 de celle qui veut rendre au peuple une mémoire et une langue.",
+   "ticun_texte": "Son ticún 3 — L'Impératrice — est son défi : passer du commentaire à la création, du salon à la maison commune.",
+   "croisement_texte": "Son nombre central est un 4 — L'Empereur, la carte du mois d'avril. Son « gaullisme social » résonne avec l'ordre d'avril ; son côté droit 22 (Le Joker) laisse sa carte grande ouverte.",
+   "pronostic": "Résonance. Le 4 du mois la soutient, le 22 du Joker lui donne toutes les possibilités — mais l'année 11 ne répond pas à son 5.",
+   "meta_description": "Natacha Polony : chemin de vie 5 (L'Hiérophante), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'avril donne un nombre central 4 — L'Empereur : l'ordre, la structure, la langue comme institution. Son « gaullisme social » parle précisément depuis cette carte.",
+   "droit_texte": "Son côté droit est un 22 — Le Joker : le don de toutes les possibilités, la liberté de ton. La journaliste n'a jamais été enfermée dans une case.",
+   "guematrie_texte": "La guématrie 32 correspond à Lev (לב), « le cœur », et se réduit à 5 — L'Hiérophante. Le cœur comme lieu de la parole juste."
+  },
+  {
+   "nom": "Bruno Retailleau",
+   "slug": "bruno-retailleau",
+   "parti": "Les Républicains",
+   "naissance": "20/11/1960",
+   "bio": "Président du parti Les Républicains depuis 2025, ancien ministre de l'Intérieur, il a été désigné candidat par les militants LR en avril 2026.",
+   "profil": {
+    "jour": 20,
+    "mois": 11,
+    "annee": 16,
+    "chemin": 11,
+    "ticun": 7,
+    "guematrie": 20
+   },
+   "arcanes": {
+    "chemin": "La Force",
+    "ticun": "Le Mystère / Le Chariot",
+    "annee": "La Maison-Dieu",
+    "mois": "La Force",
+    "jour": "Le Jugement"
+   },
+   "verdict": "Convergence",
+   "chemin_texte": "La Force (11) : la fermeté, l'intuition du danger, la capacité de dire non. L'ancien ministre de l'Intérieur est un 11 de la main ferme.",
+   "ticun_texte": "Son ticún 7 — Le Mystère / Le Chariot — lui demande de dépasser le solitaire de la rigueur : tenir une coalition, laisser place à l'invisible de la confiance.",
+   "croisement_texte": "Son chemin et son centre sont tous deux 11 — la carte de l'année 2027 — comme Édouard Philippe. Deux profils portent le 11 de l'année ; le 6 du premier tour, lui, n'est dans aucun de ses nombres.",
+   "pronostic": "Convergence. Accordé à l'année 11 par le chemin et le centre ; sans le 6 de l'alliance ni le 18 de la Lune, il devra les forcer par la campagne.",
+   "meta_description": "Bruno Retailleau : chemin de vie 11 (La Force), ticún 7 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de novembre donne un nombre central 11 — La Force, comme son chemin de vie. Double 11 : la fermeté est chez lui une nature autant qu'une doctrine.",
+   "droit_texte": "Son côté droit est un 16 — La Maison-Dieu : le don de la rupture et du coup de foudre politique. L'ordre ancien doit être renversé pour être reconstruit.",
+   "guematrie_texte": "La guématrie 20 correspond à Kaf (כ), la « paume » — le réceptacle, la capacité de contenir. Le nombre de celui qui tient l'État comme on tient un rempart."
+  },
+  {
+   "nom": "Teddy Riner",
+   "slug": "teddy-riner",
+   "parti": "Sans étiquette",
+   "naissance": "07/04/1989",
+   "bio": "Judoka le plus titré de l'histoire de France (cinq médailles d'or olympiques, onze titres mondiaux), il a annoncé sa candidature le 9 novembre 2026 sous le slogan « La France qu'on veut ».",
+   "profil": {
+    "jour": 7,
+    "mois": 4,
+    "annee": 9,
+    "chemin": 20,
+    "ticun": 2,
+    "guematrie": 38
+   },
+   "arcanes": {
+    "chemin": "Le Jugement",
+    "ticun": "La Papesse",
+    "annee": "L'Ermite",
+    "mois": "L'Empereur",
+    "jour": "Le Mystère / Le Chariot"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "Le 20 — Le Jugement : la reconnaissance par les titres et les médailles. Avec cinq médailles d'or olympiques et onze titres mondiaux, Teddy Riner a bâti sa vie sur la reconnaissance publique — et sur la question du 20 : que vaut un homme au-delà des couronnes ?",
+   "ticun_texte": "Son ticún 2 — La Papesse — est son défi : la patience, l'écoute, l'intuition discrète — tout ce que le tatami n'enseigne pas.",
+   "croisement_texte": "Son nombre central est un 4 — L'Empereur, la carte du mois d'avril — et son jour 7 touche Le Mystère. Le scrutin lui parle par le calendrier, pas par son chemin.",
+   "pronostic": "Résonance. Le 4 du mois répond à son centre, et son côté droit 22 lui laisse le champ libre ; l'année 11 exigerait une Force que son 20 n'a pas encore prouvée.",
+   "meta_description": "Teddy Riner : chemin de vie 20 (Le Jugement), ticún 2 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'avril donne un nombre central 4 — L'Empereur : l'ordre, la discipline, le corps maîtrisé. Le tatami est une école de l'Empereur.",
+   "droit_texte": "Son côté droit est un 9 — L'Ermite : le don de l'analyse et du calme intérieur. Le champion se retire pour travailler, loin des caméras.",
+   "guematrie_texte": "La guématrie 38 se réduit à 2 — La Papesse : la patience et le savoir gardé. Le nombre de celui qui prépare en silence ses combats."
+  },
+  {
+   "nom": "Erwan Rohou",
+   "slug": "erwan-rohou",
+   "parti": "Mouvement écologiste indépendant",
+   "naissance": "01/08/1969",
+   "bio": "Ingénieur, vingt-cinq ans à la SNCF, il dirige depuis 2019 la maintenance du tramway de Luxembourg et a été désigné par le Mouvement écologiste indépendant.",
+   "profil": {
+    "jour": 1,
+    "mois": 8,
+    "annee": 7,
+    "chemin": 16,
+    "ticun": 22,
+    "guematrie": 34
+   },
+   "arcanes": {
+    "chemin": "La Maison-Dieu",
+    "ticun": "Le Joker",
+    "annee": "Le Mystère / Le Chariot",
+    "mois": "La Justice",
+    "jour": "Le Bateleur"
+   },
+   "verdict": "Épreuve",
+   "chemin_texte": "La Maison-Dieu (16) : la rupture qui oblige à reconstruire, la foudre qui rend l'ordre d'avant impossible. Le candidat du MEI porte un 16 de rupture écologique.",
+   "ticun_texte": "Son ticún 22 — Le Joker — est son défi : tout est possible, mais le chaos guette celui qui ne choisit pas.",
+   "croisement_texte": "Ses nombres (16, 7, 8, 22) ne croisent aucun des arcanes du scrutin. Ni l'Empereur, ni la Force, ni la Lune.",
+   "pronostic": "Épreuve. Le 16 dit la fin d'un monde, pas la construction d'un mandat : le calendrier 2027 ne lui offre pas de carte.",
+   "meta_description": "Erwan Rohou : chemin de vie 16 (La Maison-Dieu), ticún 22 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la mesure, l'équité, la règle. L'ingénieur écologiste parle en normes et en responsabilités.",
+   "droit_texte": "Son côté droit est un 7 — Le Mystère : le don de l'analyse et de la vision hors cadre. Le 7 du technicien qui voit ce que le système ne dit pas.",
+   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la trajectoire propre, celle de celui qui n'a pas suivi la voie du parti écologiste."
+  },
+  {
+   "nom": "Fabien Roussel",
+   "slug": "fabien-roussel",
+   "parti": "Parti communiste français",
+   "naissance": "16/04/1969",
+   "bio": "Secrétaire national du PCF depuis 2018, maire de Saint-Amand-les-Eaux, il avait obtenu 2,28 % en 2022 et porte un programme de grands recrutements dans les services publics.",
+   "profil": {
+    "jour": 16,
+    "mois": 4,
+    "annee": 7,
+    "chemin": 9,
+    "ticun": 5,
+    "guematrie": 36
+   },
+   "arcanes": {
+    "chemin": "L'Ermite",
+    "ticun": "L'Hiérophante",
+    "annee": "Le Mystère / Le Chariot",
+    "mois": "L'Empereur",
+    "jour": "La Maison-Dieu"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "L'Ermite (9) : la vérité tenue à distance des modes, le communisme comme ascèse et non comme vitrine. Roussel porte un 9 de la constance.",
+   "ticun_texte": "Son ticún 5 — L'Hiérophante — est son défi : transmettre et rassembler, faire école au-delà du cercle militant.",
+   "croisement_texte": "Son nombre central est un 4 — L'Empereur, la carte du mois d'avril : son programme de recrutements massifs dans les services publics résonne avec cette carte. Le 6 du premier tour manque à ses nombres.",
+   "pronostic": "Résonance. L'Empereur d'avril lui donne l'écho de l'État ; sans le 11 de la Force, son 9 reste dans la réserve de la conscience.",
+   "meta_description": "Fabien Roussel : chemin de vie 9 (L'Ermite), ticún 5 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'avril donne un nombre central 4 — L'Empereur : l'ordre, la structure, l'État protecteur. Son programme de recrutements publics est une lettre de cachet adressée à l'Empereur.",
+   "droit_texte": "Son côté droit est un 7 — Le Mystère : le don de la vision intérieure et de l'analyse. Le 7 du militant qui a gardé une profondeur spirituelle.",
+   "guematrie_texte": "La guématrie 36 correspond aux Lamed-Vav, les 36 justes de la tradition juive, et se réduit à 9 — L'Ermite. La fidélité à une vérité tenue hors des modes."
+  },
+  {
+   "nom": "Serge Tinland",
+   "slug": "serge-tinland",
+   "parti": "Sans étiquette",
+   "naissance": "10/08/1962",
+   "bio": "Plongeur puis cadre de l'aéronautique, il se consacre depuis 2020 à son projet de « République citoyenne » et critique les élites.",
+   "profil": {
+    "jour": 10,
+    "mois": 8,
+    "annee": 18,
+    "chemin": 9,
+    "ticun": 22,
+    "guematrie": 27
+   },
+   "arcanes": {
+    "chemin": "L'Ermite",
+    "ticun": "Le Joker",
+    "annee": "La Lune",
+    "mois": "La Justice",
+    "jour": "La Roue de Fortune"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "L'Ermite (9) : le retrait, l'étude, la critique des élites. Son « République citoyenne » est une longue lettre ouverte au peuple depuis le Var.",
+   "ticun_texte": "Son ticún 22 — Le Joker — est son défi : toutes les possibilités, à condition de sortir du chaos et de choisir une forme.",
+   "croisement_texte": "Son côté droit est un 18 — La Lune, la carte du second tour : son destin électoral est fait de brouillard et de rêve. Le 11 de l'année et le 6 du 18 avril lui restent extérieurs.",
+   "pronostic": "Résonance. Un 18 dans son côté droit comme un miroir de la Lune de mai : il voit le second tour, il n'y entre pas.",
+   "meta_description": "Serge Tinland : chemin de vie 9 (L'Ermite), ticún 22 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la mesure et la sanction. Son projet de « République citoyenne » veut juger les élites et rétablir l'équilibre.",
+   "droit_texte": "Son côté droit est un 18 — La Lune : le don de lire les rêves et les secrets enfouis. Le 18 est la carte du second tour : il la porte dans son année de naissance.",
+   "guematrie_texte": "La guématrie 27 se réduit à 9 — L'Ermite : la vérité solitaire, l'étude hors des instituts. Le nombre de celui qui écrit seul."
+  },
+  {
+   "nom": "Éric Zemmour",
+   "slug": "eric-zemmour",
+   "parti": "Reconquête",
+   "naissance": "31/08/1958",
+   "bio": "Journaliste et écrivain, il a fondé Reconquête en 2021 et obtenu 7,07 % des voix à la présidentielle de 2022.",
+   "profil": {
+    "jour": 4,
+    "mois": 8,
+    "annee": 5,
+    "chemin": 17,
+    "ticun": 1,
+    "guematrie": 35
+   },
+   "arcanes": {
+    "chemin": "L'Étoile",
+    "ticun": "Le Bateleur",
+    "annee": "L'Hiérophante",
+    "mois": "La Justice",
+    "jour": "L'Empereur"
+   },
+   "verdict": "Résonance",
+   "chemin_texte": "L'Étoile (17) : l'espoir, la foi dans un destin, la lumière qui guide les foules. Zemmour est un 17 de la conviction absolue, celle qui réchauffe ou qui brûle.",
+   "ticun_texte": "Son ticún 1 — Le Bateleur — est son défi : transformer la prédication en outil et en initiative, du verbe au pouvoir.",
+   "croisement_texte": "Son jour réduit est un 4 — L'Empereur, la carte du mois d'avril : l'ordre qu'il appelle de ses vœux est inscrit dans son jour de naissance. Son centre 8 ajoute la Justice.",
+   "pronostic": "Résonance. Le 4 d'avril répond à son jour, et le 17 de l'Étoile lui donne sa flamme ; la Force 11 de l'année, elle, n'est pas dans sa carte.",
+   "meta_description": "Éric Zemmour : chemin de vie 17 (L'Étoile), ticún 1 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la loi, le jugement, la sévérité. Son discours procède par condamnations et sentences.",
+   "droit_texte": "Son côté droit est un 5 — L'Hiérophante : le don de la parole doctrinale, la transmission d'un récit. L'écrivain polémiste prêche une mémoire.",
+   "guematrie_texte": "La guématrie 35 se réduit à 8 — La Justice : la même carte que son nombre central. Le nombre de la loi et de la balance."
+  },
+  {
+   "nom": "Xavier Bertrand",
+   "slug": "xavier-bertrand",
+   "parti": "Nous France / Les Républicains",
+   "naissance": "21/03/1965",
+   "bio": "Président du conseil régional des Hauts-de-France, ancien ministre, il a annoncé sa candidature hors primaire après avoir longtemps entretenu l'incertitude.",
+   "profil": {
+    "jour": 21,
+    "mois": 3,
+    "annee": 21,
+    "chemin": 9,
+    "ticun": 3,
+    "guematrie": 27
+   },
+   "arcanes": {
+    "chemin": "L'Ermite",
+    "ticun": "L'Impératrice",
+    "annee": "Le Monde",
+    "mois": "L'Impératrice",
+    "jour": "Le Monde"
+   },
+   "verdict": "Épreuve",
+   "chemin_texte": "L'Ermite (9) : l'ancien ministre devenu président de région, un parcours de longue patience et de distances prudentes avec les appareils. Le 9 de celui qui apprend seul.",
+   "ticun_texte": "Son ticún 3 — L'Impératrice — est son défi : faire naître la chaleur d'un projet commun, élargir le cercle des siens.",
+   "croisement_texte": "Ses nombres (9, 21, 3, 3) ne rejoignent aucun des quatre arcanes du scrutin. Le 6 de l'alliance et le 11 de l'année lui font défaut.",
+   "pronostic": "Épreuve. Le 9 de l'Ermite raconte le retrait et la mesure ; le calendrier 2027 demande l'alliance et la Force.",
+   "meta_description": "Xavier Bertrand : chemin de vie 9 (L'Ermite), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
+   "centre_texte": "Le mois de mars donne un nombre central 3 — L'Impératrice : la création, la communication, le faire grandir. Le président de région a bâti sa carrière sur des projets visibles.",
+   "droit_texte": "Son côté droit est un 21 — Le Monde : le don de la vision globale et du réseau. Le 21 relie les territoires et les langues.",
+   "guematrie_texte": "La guématrie 27 se réduit à 9 — L'Ermite : la vérité solitaire, la constance hors des appareils. Le nombre de celui qui avance seul."
+  }
+ ]
+}

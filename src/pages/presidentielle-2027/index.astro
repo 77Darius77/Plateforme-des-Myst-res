@@ -1,0 +1,207 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import data from '../../data/presidentielle-2027.json';
+
+const ORDRE: Record<string, number> = { 'Convergence': 0, 'Passage': 1, 'Résonance': 2, 'Épreuve': 3, 'Non calculable': 4 };
+const candidats = [...data.candidats].sort((a: any, b: any) => {
+  const d = ORDRE[a.verdict] - ORDRE[b.verdict];
+  return d !== 0 ? d : a.nom.localeCompare(b.nom, 'fr');
+});
+const groupes: Record<string, any[]> = {};
+for (const c of candidats) (groupes[c.verdict] ??= []).push(c);
+const comptes = Object.fromEntries(Object.entries(groupes).map(([k, v]) => [k, v.length]));
+
+const title = "Spéciale présidentielle 2027 — Les 37 candidats au crible de la numérologie et du tarot";
+const description = "Les 37 candidats déclarés à la présidentielle 2027 : chemin de vie, ticún et tirage croisé du tarot avec les arcanes du scrutin des 18 avril et 2 mai 2027.";
+const url = "https://plateforme-des-mysteres.com/presidentielle-2027/";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": title,
+  "description": description,
+  "author": { "@type": "Person", "name": "BlaiseG.", "url": "https://plateforme-des-mysteres.com/a-propos/" },
+  "inLanguage": "fr",
+  "url": url,
+  "mainEntityOfPage": { "@type": "WebPage", "@id": url },
+  "image": "https://plateforme-des-mysteres.com/images/og-default.png",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "publisher": { "@type": "Organization", "name": "Plateforme des Mystères", "url": "https://plateforme-des-mysteres.com" }
+};
+---
+
+<Layout
+  title={title}
+  description={description}
+  keywords="présidentielle 2027, candidats, numérologie, tarot, chemin de vie, ticún, Raúl Durán, présidentielle française"
+  canonicalPath="presidentielle-2027/"
+  jsonLd={jsonLd}
+  breadcrumb={[
+    { name: "Accueil", item: "https://plateforme-des-mysteres.com/" },
+    { name: "Spéciale présidentielle 2027", item: url }
+  ]}
+  useBlogStyles={true}
+>
+
+<article id="article" class="blog-article">
+
+  <h1>Spéciale présidentielle 2027</h1>
+  <p class="article-subtitle">
+    Les 37 candidats déclarés passés au crible de la numérologie cabalistique et d'un tirage croisé du tarot —
+    avec les arcanes du scrutin des 18 avril et 2 mai 2027.
+  </p>
+
+  <div class="article-meta-bar">
+    <span>📅 Décembre 2026</span>
+    <span>📖 12 min de lecture</span>
+    <span>🏷️ Présidentielle 2027 · Numérologie · Tarot</span>
+  </div>
+
+  <p>
+    À quatre mois du premier tour, ils sont <strong>37 candidats déclarés</strong> à briguer l'Élysée.
+    La numérologie ne dit pas qui gagnera — elle ne remplace pas les sondages ni le vote.
+    Mais elle offre une grille de lecture : celle des archétypes qui structurent une personne et un moment.
+    Ce dossier croise donc deux choses : le profil numérologique de chaque candidat (méthode de Raúl Durán)
+    et le profil du scrutin lui-même, lu comme un tirage de tarot.
+  </p>
+
+  <h2>Le scrutin en numérologie</h2>
+
+  <p>Les deux dates du scrutin donnent, selon la même méthode :</p>
+
+  <ul>
+    <li><strong>Premier tour — 18 avril 2027</strong> : 18 + 4 + 11 = 33 → <strong>6</strong>, <strong>Les Amoureux</strong>.
+      L'arcane du choix, de l'alliance et de la valeur. Le pays est invité à choisir ce à quoi il tient.</li>
+    <li><strong>Second tour — 2 mai 2027</strong> : 2 + 5 + 11 = 18, <strong>La Lune</strong>.
+      L'arcane des illusions, de l'image, de l'inconscient collectif : le moment où l'on ne distingue plus le rêve de la promesse.</li>
+    <li><strong>Année 2027</strong> : 2 + 0 + 2 + 7 = <strong>11</strong>, <strong>La Force</strong>.
+      L'énergie de la maîtrise, de l'intuition et de la tenue.</li>
+    <li><strong>Mois d'avril</strong> : <strong>4</strong>, <strong>L'Empereur</strong>.
+      La carte de l'ordre, de la structure et de l'autorité.</li>
+  </ul>
+
+  <p>
+    Quatre arcanes dessinent donc l'année : <strong>4 L'Empereur</strong>, <strong>6 Les Amoureux</strong>,
+    <strong>11 La Force</strong>, <strong>18 La Lune</strong>.
+  </p>
+
+  <h2>La méthode</h2>
+
+  <p>
+    Chaque date de naissance est réduite avec les règles du calculateur cabalistique du site :
+    le jour, le mois et l'année sont réduits à 22 maximum en somme de chiffres. Leur somme donne le
+    <strong>chemin de vie</strong> (l'arcane de destinée) ; l'année réduite est le <strong>côté droit</strong> (le don) ;
+    le mois est le <strong>nombre central</strong> ; l'écart décroissant entre les trois composants donne le
+    <strong>ticún</strong> (le défi d'âme). La guématrie est la somme de tous les chiffres de la date.
+  </p>
+
+  <p>
+    Le <strong>tirage croisé</strong> confronte ensuite l'arcane du candidat (son chemin de vie) et son défi (ticún)
+    aux quatre arcanes du scrutin. De cette confrontation naît un verdict :
+  </p>
+
+  <ul>
+    <li><strong>Convergence</strong> — le chemin de vie est l'un des quatre arcanes du scrutin {comptes['Convergence'] ?? 0} candidats.</li>
+    <li><strong>Passage</strong> — le ticún est l'un des quatre arcanes : le scrutin lui impose son nombre comme défi {comptes['Passage'] ?? 0} candidats.</li>
+    <li><strong>Résonance</strong> — le jour, le mois ou l'année de naissance porte l'un des quatre arcanes {comptes['Résonance'] ?? 0} candidats.</li>
+    <li><strong>Épreuve</strong> — aucun nombre de la date ne touche les arcanes du scrutin {comptes['Épreuve'] ?? 0} candidats.</li>
+  </ul>
+
+  <h2>Le palmarès ésotérique</h2>
+
+  <p>
+    Six candidats portent dans leur chemin de vie l'un des arcanes du scrutin 2027 :
+  </p>
+
+  <ul>
+    {groupes['Convergence']?.map((c: any) => (
+      <li>
+        <a href={`/presidentielle-2027/${c.slug}/`} style="color:var(--gold-text);"><strong>{c.nom}</strong></a>
+        ({c.parti}) — chemin de vie {c.profil.chemin}, {c.arcanes.chemin.split(' / ')[0]}
+      </li>
+    ))}
+  </ul>
+
+  <p>
+    Viennent ensuite les candidats du <strong>Passage</strong>, dont le ticún est l'un des arcanes du calendrier —
+    le scrutin les convoque sur leur défi :
+  </p>
+
+  <ul>
+    {groupes['Passage']?.map((c: any) => (
+      <li>
+        <a href={`/presidentielle-2027/${c.slug}/`} style="color:var(--gold-text);"><strong>{c.nom}</strong></a>
+        ({c.parti}) — ticún {c.profil.ticun}, {c.arcanes.ticun.split(' / ')[0]}
+      </li>
+    ))}
+  </ul>
+
+  <h2>Les 37 candidats</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Candidat</th>
+        <th>Parti</th>
+        <th>Chemin de vie</th>
+        <th>Ticún</th>
+        <th>Verdict</th>
+      </tr>
+    </thead>
+    <tbody>
+      {candidats.map((c: any) => (
+        <tr>
+          <td>
+            {c.profil
+              ? <a href={`/presidentielle-2027/${c.slug}/`} style="color:var(--gold-text);">{c.nom}</a>
+              : c.nom}
+          </td>
+          <td>{c.parti}</td>
+          <td>{c.profil ? `${c.profil.chemin} — ${c.arcanes.chemin.split(' / ')[0]}` : '—'}</td>
+          <td>{c.profil ? `${c.profil.ticun} — ${c.arcanes.ticun.split(' / ')[0]}` : '—'}</td>
+          <td>{c.verdict}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <h2>Sans date de naissance publique</h2>
+
+  <p>
+    Cinq candidats déclarés n'ont pas de date de naissance exacte publiée à ce jour : ils ne peuvent donc pas
+    recevoir de profil numérologique et figurent dans le tableau sans chiffres, par honnêteté de méthode.
+  </p>
+
+  <ul>
+    {groupes['Non calculable']?.map((c: any) => (
+      <li><strong>{c.nom}</strong> ({c.parti}) — {c.bio}</li>
+    ))}
+  </ul>
+
+  <h2>Périmètre et sources</h2>
+
+  <ul>
+    <li>Liste arrêtée au <strong>16 décembre 2026</strong> : candidats déclarés non retirés, d'après le trombinoscope
+      <a href="https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html" rel="nofollow noopener" target="_blank" style="color:var(--gold-text);">franceinfo</a>
+      (37 candidats au 3 décembre 2026), complété par la page Wikipédia « Candidatures à l'élection présidentielle française de 2027 ».</li>
+    <li><strong>Marine Tondelier</strong>, encore comptée parmi les 37 le 3 décembre, s'est retirée le 13 décembre 2026 après le ralliement des Écologistes à Jean-Luc Mélenchon : elle n'est pas dans ce dossier.</li>
+    <li><strong>Xavier Bertrand</strong>, absent du trombinoscope franceinfo au 3 décembre mais déclaré sur Wikipédia, est inclus.</li>
+    <li>Les dates de naissance viennent de Wikipédia et Wikidata, complétées par la presse pour quatre candidatures (Chevé, Collovati, Mikolajczak, Tinland).</li>
+    <li>La liste officielle ne sera connue qu'après les 500 parrainages, publiés par le Conseil constitutionnel au plus tard quatre semaines avant le premier tour.</li>
+  </ul>
+
+  <hr>
+
+  <p>
+    <em>Lecture symbolique : la numérologie et le tarot ne prédisent pas un résultat électoral.
+    Ils proposent une grille de lecture des tempéraments et des moments — à prendre comme telle.</em>
+  </p>
+
+  <p>
+    🔢 Calculez votre propre profil avec le <a href="/numerologie/cabalistique/" style="color:var(--gold-text);">calculateur de numérologie cabalistique</a> ·
+    🔮 Tirez les cartes sur la page <a href="/tarologie/" style="color:var(--gold-text);">tarologie</a>
+  </p>
+
+</article>
+</Layout>

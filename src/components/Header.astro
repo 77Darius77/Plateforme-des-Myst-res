@@ -10,6 +10,7 @@ const {
   logo = "Plateforme des Mystères",
   navLinks = [
     { href: "/blog/", text: "Blog" },
+    { href: "/presidentielle-2027/", text: "Présidentielle 2027" },
     { href: "/#portails", text: "Disciplines" },
     { href: "/boutique/", text: "Boutique" },
     { href: "/rapport/", text: "Votre Rapport Personnalisé" },
@@ -26,6 +27,7 @@ function isActive(linkHref: string, path: string): boolean {
   const linkClean = linkHref.replace(/^\/|\/$/g, '').split('#')[0];
   if (linkClean === '' && clean === '') return true;
   if (linkClean === 'blog' && clean.startsWith('blog')) return true;
+  if (linkClean === 'presidentielle-2027' && clean.startsWith('presidentielle-2027')) return true;
   if (linkClean === 'a-propos' && clean === 'a-propos') return true;
   if (linkClean === '#portails' && (clean.startsWith('numerologie') || clean.startsWith('tarologie') || clean.startsWith('astrologie') || clean.startsWith('oracles'))) return true;
   if (linkClean === 'rapport' && clean === 'rapport') return true;

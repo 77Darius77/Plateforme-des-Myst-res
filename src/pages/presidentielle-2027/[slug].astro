@@ -1,0 +1,263 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import AffiliateBooks from '../../components/AffiliateBooks.astro';
+import data from '../../data/presidentielle-2027.json';
+
+export function getStaticPaths() {
+  return data.candidats
+    .filter((c: any) => c.profil)
+    .map((c: any) => ({ params: { slug: c.slug }, props: { c } }));
+}
+
+const { c } = Astro.props;
+const p = c.profil;
+const MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+const [dd, mm, yyyy] = c.naissance.split('/').map(Number);
+const dateLongue = `${dd === 1 ? '1er' : dd} ${MOIS[mm - 1]} ${yyyy}`;
+
+const sumDigits = (n: number): number => String(n).split('').reduce((a, b) => a + Number(b), 0);
+
+const arcChemin = c.arcanes.chemin.split(' / ')[0];
+const arcDroit = c.arcanes.annee.split(' / ')[0];
+const arcCentre = c.arcanes.mois.split(' / ')[0];
+const arcTicun = c.arcanes.ticun.split(' / ')[0];
+const arcJour = c.arcanes.jour.split(' / ')[0];
+
+// Détail des réductions, formulations du blog
+const jourDetail = dd > 22
+  ? `${dd} → ${dd} > 22 → ${String(dd).split('').join(' + ')} = <strong>${p.jour}</strong> (${arcJour})`
+  : `${dd} ≤ 22 → <strong>${p.jour}</strong> (${arcJour} — conservé sans réduction)`;
+const firstYear = sumDigits(yyyy);
+const yearDigits = String(yyyy).split('').join(' + ');
+const anneeDetail = firstYear > 22
+  ? `${yearDigits} = ${firstYear} → ${firstYear} > 22 → ${String(firstYear).split('').join(' + ')} = <strong>${p.annee}</strong> (${c.arcanes.annee})`
+  : `${yearDigits} = ${firstYear} ≤ 22 → <strong>${p.annee}</strong> (${c.arcanes.annee} — inchangé)`;
+const brut = p.jour + p.mois + p.annee;
+const cheminDetail = brut > 22
+  ? `<strong>${p.jour} + ${p.mois} + ${p.annee} = ${brut}</strong> → ${brut} > 22 → ${String(brut).split('').join(' + ')} = <strong>${p.chemin}</strong>`
+  : `<strong>${p.jour} + ${p.mois} + ${p.annee} = ${brut}</strong> → ${brut} ≤ 22 → <strong>${p.chemin}</strong>`;
+
+const sorted = [p.jour, p.mois, p.annee].sort((a: number, b: number) => b - a);
+const step1 = sorted[0] - sorted[1];
+const step2 = step1 - sorted[2];
+const ticunLine = p.ticun === 22
+  ? `${sorted[0]} − ${sorted[1]} = ${step1} → ${step1} − ${sorted[2]} = 0 → <strong>22</strong>`
+  : `${sorted[0]} − ${sorted[1]} = ${step1} → ${step1} − ${sorted[2]} = <strong>${p.ticun}</strong>`;
+
+const digitsFull = `${String(dd).padStart(2, '0')}${String(mm).padStart(2, '0')}${yyyy}`.split('').join('+');
+
+const firstSentence = (s: string): string => {
+  const i = s.indexOf('. ');
+  return i === -1 ? s : s.slice(0, i + 1);
+};
+
+const memes = data.candidats
+  .filter((x: any) => x.slug !== c.slug && x.verdict === c.verdict && x.profil)
+  .slice(0, 3);
+
+const title = `${c.nom} : portrait numérologique — Présidentielle 2027`;
+const description = c.meta_description;
+const url = `https://plateforme-des-mysteres.com/presidentielle-2027/${c.slug}/`;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": `${c.nom} : portrait numérologique`,
+  "description": description,
+  "author": { "@type": "Person", "name": "BlaiseG.", "url": "https://plateforme-des-mysteres.com/a-propos/" },
+  "inLanguage": "fr",
+  "url": url,
+  "mainEntityOfPage": { "@type": "WebPage", "@id": url },
+  "image": "https://plateforme-des-mysteres.com/images/og-default.png",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "publisher": { "@type": "Organization", "name": "Plateforme des Mystères", "url": "https://plateforme-des-mysteres.com" }
+};
+---
+
+<Layout
+  title={title}
+  description={description}
+  keywords={`${c.nom}, présidentielle 2027, numérologie, portrait, analyse, chemin de vie, ticún, archétypes, Raúl Durán, tarot, ${arcChemin}`}
+  canonicalPath={`presidentielle-2027/${c.slug}/`}
+  jsonLd={jsonLd}
+  breadcrumb={[
+    { name: "Accueil", item: "https://plateforme-des-mysteres.com/" },
+    { name: "Spéciale présidentielle 2027", item: "https://plateforme-des-mysteres.com/presidentielle-2027/" },
+    { name: `${c.nom} : portrait numérologique`, item: url }
+  ]}
+  useBlogStyles={true}
+  scripts={["/assets/js/blog.js"]}
+>
+
+<article id="article" class="blog-article">
+
+  <h1>{c.nom} : portrait numérologique</h1>
+  <p class="article-subtitle">
+    Chemin de vie {p.chemin} ({arcChemin}), côté droit {p.annee} ({arcDroit}), nombre central {p.mois} ({arcCentre}), ticún {p.ticun} ({arcTicun}) — la numérologie cabalistique éclaire le profil de {c.nom} ({c.parti}), croisé avec le scrutin de 2027.
+  </p>
+
+  <div class="article-meta-bar">
+    <span>📅 Décembre 2026</span>
+    <span>📖 7 min de lecture</span>
+    <span>🏷️ Spéciale présidentielle 2027 · Numérologie</span>
+  </div>
+
+  <h2>La date de naissance de {c.nom}</h2>
+
+  <p>
+    <strong>{c.nom}</strong> est né(e) le <strong>{dateLongue}</strong>. {c.bio}
+    Sa date de naissance, analysée selon la méthode de Raúl Durán, dessine un profil numérologique cohérent avec son parcours politique.
+  </p>
+
+  <hr>
+
+  <h2>Le calcul pas à pas</h2>
+
+  <h3>1. Réduction des composants</h3>
+
+  <ul>
+    <li><strong>Jour</strong> : <span set:html={jourDetail} /></li>
+    <li><strong>Mois</strong> : {mm} → <strong>{p.mois}</strong> ({arcCentre})</li>
+    <li><strong>Année</strong> : <span set:html={anneeDetail} /></li>
+  </ul>
+
+  <h3>2. Chemin de vie (personnalité profonde)</h3>
+
+  <p><span set:html={cheminDetail} /></p>
+
+  <p>{c.chemin_texte}</p>
+
+  <h3>3. Le nombre central : le {p.mois} — {arcCentre}</h3>
+
+  <p>{c.centre_texte}</p>
+
+  <h3>4. Le côté droit (dons) : le {p.annee} — {arcDroit}</h3>
+
+  <p>{c.droit_texte}</p>
+
+  <h3>5. Le ticún : {p.ticun} — {arcTicun}</h3>
+
+  <p>Calcul du ticún : nombres triés en ordre décroissant — <strong>{sorted.join(', ')}</strong>.</p>
+
+  <p><span set:html={ticunLine} /></p>
+
+  <p>{c.ticun_texte}</p>
+
+  <hr>
+
+  <h2>La guématrie de la date : {p.guematrie}</h2>
+
+  <p>La somme de tous les chiffres de la date ({digitsFull}) donne <strong>{p.guematrie}</strong>.</p>
+
+  <p>{c.guematrie_texte}</p>
+
+  <hr>
+
+  <h2>Le tirage croisé du scrutin 2027</h2>
+
+  <p>
+    Le <strong>premier tour</strong>, le 18 avril 2027, donne 18 + 4 + 11 = 33 → <strong>6</strong>, <strong>Les Amoureux</strong>.
+    Le <strong>second tour</strong>, le 2 mai 2027, donne 2 + 5 + 11 = 18, <strong>La Lune</strong>.
+    L'année 2027 se réduit à <strong>11</strong>, <strong>La Force</strong>, et le mois d'avril à <strong>4</strong>, <strong>L'Empereur</strong>.
+  </p>
+
+  <p>{c.croisement_texte}</p>
+
+  <h3>Pronostic : {c.verdict}</h3>
+
+  <p>{c.pronostic}</p>
+
+  <hr>
+
+  <h2>Tableau récapitulatif</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Élément</th>
+        <th>Nombre</th>
+        <th>Archétype</th>
+        <th>Interprétation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Personnalité profonde (brute)</td>
+        <td><strong>{brut}</strong></td>
+        <td>Synthèse</td>
+        <td>La somme brute des composants avant réduction</td>
+      </tr>
+      <tr>
+        <td>Chemin de vie (réduit)</td>
+        <td><strong>{p.chemin}</strong></td>
+        <td>{arcChemin}</td>
+        <td>{firstSentence(c.chemin_texte)}</td>
+      </tr>
+      <tr>
+        <td>Côté droit (don)</td>
+        <td><strong>{p.annee}</strong></td>
+        <td>{arcDroit}</td>
+        <td>{firstSentence(c.droit_texte)}</td>
+      </tr>
+      <tr>
+        <td>Nombre central</td>
+        <td><strong>{p.mois}</strong></td>
+        <td>{arcCentre}</td>
+        <td>{firstSentence(c.centre_texte)}</td>
+      </tr>
+      <tr>
+        <td>Ticún</td>
+        <td><strong>{p.ticun}</strong></td>
+        <td>{arcTicun}</td>
+        <td>{firstSentence(c.ticun_texte)}</td>
+      </tr>
+      <tr>
+        <td>Guématrie</td>
+        <td><strong>{p.guematrie}</strong></td>
+        <td>Guématrie de la date</td>
+        <td>{firstSentence(c.guematrie_texte)}</td>
+      </tr>
+      <tr>
+        <td>Croisement scrutin 2027</td>
+        <td><strong>{p.chemin}</strong></td>
+        <td>{c.verdict}</td>
+        <td>{firstSentence(c.croisement_texte)}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <blockquote>
+    <strong>{c.pronostic}</strong>
+  </blockquote>
+
+  <p>
+    Le profil numérologique de {c.nom} dessine un être dont le chemin de vie est le {p.chemin} ({arcChemin}),
+    le don le {p.annee} ({arcDroit}), le nombre central le {p.mois} ({arcCentre}) et le ticún le {p.ticun} ({arcTicun}).
+    {c.chemin_texte} Face au scrutin de 2027, son verdict est : <strong>{c.verdict}</strong>.
+  </p>
+
+  <AffiliateBooks books={[
+    { title: "La Voie du tarot", author: "Alejandro Jodorowsky & Marianne Costa", description: "L'approche du tarot de Marseille comme voie de connaissance de soi et des archétypes.", searchTerm: "La Voie du tarot Jodorowsky" },
+    { title: "Le Prince", author: "Nicolas Machiavel", description: "Le classique de la pensée politique sur le pouvoir, sa conquête et sa conservation.", searchTerm: "Le Prince Machiavel" },
+    { title: "L'homme et ses symboles", author: "Carl Gustav Jung", description: "Archétypes et symboles — les structures profondes de l'inconscient.", searchTerm: "Jung l'homme et ses symboles" }
+  ]} />
+
+  <div class="article-footer">
+    <p>🔢 Calculez votre propre profil avec le <a href="/numerologie/cabalistique/" style="color:var(--gold-text);">calculateur de numérologie</a>.</p>
+    <p>🔮 Comparez avec les autres écoles sur le <a href="/numerologie/calculateur/" style="color:var(--gold-text);">calculateur multi-écoles</a>.</p>
+    <p>📚 Spéciale présidentielle 2027 : <a href="/presidentielle-2027/" style="color:var(--gold-text);">les 37 candidats au crible de la numérologie et du tarot</a>{memes.length > 0 && ' · '}{memes.map((m: any, i: number) => (
+      <span>
+        <a href={`/presidentielle-2027/${m.slug}/`} style="color:var(--gold-text);">{m.nom}</a>{i < memes.length - 1 ? ' · ' : ''}
+      </span>
+    ))}</p>
+    <a href="/presidentielle-2027/" class="back-link">← Retour à la spéciale présidentielle 2027</a>
+  </div>
+
+</article>
+
+  <p slot="sources" style="color:#64748b;font-size:0.75rem;margin-bottom:0.8rem;">
+    Sources : trombinoscope franceinfo « Présidentielle 2027 : les candidats déclarés » (03/12/2026) · Wikipédia, « Candidatures à l'élection présidentielle française de 2027 » et notice biographique · Wikidata (date de naissance) · Méthode Raúl Durán (numérologie cabalistique)
+  </p>
+
+</Layout>
