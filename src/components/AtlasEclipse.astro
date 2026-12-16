@@ -1,0 +1,53 @@
+---
+// Gravure vectorielle décorative : ce dessin n’est pas une carte du ciel.
+const ticks = Array.from({ length: 120 }, (_, i) => ({ angle: i * 3, major: i % 10 === 0, middle: i % 5 === 0 }));
+const stars = Array.from({ length: 117 }, (_, i) => ({
+  x: 23 + ((i * 109 + i * i * 47) % 555), y: 21 + ((i * 173 + i * i * 13) % 553),
+  r: i % 17 === 0 ? 1.9 : i % 3 === 0 ? 1.05 : .6, opacity: .2 + (i % 7) / 12,
+}));
+---
+<svg class="eclipse-art" viewBox="0 0 600 600" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="engraving" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#70edf5"/><stop offset=".46" stop-color="#c695ff"/><stop offset=".78" stop-color="#f3a3b1"/><stop offset="1" stop-color="#ffe19a"/>
+    </linearGradient>
+    <radialGradient id="plate-halo">
+      <stop offset=".36" stop-color="#9f5bff" stop-opacity="0"/><stop offset=".5" stop-color="#b65dff" stop-opacity=".35"/><stop offset=".87" stop-color="#5c36bc" stop-opacity=".11"/><stop offset="1" stop-color="#5c36bc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring-flare" x1="0%" y1="3%" x2="100%" y2="90%">
+      <stop stop-color="#a774ff"/><stop offset=".37" stop-color="#511f87"/><stop offset=".64" stop-color="#ec89be"/><stop offset=".83" stop-color="#fff2b2"/><stop offset="1" stop-color="#8ce9ff"/>
+    </linearGradient>
+    <radialGradient id="obscura" cx="35%" cy="21%" r="85%"><stop stop-color="#241541"/><stop offset=".66" stop-color="#100d25"/><stop offset="1" stop-color="#080719"/></radialGradient>
+    <radialGradient id="jewel"><stop stop-color="#fffbe0" stop-opacity=".95"/><stop offset=".23" stop-color="#ffe2a5" stop-opacity=".55"/><stop offset="1" stop-color="#ffb8a0" stop-opacity="0"/></radialGradient>
+    <filter id="diffuse-flare" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <circle cx="300" cy="300" r="296" fill="url(#plate-halo)"/>
+  {stars.map(s => <circle cx={s.x} cy={s.y} r={s.r} opacity={s.opacity} fill="#e3e1ff"/>)}
+  <g fill="none" stroke="url(#engraving)">
+    <circle cx="300" cy="300" r="238" stroke-dasharray="1 6" opacity=".35"/>
+    <circle cx="300" cy="300" r="218" opacity=".55"/>
+    <circle cx="300" cy="300" r="199" opacity=".25"/>
+    <circle cx="300" cy="300" r="165" stroke-dasharray="2 8" opacity=".35"/>
+    <path d="M300 32V568M32 300H568M119 119L481 481M119 481L481 119" opacity=".22" stroke-dasharray="3 7"/>
+    <path d="M300 82L489 409H111Z M300 518L489 191H111Z" opacity=".31"/>
+    <ellipse cx="300" cy="300" rx="266" ry="118" transform="rotate(-28 300 300)" opacity=".54"/>
+    <ellipse cx="300" cy="300" rx="266" ry="124" transform="rotate(-28 300 300)" opacity=".25"/>
+    {ticks.map(({angle, major, middle}) => <line x1="300" y1="85" x2="300" y2={major ? 101 : middle ? 96 : 91} transform={`rotate(${angle} 300 300)`} opacity={major ? .94 : .38}/>)}
+  </g>
+  <g fill="#d7cef8" font-family="system-ui" font-size="10" letter-spacing="4" text-anchor="middle">
+    <text x="300" y="57">N</text><text x="548" y="304">E</text><text x="300" y="552">S</text><text x="52" y="304">O</text>
+  </g>
+  <g fill="#d3baff">
+    <path d="M445 109l2 9 9 2-9 2-2 9-2-9-9-2 9-2z M153 460l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/>
+    <circle cx="116" cy="403" r="5" fill="#79ddeb"/><circle cx="491" cy="204" r="6" fill="#ecc2ea"/>
+  </g>
+  <circle cx="300" cy="300" r="125" fill="none" stroke="url(#ring-flare)" stroke-width="27" filter="url(#diffuse-flare)" opacity=".77"/>
+  <circle cx="300" cy="300" r="123" fill="url(#obscura)" stroke="url(#ring-flare)" stroke-width="4"/>
+  <circle cx="300" cy="300" r="113" fill="none" stroke="#be9eec" stroke-opacity=".18" stroke-dasharray="1 3"/>
+  <path d="M229 329 Q297 381 373 335 M238 342 Q308 395 364 347 M267 371 Q313 403 346 366 M236 297Q306 335 371 298" fill="none" stroke="#b28beb" stroke-opacity=".1"/>
+  <circle cx="394" cy="379" r="42" fill="url(#jewel)"/>
+  <path d="M394 350l3 26 26 3-26 3-3 26-3-26-26-3 26-3z" fill="#ffeeb4" opacity=".88"/>
+  <circle cx="394" cy="379" r="5" fill="#fff9df"/>
+  <text x="300" y="308" fill="#f1e6ff" fill-opacity=".94" font-family="Georgia,serif" font-size="38" text-anchor="middle" letter-spacing="4">MMXXVII</text>
+  <text x="300" y="333" fill="#d7bff1" font-family="system-ui" font-size="11" text-anchor="middle" letter-spacing="3">ATLAS ANNUEL</text>
+</svg>

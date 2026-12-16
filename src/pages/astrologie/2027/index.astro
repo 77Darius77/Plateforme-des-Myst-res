@@ -1,0 +1,167 @@
+---
+import Eclipse from '../../../components/AtlasEclipse.astro';
+import data from '../../../data/atlas-2027.json';
+import readings from '../../../data/atlas-2027-lectures.json';
+import sky from '../../../data/atlas-2027-ciel.json';
+import './atlas.css';
+
+const seasons = ['hiver','hiver','printemps','printemps','printemps','ete','ete','ete','automne','automne','automne','hiver'];
+const abbr = ['Janv.','Févr.','Mars','Avr.','Mai','Juin','Juil.','Août','Sept.','Oct.','Nov.','Déc.'];
+const scopes = ['Personnel','Relationnel','Professionnel'];
+const title = '2027 : L’année de la transformation — L’Atlas des Mystères';
+const description = 'Almanach 2027 gratuit : douze mois personnalisés avec la numérologie et le tarot, et un calendrier du ciel expliqué. Votre date reste sur votre appareil.';
+const canonical = 'https://plateforme-des-mysteres.com/astrologie/2027/';
+const shareImage = 'https://plateforme-des-mysteres.com/images/atlas-2027-partage.png';
+const metadata = {
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: title, description,
+  url: canonical, image: shareImage, inLanguage: 'fr', applicationCategory: 'LifestyleApplication',
+  operatingSystem: 'Any', isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+  publisher: { '@type': 'Organization', name: 'Plateforme des Mystères', url: 'https://plateforme-des-mysteres.com/' },
+};
+const skyByMonth = new Map(sky.map(({ mois, ...entry }) => [mois, entry]));
+const months = data.months.map(({ n, name }) => {
+  const ciel = skyByMonth.get(n);
+  if (!ciel?.titre || !ciel?.lecture || !ciel?.geste || !ciel?.reperes?.length) {
+    throw new Error(`Lecture du ciel manquante pour ${name}`);
+  }
+  return { n, name, ciel: { titre: ciel.titre, geste: ciel.geste } };
+});
+const payload = JSON.stringify({ yearNumber: data.yearNumber, arch: data.arch, months, readings }).replace(/</g, '\\u003c');
+---
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'" />
+  <link rel="preload" href="/images/tarot/atlas-2027.webp" as="image" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="Plateforme des Mystères" />
+  <meta property="og:image" content={shareImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Gravure d’éclipse et titre 2027 : L’année de la transformation" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={shareImage} />
+  <script type="application/ld+json" set:html={JSON.stringify(metadata)}></script>
+</head>
+<body>
+  <a href="#main" class="skip">Aller au contenu</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" opacity=".55"/><path d="M16 5l2.5 8.5L27 16l-8.5 2.5L16 27l-2.5-8.5L5 16l8.5-2.5Z" fill="currentColor"/></svg><span>Plateforme des Mystères<small>ÉDITION 2027</small></span></a>
+      <nav aria-label="Dans l’almanach"><a href="#ciel">Le ciel</a><a href="#calc" class="nav-cta">Ton année <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="titre">
+      <div class="hero-copy">
+        <p class="eyebrow ruled">Almanach interactif <span>01 / Édition annuelle</span></p>
+        <h1 id="titre"><span class="hero-year">2027</span><span class="hero-title">L’année de la<br /><em>transformation</em></span></h1>
+        <p class="intro">Douze mois à explorer à partir de votre date de naissance. Pour chaque mois, un arcane, trois pistes de réflexion et les rendez-vous du ciel.</p>
+        <div class="hero-actions"><a class="button" href="#calc">Ouvrir mon atlas <span aria-hidden="true">↘</span></a><a class="quiet-link" href="#ciel">Explorer le ciel</a></div>
+        <p class="privacy">Gratuit <span>·</span> Sans compte <span>·</span> Calcul sur votre appareil</p>
+      </div>
+      <figure class="hero-plate">
+        <div class="plate-index"><span>FIG. 01</span><span>ÉTÉ 2027</span></div>
+        <Eclipse />
+        <figcaption><span>ILLUSTRATION · ÉCLIPSE SOLAIRE</span><strong>02 AOÛT 2027</strong></figcaption>
+      </figure>
+    </section>
+
+    <ul class="edition" aria-label="Repères de l’édition">
+      <li><strong>11</strong><span><small>NUMÉROLOGIE</small>La Force · arcane de 2027</span></li>
+      <li><strong>13</strong><span><small>SYMBOLIQUE</small>Le Phénix · arcane du 1<sup>er</sup> janvier</span></li>
+      <li><strong>12</strong><span><small>PARCOURS</small>Mois à explorer à votre rythme</span></li>
+    </ul>
+
+    <section id="calc" class="entry" aria-labelledby="entry-title">
+      <div><p class="eyebrow ruled">Votre atlas <span>02 / Personnaliser</span></p><h2 id="entry-title">Par où commence<br /> <em>votre année ?</em></h2><p>Entrez votre date de naissance, puis explorez votre année sous l’angle qui compte pour vous.</p></div>
+      <form id="atlas-form" aria-describedby="date-privacy" autocomplete="off">
+        <label for="dob">Date de naissance</label>
+        <div class="form-row"><input id="dob" type="date" min="1900-01-01" required autocomplete="off" /><button class="button" id="atlas-submit" type="submit" disabled>Voir mon année <span aria-hidden="true">→</span></button></div>
+        <p class="privacy" id="date-privacy">Votre date n’est ni envoyée ni conservée.</p>
+        <button type="button" id="demo" class="text-button" disabled>Voir un exemple sans saisir de date ↗</button>
+        <noscript><p>Activez JavaScript pour calculer votre atlas. Le ciel de l’année reste lisible ci-dessous.</p></noscript>
+      </form>
+    </section>
+
+    <section class="result" id="result" aria-labelledby="result-title" hidden>
+      <div class="section-head"><div><p class="eyebrow ruled">Atlas personnel <span>03 / Explorer</span></p><h2 id="result-title" tabindex="-1">Votre <em>2027</em></h2></div><button type="button" class="outline" id="print">Imprimer les douze mois</button></div>
+      <div class="year-ticket"><figure><svg id="year-card" role="img" width="140" height="236" viewBox="0 0 140 236" overflow="hidden"><image href="/images/tarot/atlas-2027.webp" width="840" height="944"/></svg></figure><div><p id="mode" class="eyebrow"></p><h3 id="year-title"></h3><p id="year-line"></p></div><div class="year-trace"><span class="eyebrow">CHEMIN DE VIE</span><strong id="life"></strong><span id="life-line"></span></div></div>
+      <div class="workbench">
+        <aside class="orbit-pane" id="carte-des-mois" aria-labelledby="orbit-title">
+          <p class="eyebrow">CARTE DES DOUZE MOIS</p><h3 id="orbit-title">Le cycle annuel</h3><p class="muted orbit-help">Sélectionnez un mois. Le tracé s’éloigne du centre à mesure que la vibration augmente.</p>
+          <div class="orbit">
+            <svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="156" class="ring-main"/><circle cx="200" cy="200" r="132"/><circle cx="200" cy="200" r="108" stroke-dasharray="2 6"/><path d="M200 44v312M44 200h312M90 90l220 220M90 310L310 90"/><polygon id="orbit-shape" points=""/></svg>
+            <div class="orbit-center"><span class="eyebrow" id="orbit-month"></span><strong id="orbit-value"></strong><small>Vibration</small></div>
+            {data.months.map((m, i) => <button type="button" class={`orbit-node ${seasons[i]}`} data-month={i} aria-pressed={i === 0 ? 'true' : 'false'} style={`--x:${50 + 39 * Math.sin(i * Math.PI / 6)}%;--y:${50 - 39 * Math.cos(i * Math.PI / 6)}%`}><span>{abbr[i]}</span><strong></strong></button>)}
+          </div>
+          <p class="legend"><span class="hiver">Hiver</span><span class="printemps">Printemps</span><span class="ete">Été</span><span class="automne">Automne</span></p>
+        </aside>
+        <article id="month-panel" class="chapter hiver" aria-labelledby="month-title">
+          <div class="chapter-nav"><span id="month-index" class="eyebrow"></span><div class="step-buttons"><button id="previous" type="button" class="outline" aria-label="Mois précédent">←</button><button id="next" type="button" class="outline" aria-label="Mois suivant">→</button></div></div>
+          <div class="chapter-title"><div><p id="season" class="eyebrow season-label"></p><h3 id="month-title" tabindex="-1"></h3><p id="month-arc" class="arc-name"></p><p id="month-theme" class="theme"></p></div><figure><svg id="month-card" role="img" width="140" height="236" viewBox="0 0 140 236" overflow="hidden"><image href="/images/tarot/atlas-2027.webp" width="840" height="944"/></svg></figure></div>
+          <fieldset class="scopes"><legend class="eyebrow">ANGLE DE LECTURE</legend>{scopes.map((scope,i) => <label><input type="radio" name="angle" value={i} checked={i === 0} /><span>{scope}</span></label>)}</fieldset>
+          <div class="prompt"><span class="eyebrow">UNE PISTE POUR VOUS</span><p id="month-reading"></p></div>
+          <details class="traits"><summary>Atout et point de vigilance</summary><p id="month-strength"></p><p id="month-shadow"></p></details>
+          <div class="chapter-sky">
+            <span class="eyebrow">LE CIEL DU MOIS · COMMUN À TOUS</span>
+            <p id="month-sky-theme"></p>
+            <a id="month-sky-link" class="quiet-link" href="#ciel">Lire les repères et la piste du mois ↗</a>
+          </div>
+          <a class="quiet-link back-orbit" href="#carte-des-mois">↑ Revenir à la carte des mois</a>
+        </article>
+      </div>
+      <p class="sr-only" id="atlas-status" role="status"></p>
+      <div id="print-months" class="print-only"></div>
+    </section>
+
+    <section id="ciel" class="sky-section" aria-labelledby="sky-title">
+      <div class="section-head"><div><p class="eyebrow ruled">Calendrier commun <span>04 / Le ciel</span></p><h2 id="sky-title">Le ciel de <em>2027</em></h2></div><p>Que se passe-t-il dans le ciel, comment l’astrologie le lit-elle et qu’est-ce qui peut vous être utile ? Trois réponses pour chaque mois, sans date de naissance.</p></div>
+      <div class="sky-grid">
+        {months.map((m, i) => {
+          const entry = skyByMonth.get(m.n)!;
+          return <details id={`ciel-mois-${m.n}`} class={`sky-item ${seasons[i]}`} name="calendrier" open={i === 0}>
+            <summary>
+              <span class="sky-index" aria-hidden="true">{String(m.n).padStart(2, '0')}</span>
+              <strong>{m.name}</strong><span class="sky-theme">{entry.titre}</span><span class="sky-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="sky-body">
+              <div class="sky-facts"><h3>Dans le ciel</h3><ul>{entry.reperes.map(item => <li>{item}</li>)}</ul></div>
+              <div class="sky-reflection"><h3>Lecture astrologique</h3><p>{entry.lecture}</p></div>
+              <div class="sky-action"><h3>À essayer</h3><p>{entry.geste}</p></div>
+            </div>
+          </details>;
+        })}
+      </div>
+      <details class="sky-notes">
+        <summary>Comprendre les termes et consulter les sources</summary>
+        <dl><div><dt>Rétrogradation</dt><dd>Vue depuis la Terre, une planète semble reculer parmi les étoiles. Elle ne change pas de sens sur son orbite.</dd></div><div><dt>Aspect astrologique</dt><dd>Écart entre les longitudes de deux planètes sur le trajet apparent du Soleil : 60° pour un sextile, 90° pour un carré, 120° pour un trigone.</dd></div></dl>
+        <p>Dates et heures en heure de Paris. Calcul des positions et de la visibilité locale : Astronomy Engine. <a href="https://science.nasa.gov/eclipses/future-eclipses" class="quiet-link">Calendrier des éclipses (NASA)</a> · <a href="https://science.nasa.gov/eclipses/safety/" class="quiet-link">Observer le Soleil en sécurité (NASA)</a>.</p>
+        <p>Les lectures astrologiques sont symboliques : elles ne prédisent pas d’événement et ne sont pas des effets physiques démontrés.</p>
+      </details>
+    </section>
+
+    <section class="method" aria-labelledby="method-title">
+      <div><p class="eyebrow ruled">05 / Repères</p><h2 id="method-title">Comment <em>lire</em> l’atlas ?</h2></div>
+      <div><details><summary>D’où vient mon nombre ?</summary><p>On réduit les nombres supérieurs à 22 en additionnant leurs chiffres jusqu’à obtenir un nombre de 1 à 22. Le chemin de vie additionne le jour, le mois et l’année de naissance, réduits séparément. Dans l’année personnelle, l’année de naissance est remplacée par 11 (2 + 0 + 2 + 7). Notre convention pour l’almanach : multiplier le chemin de vie par le numéro du mois, puis réduire le résultat.</p></details><details><summary>Pourquoi certaines cartes se répètent-elles ?</summary><p>Deux mois peuvent donner la même vibration. Dans ce cas, ils ont le même arcane et la même piste symbolique, mais leur calendrier du ciel est différent. Les cartes ne sont pas tirées au hasard. Le nombre suit la nomenclature Durán du site ; la numérotation imprimée sur les illustrations Rider-Waite peut différer, notamment pour La Force et La Justice.</p></details><details><summary>Est-ce un thème natal ou une prédiction ?</summary><p>Non. Les dates du ciel et la lecture symbolique sont présentées séparément. Les pistes de réflexion ne prédisent pas ce qui vous arrivera.</p></details></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Plateforme des Mystères · Almanach 2027</span><a href="/astrologie/">Explorer l’astrologie ↗</a><a href="/">Retour à l’accueil ↗</a></footer>
+  <script type="application/json" id="atlas-data" set:html={payload}></script>
+  <script>import '../../../scripts/atlas-2027.js';</script>
+</body>
+</html>

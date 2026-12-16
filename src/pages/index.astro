@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import AtlasAccueil from '../components/AtlasAccueil.astro';
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -30,12 +31,15 @@ const jsonLd = {
     Numérologie, tarologie, astrologie, oracles — des outils ancestraux<br>
     pour une connaissance de soi profonde. Calculez, tirez, explorez.
   </p>
+  <a class="atlas-jump" href="/astrologie/2027/">Dossier 2027 · L’année de la transformation <span aria-hidden="true">↗</span></a>
   <div class="hero-cta-group">
     <a href="/numerologie/cabalistique/" class="hero-btn-primary">✦ Calculer mon Chemin de Vie</a>
     <a href="/tarologie/marseille/trois-cartes/" class="hero-btn-secondary">🃏 Tirer le Tarot</a>
     <a href="/numerologie/prenom/" class="hero-btn-secondary">Analyser mon Prénom</a>
   </div>
 </section>
+
+<AtlasAccueil />
 
 <!-- ═══════════ TIRAGE DU JOUR ═══════════ -->
 <section id="tirage-jour">
@@ -308,13 +312,26 @@ const jsonLd = {
   padding: 6rem 1.5rem 4rem;
   position: relative;
 }
+.atlas-jump {
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+  margin:0 0 1.2rem;
+  min-height:36px;
+  color:var(--gold-text);
+  font-size:.84rem;
+  font-weight:600;
+  text-underline-offset:.28em;
+}
+.atlas-jump:hover{text-decoration:underline}
+.atlas-jump:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 #hero-landing::before {
   content: '';
   position: absolute;
   top: -10%;
   left: 50%;
   transform: translateX(-50%);
-  width: 600px;
+  width: min(600px, 100%);
   height: 400px;
   background: radial-gradient(ellipse, rgba(223,178,108,0.07) 0%, transparent 70%);
   pointer-events: none;

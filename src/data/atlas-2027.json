@@ -1,0 +1,256 @@
+{
+  "year": 2027,
+  "yearNumber": 11,
+  "arch": {
+    "1": {
+      "name": "Le Bateleur",
+      "force": "Leader, pionnier, indépendance",
+      "shadow": "Égoïsme, domination"
+    },
+    "2": {
+      "name": "La Papesse",
+      "force": "Coopération, diplomatie, patience",
+      "shadow": "Dépendance affective"
+    },
+    "3": {
+      "name": "L'Impératrice",
+      "force": "Communication, créativité, joie",
+      "shadow": "Dispersion, superficialité"
+    },
+    "4": {
+      "name": "L'Empereur",
+      "force": "Structure, ordre, discipline",
+      "shadow": "Rigidité, peur du changement"
+    },
+    "5": {
+      "name": "L'Hiérophante",
+      "force": "Liberté, aventure, adaptabilité",
+      "shadow": "Instabilité, excès"
+    },
+    "6": {
+      "name": "Les Amoureux",
+      "force": "Responsabilité, famille, service",
+      "shadow": "Mensonge (6↔9)"
+    },
+    "7": {
+      "name": "Le Mystère",
+      "force": "Sagesse intérieure, analyse, spiritualité",
+      "shadow": "Isolement, froideur"
+    },
+    "8": {
+      "name": "La Justice",
+      "force": "Pouvoir, conquête, stratégie",
+      "shadow": "Avidité, manipulation"
+    },
+    "9": {
+      "name": "L'Ermite",
+      "force": "Vérité, sagesse universelle",
+      "shadow": "Mensonge (9↔6)"
+    },
+    "10": {
+      "name": "La Roue de Fortune",
+      "force": "Compréhension : jamais seul·e",
+      "shadow": "Peur de la solitude"
+    },
+    "11": {
+      "name": "La Force",
+      "force": "Intuition, connexion inter-mondes",
+      "shadow": "Dépendance, nier son intuition"
+    },
+    "12": {
+      "name": "Le Pendu",
+      "force": "Sacrifice, grande capacité de travail",
+      "shadow": "Esclavage — ne pas savoir dire non"
+    },
+    "13": {
+      "name": "L'Arcane Sans Nom",
+      "force": "Transformation, Amour (Ahavá), le Phénix",
+      "shadow": "Transformation douloureuse prolongée"
+    },
+    "14": {
+      "name": "Tempérance",
+      "force": "Engagement, respect des contrats",
+      "shadow": "Fuir les engagements"
+    },
+    "15": {
+      "name": "Le Diable",
+      "force": "Passion (tous domaines)",
+      "shadow": "Addictions, surtout sexuelles"
+    },
+    "16": {
+      "name": "La Maison-Dieu",
+      "force": "Perfectionnisme sain, excellence",
+      "shadow": "Auto-exigence excessive, souffrance"
+    },
+    "17": {
+      "name": "L'Étoile",
+      "force": "Douceur, tactilité, chaleur humaine",
+      "shadow": "Froideur, absence de contact"
+    },
+    "18": {
+      "name": "La Lune",
+      "force": "Décodage des secrets familiaux, rêves",
+      "shadow": "Secrets non révélés, ombre familiale"
+    },
+    "19": {
+      "name": "Le Soleil",
+      "force": "Rayonnement, exemplarité, conscience",
+      "shadow": "Implosion, problème d'estime de soi"
+    },
+    "20": {
+      "name": "Le Jugement",
+      "force": "Reconnaissance, titres, diplômes",
+      "shadow": "« Qui est mon père ? » — absence"
+    },
+    "21": {
+      "name": "Le Monde",
+      "force": "Vision globale, langues, liberté",
+      "shadow": "Esclavage, ne pas se sentir libre"
+    },
+    "22": {
+      "name": "Le Joker",
+      "force": "Le Joker — toutes possibilités, libre arbitre",
+      "shadow": "Chaos, dispersion, chaos sexuel"
+    }
+  },
+  "cards": [
+    {
+      "num": 1,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_01_Magician.webp"
+    },
+    {
+      "num": 2,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_02_High_Priestess.webp"
+    },
+    {
+      "num": 3,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_03_Empress.webp"
+    },
+    {
+      "num": 4,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_04_Emperor.webp"
+    },
+    {
+      "num": 5,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp"
+    },
+    {
+      "num": 6,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_06_Lovers.webp"
+    },
+    {
+      "num": 7,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_07_Chariot.webp"
+    },
+    {
+      "num": 8,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_11_Justice.webp"
+    },
+    {
+      "num": 9,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_09_Hermit.webp"
+    },
+    {
+      "num": 10,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_10_Wheel_of_Fortune.webp"
+    },
+    {
+      "num": 11,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp"
+    },
+    {
+      "num": 12,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_12_Hanged_Man.webp"
+    },
+    {
+      "num": 13,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_13_Death.webp"
+    },
+    {
+      "num": 14,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_14_Temperance.webp"
+    },
+    {
+      "num": 15,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_15_Devil.webp"
+    },
+    {
+      "num": 16,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_16_Tower.webp"
+    },
+    {
+      "num": 17,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_17_Star.webp"
+    },
+    {
+      "num": 18,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_18_Moon.webp"
+    },
+    {
+      "num": 19,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_19_Sun.webp"
+    },
+    {
+      "num": 20,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_20_Judgement.webp"
+    },
+    {
+      "num": 21,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_21_World.webp"
+    },
+    {
+      "num": 22,
+      "img": "/images/tarot/rider-waite/RWS_Tarot_00_Fool.webp"
+    }
+  ],
+  "months": [
+    {
+      "n": 1,
+      "name": "Janvier"
+    },
+    {
+      "n": 2,
+      "name": "Février"
+    },
+    {
+      "n": 3,
+      "name": "Mars"
+    },
+    {
+      "n": 4,
+      "name": "Avril"
+    },
+    {
+      "n": 5,
+      "name": "Mai"
+    },
+    {
+      "n": 6,
+      "name": "Juin"
+    },
+    {
+      "n": 7,
+      "name": "Juillet"
+    },
+    {
+      "n": 8,
+      "name": "Août"
+    },
+    {
+      "n": 9,
+      "name": "Septembre"
+    },
+    {
+      "n": 10,
+      "name": "Octobre"
+    },
+    {
+      "n": 11,
+      "name": "Novembre"
+    },
+    {
+      "n": 12,
+      "name": "Décembre"
+    }
+  ]
+}
