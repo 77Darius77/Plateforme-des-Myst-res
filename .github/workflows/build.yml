@@ -25,10 +25,5 @@ jobs:
       - name: Build
         run: npm run build
 
-      # continue-on-error: le build (étape ci-dessus) reste bloquant.
-      # La vérification de liens est actuellement informative car 5 liens
-      # cassés préexistants (/blog/astrologie/, /blog/numerologie/) la font
-      # échouer — à corriger séparément, puis retirer continue-on-error.
       - name: Check for broken internal links
-        continue-on-error: true
-        run: npx --yes linkinator@7 dist --recurse --skip "^(?!http://localhost)"
+        run: node scripts/check-links.mjs

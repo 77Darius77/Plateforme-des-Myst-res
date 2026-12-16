@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "node scripts/verify-data.mjs && astro build && node postbuild.js && node scripts/generate-csp-hashes.mjs",
+    "build": "node scripts/verify-data.mjs && node scripts/build-llms-txt.mjs && node scripts/build-llms-full.mjs && astro build && node postbuild.js && node scripts/generate-csp-hashes.mjs && node scripts/add-sitemap-lastmod.mjs",
     "preview": "astro preview",
     "deploy": "npm run build && wrangler deploy",
     "astro": "astro"

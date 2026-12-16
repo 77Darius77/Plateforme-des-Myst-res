@@ -27,7 +27,7 @@ function enrichFile(filePath) {
       /"datePublished": "([^"]+)"/,
       (match, date) => {
         changed = true;
-        return `"url": "${articleUrl}",\n  "image": "${siteUrl}/images/og-default.svg",\n  "dateModified": "${date}",\n  "publisher": {\n    "@type": "Organization",\n    "name": "Plateforme des Mystères",\n    "url": "${siteUrl}"\n  },\n  "datePublished": "${date}"`;
+        return `"url": "${articleUrl}",\n  "image": "${siteUrl}/images/og-default.png",\n  "dateModified": "${date}",\n  "publisher": {\n    "@type": "Organization",\n    "name": "Plateforme des Mystères",\n    "url": "${siteUrl}"\n  },\n  "datePublished": "${date}"`;
       }
     );
   }
