@@ -21,7 +21,8 @@ import Eclipse from './AtlasEclipse.astro';
   .feature-kicker{display:flex;align-items:center;gap:.55rem;margin:0 0 .65rem;color:#ffe4ad;font:700 .72rem/1.4 var(--font-mono,monospace);letter-spacing:.13em;text-transform:uppercase}
   .feature-kicker span{width:.5rem;height:.5rem;flex:none;transform:rotate(45deg);background:#ffe1a4;box-shadow:0 0 11px #ffc28b88}
   .feature-copy h2{display:flex;flex-direction:column;margin:0;font:400 clamp(1.7rem,4vw,3.25rem)/1.03 Georgia,serif;letter-spacing:-.035em;color:#fcf1ff;text-wrap:balance}
-  .feature-copy h2 strong{font:400 clamp(4.45rem,10vw,8.2rem)/.88 Georgia,serif;display:block;margin-bottom:.45rem;letter-spacing:-.09em;width:max-content;color:#f6b4dd;background:linear-gradient(105deg,#fff1bc 5%,#fac4a1 24%,#efb2e4 62%,#c6a9ff);background-clip:text;-webkit-text-fill-color:transparent}
+  /* L’encre du dernier chiffre dépasse sa largeur avec l’approche négative. */
+  .feature-copy h2 strong{font:400 clamp(4.45rem,10vw,8.2rem)/.88 Georgia,serif;display:block;margin-bottom:.45rem;letter-spacing:-.09em;width:max-content;padding-inline-end:.14em;color:#f6b4dd;background:linear-gradient(105deg,#fff1bc 5%,#fac4a1 24%,#efb2e4 62%,#c6a9ff);background-clip:text;-webkit-text-fill-color:transparent}
   .feature-copy h2 em{color:#f4c3f5;font-weight:400}
   .feature-description{margin:.78rem 0 0;max-width:31rem;color:#e4d7ef;font-size:.95rem;line-height:1.58}
   .feature-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem 1rem;margin-top:1rem}
