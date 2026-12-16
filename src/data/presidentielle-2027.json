@@ -34,7 +34,68 @@
    "meta_description": "Nathalie Arthaud : chemin de vie 6 (Les Amoureux), ticún 10 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de février donne un nombre central 2 — La Papesse : l'écoute, la patience, la ténacité de celle qui tient un savoir sans le hurler. C'est la face discrète d'une candidature qui répète la même leçon depuis douze ans.",
    "droit_texte": "Son côté droit est un 17 — L'Étoile : le don de l'espoir et de la fidélité à une lumière lointaine. Arthaud tient un cap que rien n'ébranle, et cette étoile est sa boussole.",
-   "guematrie_texte": "La guématrie 24 correspond à Kaf-Dalet (כד), la « cruche » — le récipient qui porte l'eau. Réduite, elle donne 6, l'arcane même de son chemin de vie : la fidélité au contenu qu'elle transporte."
+   "guematrie_texte": "La guématrie 24 correspond à Kaf-Dalet (כד), la « cruche » — le récipient qui porte l'eau. Réduite, elle donne 6, l'arcane même de son chemin de vie : la fidélité au contenu qu'elle transporte.",
+   "v3": {
+    "ap2027": 18,
+    "ap2027_arc": "La Lune",
+    "ap2026": 17,
+    "mois_avril": 22,
+    "mois_avril_arc": "Le Joker",
+    "mois_mai": 5,
+    "mois_mai_arc": "L'Hiérophante",
+    "indicateurs": [
+     "chemin de vie"
+    ],
+    "secondaires": [],
+    "verdict": "Favorable",
+    "meta_description": "Nathalie Arthaud : chemin 6, année personnelle 2027 → 18, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 8
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "02",
+      "name": "La Papesse",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_02_High_Priestess.webp",
+      "num": 2,
+      "meaning": "Intuition, mystère, gestation.",
+      "hits": [
+       "nombre central"
+      ],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "15",
+      "name": "Le Diable",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_15_Devil.webp",
+      "num": 15,
+      "meaning": "Passions, puissance, attachement matériel.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 0.8,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio",
+    "plus_de_5": false
+   }
   },
   {
    "nom": "François Asselineau",
@@ -65,7 +126,68 @@
    "meta_description": "François Asselineau : chemin de vie 9 (L'Ermite), ticún 1 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de septembre donne un nombre central 9 — L'Ermite : l'étude, le retrait, la vérité que l'on porte seul. Asselineau est un 9 de la démonstration patiente.",
    "droit_texte": "Son côté droit est un 22 — Le Joker : toutes les possibilités, le libre arbitre. C'est le don de celui qui peut tout reconstruire sur des fondations souveraines — et le risque de la dispersion.",
-   "guematrie_texte": "La guématrie 36 correspond aux Lamed-Vav, les 36 justes de la tradition juive, et se réduit à 9. Asselineau se vit en veilleur solitaire : le nombre dit la fidélité à une vérité tenue à l'écart des modes."
+   "guematrie_texte": "La guématrie 36 correspond aux Lamed-Vav, les 36 justes de la tradition juive, et se réduit à 9. Asselineau se vit en veilleur solitaire : le nombre dit la fidélité à une vérité tenue à l'écart des modes.",
+   "v3": {
+    "ap2027": 7,
+    "ap2027_arc": "Le Mystère / Le Chariot",
+    "ap2026": 6,
+    "mois_avril": 11,
+    "mois_avril_arc": "La Force",
+    "mois_mai": 12,
+    "mois_mai_arc": "Le Pendu",
+    "indicateurs": [
+     "nombre du nom"
+    ],
+    "secondaires": [
+     "mois personnel d'avril 11"
+    ],
+    "verdict": "Favorable",
+    "meta_description": "François Asselineau : chemin 9, année personnelle 2027 → 7, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 11
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "19",
+      "name": "Le Soleil",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_19_Sun.webp",
+      "num": 19,
+      "meaning": "Succès, clarté, chaleur, fraternité.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "21",
+      "name": "Le Monde",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_21_World.webp",
+      "num": 21,
+      "meaning": "Accomplissement total, plénitude, ouverture au monde.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "15",
+      "name": "Le Diable",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_15_Devil.webp",
+      "num": 15,
+      "meaning": "Passions, puissance, attachement matériel.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 1.5,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio",
+    "plus_de_5": false
+   }
   },
   {
    "nom": "Gabriel Attal",
@@ -96,7 +218,66 @@
    "meta_description": "Gabriel Attal : chemin de vie 10 (La Roue de Fortune), ticún 4 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de mars donne un nombre central 3 — L'Impératrice : la créativité, la communication, la fécondité du lien. Il se lit dans son goût de la parole rapide et des projets portés à bout de bras.",
    "droit_texte": "Son côté droit est un 9 — L'Ermite : le don de l'analyse et de la distance intérieure. Derrière l'agitation du pouvoir, il y a une capacité de retrait et de calcul.",
-   "guematrie_texte": "La guématrie 37 se réduit à 1 — Le Bateleur. L'outil et l'initiative : le nombre de celui qui commence tôt et doit apprendre à durer."
+   "guematrie_texte": "La guématrie 37 se réduit à 1 — Le Bateleur. L'outil et l'initiative : le nombre de celui qui commence tôt et doit apprendre à durer.",
+   "v3": {
+    "ap2027": 3,
+    "ap2027_arc": "L'Impératrice",
+    "ap2026": 11,
+    "mois_avril": 7,
+    "mois_avril_arc": "Le Mystère / Le Chariot",
+    "mois_mai": 8,
+    "mois_mai_arc": "La Justice",
+    "indicateurs": [],
+    "secondaires": [
+     "ticún 4"
+    ],
+    "verdict": "Résonance",
+    "meta_description": "Gabriel Attal : chemin 10, année personnelle 2027 → 3, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 9
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "14",
+      "name": "Tempérance",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_14_Temperance.webp",
+      "num": 14,
+      "meaning": "Harmonie, guérison, circulation des énergies.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "07",
+      "name": "Le Chariot",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_07_Chariot.webp",
+      "num": 7,
+      "meaning": "Triomphe, maîtrise, déplacement.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "11",
+      "name": "La Force",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp",
+      "num": 11,
+      "meaning": "Maîtrise des instincts, courage, énergie douce.",
+      "hits": [],
+      "scrutin": true
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 3.5,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio",
+    "plus_de_5": false
+   }
   },
   {
    "nom": "Delphine Batho",
@@ -127,7 +308,62 @@
    "meta_description": "Delphine Batho : chemin de vie 10 (La Roue de Fortune), ticún 12 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de mars lui donne un nombre central 3 — L'Impératrice : la parole créatrice et le souci de faire vivre des idées. C'est la même source qui inspire son écologie politique.",
    "droit_texte": "Son côté droit est un 20 — Le Jugement : le don de la reconnaissance — et sa question : que vaut un engagement au-delà des titres et des postes ?",
-   "guematrie_texte": "La guématrie 28 correspond à Koah (כח), « la force », et se réduit à 1. La force discrète d'une conviction qui a survécu au pouvoir perdu."
+   "guematrie_texte": "La guématrie 28 correspond à Koah (כח), « la force », et se réduit à 1. La force discrète d'une conviction qui a survécu au pouvoir perdu.",
+   "v3": {
+    "ap2027": 19,
+    "ap2027_arc": "Le Soleil",
+    "ap2026": 18,
+    "mois_avril": 5,
+    "mois_avril_arc": "L'Hiérophante",
+    "mois_mai": 6,
+    "mois_mai_arc": "Les Amoureux",
+    "indicateurs": [
+     "nombre du nom"
+    ],
+    "secondaires": [
+     "mois personnel de mai 6"
+    ],
+    "verdict": "Favorable",
+    "meta_description": "Delphine Batho : chemin 10, année personnelle 2027 → 19, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 11
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "00",
+      "name": "Le Mat",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_00_Fool.webp",
+      "num": 22,
+      "meaning": "Nouveaux départs, audace, besoin de liberté.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "04",
+      "name": "L'Empereur",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_04_Emperor.webp",
+      "num": 4,
+      "meaning": "Stabilité, autorité, réalisation matérielle.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "11",
+      "name": "La Force",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp",
+      "num": 11,
+      "meaning": "Maîtrise des instincts, courage, énergie douce.",
+      "hits": [],
+      "scrutin": true
+     }
+    ]
+   }
   },
   {
    "nom": "Olivier Becht",
@@ -158,7 +394,64 @@
    "meta_description": "Olivier Becht : chemin de vie 19 (Le Soleil), ticún 1 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'avril donne un nombre central 4 — L'Empereur : l'ordre, la structure, la tenue institutionnelle. Son « extrême centre » est littéralement inscrit dans son mois de naissance.",
    "droit_texte": "Son côté droit est un 5 — L'Hiérophante : le don de la parole qui transmet, du savoir qui relie. L'ancien ministre du Commerce extérieur écoute et négocie avant de trancher.",
-   "guematrie_texte": "La guématrie 37 se réduit à 1 — Le Bateleur : l'outil et le commencement. Le nombre de celui qui apprend le pouvoir par les dossiers."
+   "guematrie_texte": "La guématrie 37 se réduit à 1 — Le Bateleur : l'outil et le commencement. Le nombre de celui qui apprend le pouvoir par les dossiers.",
+   "v3": {
+    "ap2027": 7,
+    "ap2027_arc": "Le Mystère / Le Chariot",
+    "ap2026": 6,
+    "mois_avril": 11,
+    "mois_avril_arc": "La Force",
+    "mois_mai": 12,
+    "mois_mai_arc": "Le Pendu",
+    "indicateurs": [
+     "nombre du nom"
+    ],
+    "secondaires": [
+     "mois personnel d'avril 11"
+    ],
+    "verdict": "Favorable",
+    "meta_description": "Olivier Becht : chemin 19, année personnelle 2027 → 7, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 11
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "19",
+      "name": "Le Soleil",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_19_Sun.webp",
+      "num": 19,
+      "meaning": "Succès, clarté, chaleur, fraternité.",
+      "hits": [
+       "chemin de vie"
+      ],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "00",
+      "name": "Le Mat",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_00_Fool.webp",
+      "num": 22,
+      "meaning": "Nouveaux départs, audace, besoin de liberté.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "17",
+      "name": "L'Étoile",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_17_Star.webp",
+      "num": 17,
+      "meaning": "Espoir, chance, pureté, connexion cosmique.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Augustin Billetdoux",
@@ -198,7 +491,58 @@
    "meta_description": "Juan Branco : chemin de vie 7 (Le Mystère), ticún 7 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la balance, l'équilibre et la décision tranchante. L'avocat plaide et tranche dans le même souffle.",
    "droit_texte": "Son côté droit est un 9 — L'Ermite : le don de l'analyse froide et de la solitude intellectuelle. C'est ce qui rend sa parole incisive, et ce qui le rend seul.",
-   "guematrie_texte": "La guématrie 43 se réduit à 7 — Le Mystère / Le Chariot. La stratégie et la trajectoire propre : le nombre de celui qui trace sa route contre les appareils."
+   "guematrie_texte": "La guématrie 43 se réduit à 7 — Le Mystère / Le Chariot. La stratégie et la trajectoire propre : le nombre de celui qui trace sa route contre les appareils.",
+   "v3": {
+    "ap2027": 9,
+    "ap2027_arc": "L'Ermite",
+    "ap2026": 8,
+    "mois_avril": 13,
+    "mois_avril_arc": "L'Arcane Sans Nom",
+    "mois_mai": 14,
+    "mois_mai_arc": "Tempérance",
+    "indicateurs": [],
+    "secondaires": [],
+    "verdict": "Neutre",
+    "meta_description": "Juan Branco : chemin 7, année personnelle 2027 → 9, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 9
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "11",
+      "name": "La Force",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp",
+      "num": 11,
+      "meaning": "Maîtrise des instincts, courage, énergie douce.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "13",
+      "name": "L'Arcane Sans Nom",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_13_Death.webp",
+      "num": 13,
+      "meaning": "Transformation radicale, fin d'un cycle, nettoyage.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Joël Chevé",
@@ -229,7 +573,62 @@
    "meta_description": "Joël Chevé : chemin de vie 7 (Le Mystère), ticún 6 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de mars donne un nombre central 3 — L'Impératrice : la créativité généreuse, l'envie de faire naître des formes nouvelles — ici, une « nouvelle gouvernance » à inventer.",
    "droit_texte": "Son côté droit est un 20 — Le Jugement : le don de la reconnaissance et de la vocation. Le nombre de celui qui veut être reconnu pour ce qu'il propose.",
-   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la recherche d'un chemin inédit, hors des routes déjà tracées."
+   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la recherche d'un chemin inédit, hors des routes déjà tracées.",
+   "v3": {
+    "ap2027": 7,
+    "ap2027_arc": "Le Mystère / Le Chariot",
+    "ap2026": 6,
+    "mois_avril": 11,
+    "mois_avril_arc": "La Force",
+    "mois_mai": 12,
+    "mois_mai_arc": "Le Pendu",
+    "indicateurs": [],
+    "secondaires": [
+     "ticún 6",
+     "jour réduit 11",
+     "mois personnel d'avril 11"
+    ],
+    "verdict": "Résonance",
+    "meta_description": "Joël Chevé : chemin 7, année personnelle 2027 → 7, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 4
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "04",
+      "name": "L'Empereur",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_04_Emperor.webp",
+      "num": 4,
+      "meaning": "Stabilité, autorité, réalisation matérielle.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "00",
+      "name": "Le Mat",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_00_Fool.webp",
+      "num": 22,
+      "meaning": "Nouveaux départs, audace, besoin de liberté.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Christian Collovati",
@@ -260,7 +659,63 @@
    "meta_description": "Christian Collovati : chemin de vie 13 (L'Arcane Sans Nom), ticún 1 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de février donne un nombre central 2 — La Papesse : l'écoute et le savoir secret, la mémoire de l'ordre. L'ancien officier de marine porte la discipline du veilleur.",
    "droit_texte": "Son côté droit est un 5 — L'Hiérophante : le don de la parole doctrinale, du projet qui s'énonce comme un credo. Il détaille son programme comme un manuel.",
-   "guematrie_texte": "La guématrie 31 correspond à Lo (לא), le « non » — la limite qu'on oppose. Réduite à 4, elle rejoint L'Empereur : l'ordre comme refus du désordre."
+   "guematrie_texte": "La guématrie 31 correspond à Lo (לא), le « non » — la limite qu'on oppose. Réduite à 4, elle rejoint L'Empereur : l'ordre comme refus du désordre.",
+   "v3": {
+    "ap2027": 19,
+    "ap2027_arc": "Le Soleil",
+    "ap2026": 18,
+    "mois_avril": 5,
+    "mois_avril_arc": "L'Hiérophante",
+    "mois_mai": 6,
+    "mois_mai_arc": "Les Amoureux",
+    "indicateurs": [],
+    "secondaires": [
+     "jour réduit 6",
+     "mois personnel de mai 6"
+    ],
+    "verdict": "Résonance",
+    "meta_description": "Christian Collovati : chemin 13, année personnelle 2027 → 19, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 12
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "01",
+      "name": "Le Bateleur",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_01_Magician.webp",
+      "num": 1,
+      "meaning": "Potentiel, initiative, astuce.",
+      "hits": [
+       "ticún"
+      ],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "04",
+      "name": "L'Empereur",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_04_Emperor.webp",
+      "num": 4,
+      "meaning": "Stabilité, autorité, réalisation matérielle.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "09",
+      "name": "L'Ermite",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_09_Hermit.webp",
+      "num": 9,
+      "meaning": "Introspection, sagesse, patience.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Dominique de Villepin",
@@ -291,7 +746,68 @@
    "meta_description": "Dominique de Villepin : chemin de vie 7 (Le Mystère), ticún 7 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de novembre donne un nombre central 11 — La Force : la maîtrise et la tenue. Le tribun à l'ONU en 2003 en a fait la démonstration : dire non sans trembler.",
    "droit_texte": "Son côté droit est un 18 — La Lune : le don de lire l'inconscient des peuples et des foules, avec le risque de l'illusion. C'est ce qui fit sa grandeur et sa fragilité.",
-   "guematrie_texte": "La guématrie 25 se réduit à 7 — Le Mystère / Le Chariot. La trajectoire propre, celle de l'homme d'État qui revient hors des partis après les avoir servis."
+   "guematrie_texte": "La guématrie 25 se réduit à 7 — Le Mystère / Le Chariot. La trajectoire propre, celle de l'homme d'État qui revient hors des partis après les avoir servis.",
+   "v3": {
+    "ap2027": 9,
+    "ap2027_arc": "L'Ermite",
+    "ap2026": 8,
+    "mois_avril": 13,
+    "mois_avril_arc": "L'Arcane Sans Nom",
+    "mois_mai": 14,
+    "mois_mai_arc": "Tempérance",
+    "indicateurs": [
+     "nombre central"
+    ],
+    "secondaires": [],
+    "verdict": "Favorable",
+    "meta_description": "Dominique de Villepin : chemin 7, année personnelle 2027 → 9, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 8
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "12",
+      "name": "Le Pendu",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_12_Hanged_Man.webp",
+      "num": 12,
+      "meaning": "Lâcher-prise, sacrifice, renversement de perspective.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "17",
+      "name": "L'Étoile",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_17_Star.webp",
+      "num": 17,
+      "meaning": "Espoir, chance, pureté, connexion cosmique.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "11",
+      "name": "La Force",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp",
+      "num": 11,
+      "meaning": "Maîtrise des instincts, courage, énergie douce.",
+      "hits": [
+       "nombre central"
+      ],
+      "scrutin": true
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 2.3,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio",
+    "plus_de_5": false
+   }
   },
   {
    "nom": "Nicolas Dupont-Aignan",
@@ -322,7 +838,68 @@
    "meta_description": "Nicolas Dupont-Aignan : chemin de vie 9 (L'Ermite), ticún 7 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de mars donne un nombre central 3 — L'Impératrice : la parole qui féconde et le goût de la création politique. Sa constance depuis 2012 en est la face visible.",
    "droit_texte": "Son côté droit est un 17 — L'Étoile : le don de l'espérance et de la fidélité à une idée. La souveraineté comme étoile fixe.",
-   "guematrie_texte": "La guématrie 27 se réduit à 9 — L'Ermite : la vérité solitaire, tenue hors des grands médias. Le nombre épouse sa position de témoin."
+   "guematrie_texte": "La guématrie 27 se réduit à 9 — L'Ermite : la vérité solitaire, tenue hors des grands médias. Le nombre épouse sa position de témoin.",
+   "v3": {
+    "ap2027": 21,
+    "ap2027_arc": "Le Monde",
+    "ap2026": 20,
+    "mois_avril": 7,
+    "mois_avril_arc": "Le Mystère / Le Chariot",
+    "mois_mai": 8,
+    "mois_mai_arc": "La Justice",
+    "indicateurs": [
+     "nombre du nom"
+    ],
+    "secondaires": [],
+    "verdict": "Favorable",
+    "meta_description": "Nicolas Dupont-Aignan : chemin 9, année personnelle 2027 → 21, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 11
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "14",
+      "name": "Tempérance",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_14_Temperance.webp",
+      "num": 14,
+      "meaning": "Harmonie, guérison, circulation des énergies.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "18",
+      "name": "La Lune",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_18_Moon.webp",
+      "num": 18,
+      "meaning": "Inconscient, rêves, féminité, réceptivité.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "17",
+      "name": "L'Étoile",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_17_Star.webp",
+      "num": 17,
+      "meaning": "Espoir, chance, pureté, connexion cosmique.",
+      "hits": [
+       "côté droit"
+      ],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 1.9,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio",
+    "plus_de_5": false
+   }
   },
   {
    "nom": "Sylvain Durif",
@@ -353,7 +930,63 @@
    "meta_description": "Sylvain Durif : chemin de vie 20 (Le Jugement), ticún 4 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : le jugement, la balance, la loi. Celui qui se présente comme « le Grand monarque » revendique la justice cosmique.",
    "droit_texte": "Son côté droit est un 7 — Le Mystère : le don de percevoir un monde invisible, revendiqué jusqu'au délire. Le 7 de la vision intérieure non filtrée.",
-   "guematrie_texte": "La guématrie 38 se réduit à 2 — La Papesse : le savoir clos, le mystère gardé. Le nombre de celui qu'on écoute comme un oracle et qu'on ne peut vérifier."
+   "guematrie_texte": "La guématrie 38 se réduit à 2 — La Papesse : le savoir clos, le mystère gardé. Le nombre de celui qu'on écoute comme un oracle et qu'on ne peut vérifier.",
+   "v3": {
+    "ap2027": 6,
+    "ap2027_arc": "Les Amoureux",
+    "ap2026": 5,
+    "mois_avril": 10,
+    "mois_avril_arc": "La Roue de Fortune",
+    "mois_mai": 11,
+    "mois_mai_arc": "La Force",
+    "indicateurs": [
+     "année personnelle 2027"
+    ],
+    "secondaires": [
+     "ticún 4",
+     "mois personnel de mai 11"
+    ],
+    "verdict": "Favorable",
+    "meta_description": "Sylvain Durif : chemin 20, année personnelle 2027 → 6, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 7
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "15",
+      "name": "Le Diable",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_15_Devil.webp",
+      "num": 15,
+      "meaning": "Passions, puissance, attachement matériel.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "11",
+      "name": "La Force",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp",
+      "num": 11,
+      "meaning": "Maîtrise des instincts, courage, énergie douce.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "16",
+      "name": "La Maison Dieu",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_16_Tower.webp",
+      "num": 16,
+      "meaning": "Bouleversement, libération de l'ego, illumination.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Clara Egger",
@@ -384,7 +1017,64 @@
    "meta_description": "Clara Egger : chemin de vie 11 (La Force), ticún 5 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de janvier donne un nombre central 1 — Le Bateleur : l'outil, le commencement, l'initiative. Ses institutions citoyennes sont des outils proposés tels quels.",
    "droit_texte": "Son côté droit est un 8 — La Justice : le don de la mesure et de la règle juste. La politologue enseigne précisément ce que le 8 demande : des règles vérifiables.",
-   "guematrie_texte": "La guématrie 29 se réduit à 11 — La Force. Le nombre même de l'année 2027 : sa cause porte le sceau du calendrier."
+   "guematrie_texte": "La guématrie 29 se réduit à 11 — La Force. Le nombre même de l'année 2027 : sa cause porte le sceau du calendrier.",
+   "v3": {
+    "ap2027": 14,
+    "ap2027_arc": "Tempérance",
+    "ap2026": 13,
+    "mois_avril": 18,
+    "mois_avril_arc": "La Lune",
+    "mois_mai": 19,
+    "mois_mai_arc": "Le Soleil",
+    "indicateurs": [
+     "chemin de vie"
+    ],
+    "secondaires": [
+     "mois personnel d'avril 18"
+    ],
+    "verdict": "Favorable",
+    "meta_description": "Clara Egger : chemin 11, année personnelle 2027 → 14, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 5
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "11",
+      "name": "La Force",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp",
+      "num": 11,
+      "meaning": "Maîtrise des instincts, courage, énergie douce.",
+      "hits": [
+       "chemin de vie"
+      ],
+      "scrutin": true
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "02",
+      "name": "La Papesse",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_02_High_Priestess.webp",
+      "num": 2,
+      "meaning": "Intuition, mystère, gestation.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "07",
+      "name": "Le Chariot",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_07_Chariot.webp",
+      "num": 7,
+      "meaning": "Triomphe, maîtrise, déplacement.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Raphaël Glucksmann",
@@ -415,7 +1105,74 @@
    "meta_description": "Raphaël Glucksmann : chemin de vie 6 (Les Amoureux), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'octobre donne un nombre central 10 — La Roue de Fortune : la compréhension qui ne se fait jamais seul. Le 10 éclaire sa trajectoire d'intellectuel devenu homme de rassemblement.",
    "droit_texte": "Son côté droit est un 8 — La Justice : le don de l'équité, de la règle et de la dénonciation des abus. C'est la matrice de son engagement européen.",
-   "guematrie_texte": "La guématrie 33 correspond à Lag — Lag BaOmer, la lumière qui jaillit de l'épreuve. Le nombre même d'Albert Einstein sur ce site : l'éclaireur."
+   "guematrie_texte": "La guématrie 33 correspond à Lag — Lag BaOmer, la lumière qui jaillit de l'épreuve. Le nombre même d'Albert Einstein sur ce site : l'éclaireur.",
+   "v3": {
+    "ap2027": 9,
+    "ap2027_arc": "L'Ermite",
+    "ap2026": 8,
+    "mois_avril": 13,
+    "mois_avril_arc": "L'Arcane Sans Nom",
+    "mois_mai": 14,
+    "mois_mai_arc": "Tempérance",
+    "indicateurs": [
+     "chemin de vie"
+    ],
+    "secondaires": [],
+    "verdict": "Favorable",
+    "meta_description": "Raphaël Glucksmann : chemin 6, année personnelle 2027 → 9, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 14
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "13",
+      "name": "L'Arcane Sans Nom",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_13_Death.webp",
+      "num": 13,
+      "meaning": "Transformation radicale, fin d'un cycle, nettoyage.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "08",
+      "name": "La Justice",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_11_Justice.webp",
+      "num": 8,
+      "meaning": "Équilibre, rigueur, décision karmique.",
+      "hits": [
+       "côté droit"
+      ],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 12.3,
+    "evolution30j": 1.4,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio (14 sondages, 30 jours)",
+    "plus_de_5": true,
+    "lecture": "Quatrième (12,3 %, +1,4 pt sur 30 jours) — Favorable : chemin de vie 6 = Les Amoureux, l'arcane du premier tour."
+   },
+   "regard_tarot": {
+    "climat": "Favorable",
+    "texte": "Le Pape porte (la parole instituée), L'Arcane Sans Nom traverse (la rupture), La Justice conclut (l'équilibre, la décision). Lecture : issue mesurée, favorable ; cohérent avec la numérologie."
+   }
   },
   {
    "nom": "Anasse Kazib",
@@ -446,7 +1203,61 @@
    "meta_description": "Anasse Kazib : chemin de vie 10 (La Roue de Fortune), ticún 4 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de janvier donne un nombre central 1 — Le Bateleur : l'initiative pure, la main qui organise. Le syndicaliste cheminot construit le rapport de force comme un outil.",
    "droit_texte": "Son côté droit est un 7 — Le Mystère : le don de l'analyse stratégique et de la solitude du meneur. Le 7 ne marche jamais tout à fait avec les autres.",
-   "guematrie_texte": "La guématrie 28 correspond à Koah (כח), « la force », et se réduit à 1. La force du nombre, comme celle d'une grève bien tenue."
+   "guematrie_texte": "La guématrie 28 correspond à Koah (כח), « la force », et se réduit à 1. La force du nombre, comme celle d'une grève bien tenue.",
+   "v3": {
+    "ap2027": 14,
+    "ap2027_arc": "Tempérance",
+    "ap2026": 13,
+    "mois_avril": 18,
+    "mois_avril_arc": "La Lune",
+    "mois_mai": 19,
+    "mois_mai_arc": "Le Soleil",
+    "indicateurs": [],
+    "secondaires": [
+     "ticún 4",
+     "mois personnel d'avril 18"
+    ],
+    "verdict": "Résonance",
+    "meta_description": "Anasse Kazib : chemin 10, année personnelle 2027 → 14, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 9
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "15",
+      "name": "Le Diable",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_15_Devil.webp",
+      "num": 15,
+      "meaning": "Passions, puissance, attachement matériel.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "08",
+      "name": "La Justice",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_11_Justice.webp",
+      "num": 8,
+      "meaning": "Équilibre, rigueur, décision karmique.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Selma Labib",
@@ -477,7 +1288,60 @@
    "meta_description": "Selma Labib : chemin de vie 21 (Le Monde), ticún 5 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la balance, la mesure et la sévérité. La porte-parole du NPA-Révolutionnaires tranche et dénonce.",
    "droit_texte": "Son côté droit est un 6 — Les Amoureux : le don du choix de valeur, la fidélité à un engagement. Son 6 porte la carte du premier tour.",
-   "guematrie_texte": "La guématrie 39 se réduit à 3 — L'Impératrice : la parole qui crée et fait naître. Le nombre de celle qui rend la lutte présente au public."
+   "guematrie_texte": "La guématrie 39 se réduit à 3 — L'Impératrice : la parole qui crée et fait naître. Le nombre de celle qui rend la lutte présente au public.",
+   "v3": {
+    "ap2027": 8,
+    "ap2027_arc": "La Justice",
+    "ap2026": 7,
+    "mois_avril": 12,
+    "mois_avril_arc": "Le Pendu",
+    "mois_mai": 13,
+    "mois_mai_arc": "L'Arcane Sans Nom",
+    "indicateurs": [
+     "côté droit"
+    ],
+    "secondaires": [],
+    "verdict": "Favorable",
+    "meta_description": "Selma Labib : chemin 21, année personnelle 2027 → 8, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 4
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "01",
+      "name": "Le Bateleur",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_01_Magician.webp",
+      "num": 1,
+      "meaning": "Potentiel, initiative, astuce.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "16",
+      "name": "La Maison Dieu",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_16_Tower.webp",
+      "num": 16,
+      "meaning": "Bouleversement, libération de l'ego, illumination.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "17",
+      "name": "L'Étoile",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_17_Star.webp",
+      "num": 17,
+      "meaning": "Espoir, chance, pureté, connexion cosmique.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Francis Lalanne",
@@ -508,7 +1372,58 @@
    "meta_description": "Francis Lalanne : chemin de vie 21 (Le Monde), ticún 5 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : l'équilibre et le jugement, tendance à la sentence tranchée. Sa parole politique procède par verdicts.",
    "droit_texte": "Son côté droit est un 5 — L'Hiérophante : le don du verbe qui transmet et qui élève. Le chanteur sait porter une parole plus grande que lui.",
-   "guematrie_texte": "La guématrie 39 se réduit à 3 — L'Impératrice : la création, la scène, la parole féconde. Le nombre du chanteur orateur."
+   "guematrie_texte": "La guématrie 39 se réduit à 3 — L'Impératrice : la création, la scène, la parole féconde. Le nombre du chanteur orateur.",
+   "v3": {
+    "ap2027": 9,
+    "ap2027_arc": "L'Ermite",
+    "ap2026": 8,
+    "mois_avril": 13,
+    "mois_avril_arc": "L'Arcane Sans Nom",
+    "mois_mai": 14,
+    "mois_mai_arc": "Tempérance",
+    "indicateurs": [],
+    "secondaires": [],
+    "verdict": "Neutre",
+    "meta_description": "Francis Lalanne : chemin 21, année personnelle 2027 → 9, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 12
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "12",
+      "name": "Le Pendu",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_12_Hanged_Man.webp",
+      "num": 12,
+      "meaning": "Lâcher-prise, sacrifice, renversement de perspective.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "04",
+      "name": "L'Empereur",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_04_Emperor.webp",
+      "num": 4,
+      "meaning": "Stabilité, autorité, réalisation matérielle.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "11",
+      "name": "La Force",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp",
+      "num": 11,
+      "meaning": "Maîtrise des instincts, courage, énergie douce.",
+      "hits": [],
+      "scrutin": true
+     }
+    ]
+   }
   },
   {
    "nom": "Jean Lassalle",
@@ -539,7 +1454,64 @@
    "meta_description": "Jean Lassalle : chemin de vie 10 (La Roue de Fortune), ticún 12 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de mai donne un nombre central 5 — L'Hiérophante : la parole qui transmet, le témoignage. Lassalle a fait de ses marches et de sa voix un enseignement.",
    "droit_texte": "Son côté droit est un 20 — Le Jugement : le don de la reconnaissance publique, et la question du père qui l'accompagne. Le tribun des vallées en vit la lumière et l'ombre.",
-   "guematrie_texte": "La guématrie 28 correspond à Koah (כח), « la force », et se réduit à 1. La force du terroir, celle d'un homme qui tient debout devant l'Assemblée."
+   "guematrie_texte": "La guématrie 28 correspond à Koah (כח), « la force », et se réduit à 1. La force du terroir, celle d'un homme qui tient debout devant l'Assemblée.",
+   "v3": {
+    "ap2027": 19,
+    "ap2027_arc": "Le Soleil",
+    "ap2026": 18,
+    "mois_avril": 5,
+    "mois_avril_arc": "L'Hiérophante",
+    "mois_mai": 6,
+    "mois_mai_arc": "Les Amoureux",
+    "indicateurs": [],
+    "secondaires": [
+     "mois personnel de mai 6"
+    ],
+    "verdict": "Résonance",
+    "meta_description": "Jean Lassalle : chemin 10, année personnelle 2027 → 19, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 3
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "20",
+      "name": "Le Jugement",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_20_Judgement.webp",
+      "num": 20,
+      "meaning": "Renaissance, appel intérieur, pardon, réveil.",
+      "hits": [
+       "côté droit"
+      ],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [
+       "nombre central"
+      ],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "02",
+      "name": "La Papesse",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_02_High_Priestess.webp",
+      "num": 2,
+      "meaning": "Intuition, mystère, gestation.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Marine Le Pen",
@@ -570,7 +1542,75 @@
    "meta_description": "Marine Le Pen : chemin de vie 19 (Le Soleil), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la loi, la balance, la fermeté. C'est l'axe de son discours sur l'ordre et l'autorité — et l'épreuve judiciaire qui a marqué sa trajectoire.",
    "droit_texte": "Son côté droit est un 6 — Les Amoureux : le don du choix de valeur et de la responsabilité familiale. Le 6 est la carte du premier tour : il est inscrit dans sa naissance.",
-   "guematrie_texte": "La guématrie 37 se réduit à 1 — Le Bateleur : l'outil et l'initiative. Le nombre du chef qui a pris la main du parti de son père."
+   "guematrie_texte": "La guématrie 37 se réduit à 1 — Le Bateleur : l'outil et l'initiative. Le nombre du chef qui a pris la main du parti de son père.",
+   "v3": {
+    "ap2027": 6,
+    "ap2027_arc": "Les Amoureux",
+    "ap2026": 5,
+    "mois_avril": 10,
+    "mois_avril_arc": "La Roue de Fortune",
+    "mois_mai": 11,
+    "mois_mai_arc": "La Force",
+    "indicateurs": [
+     "année personnelle 2027",
+     "côté droit"
+    ],
+    "secondaires": [
+     "mois personnel de mai 11"
+    ],
+    "verdict": "Très favorable",
+    "meta_description": "Marine Le Pen : chemin 19, année personnelle 2027 → 6, 2/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 13
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "11",
+      "name": "La Force",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp",
+      "num": 11,
+      "meaning": "Maîtrise des instincts, courage, énergie douce.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "12",
+      "name": "Le Pendu",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_12_Hanged_Man.webp",
+      "num": 12,
+      "meaning": "Lâcher-prise, sacrifice, renversement de perspective.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "14",
+      "name": "Tempérance",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_14_Temperance.webp",
+      "num": 14,
+      "meaning": "Harmonie, guérison, circulation des énergies.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 32.3,
+    "evolution30j": -0.8,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio (14 sondages, 30 jours)",
+    "plus_de_5": true,
+    "lecture": "Favorite des sondages (32,3 %) et profil numérologique accordé (année personnelle 6 = Les Amoureux, côté droit 6). Réserve factuelle : éligibilité suspendue au pourvoi examiné le 4 mars 2027 ; Jordan Bardella est l'hypothèse RN de remplacement."
+   },
+   "regard_tarot": {
+    "climat": "Confirme",
+    "texte": "La Force porte (maîtrise, courage) ; l'épreuve est Le Pendu — la suspension, écho à l'éligibilité en suspens ; l'issue est Tempérance — apaisement et mesure. Lecture classique : confirme la numérologie, avec une épreuve de suspension à traverser."
+   }
   },
   {
    "nom": "Jean-François Legendre",
@@ -610,7 +1650,72 @@
    "meta_description": "David Lisnard : chemin de vie 11 (La Force), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de février donne un nombre central 2 — La Papesse : l'écoute, la réserve, le savoir gardé. Le maire de Cannes cultive la discrétion de celui qui travaille ses dossiers.",
    "droit_texte": "Son côté droit est un 7 — Le Mystère : le don de l'analyse et de la vision stratégique. Sa rigueur budgétaire est une lecture du réel à froid.",
-   "guematrie_texte": "La guématrie 29 se réduit à 11 — La Force. Le nombre de l'année 2027 : le calendrier porte son nom."
+   "guematrie_texte": "La guématrie 29 se réduit à 11 — La Force. Le nombre de l'année 2027 : le calendrier porte son nom.",
+   "v3": {
+    "ap2027": 15,
+    "ap2027_arc": "Le Diable",
+    "ap2026": 14,
+    "mois_avril": 19,
+    "mois_avril_arc": "Le Soleil",
+    "mois_mai": 20,
+    "mois_mai_arc": "Le Jugement",
+    "indicateurs": [
+     "chemin de vie"
+    ],
+    "secondaires": [],
+    "verdict": "Favorable",
+    "meta_description": "David Lisnard : chemin 11, année personnelle 2027 → 15, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 9
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "04",
+      "name": "L'Empereur",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_04_Emperor.webp",
+      "num": 4,
+      "meaning": "Stabilité, autorité, réalisation matérielle.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "13",
+      "name": "L'Arcane Sans Nom",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_13_Death.webp",
+      "num": 13,
+      "meaning": "Transformation radicale, fin d'un cycle, nettoyage.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 17.0,
+    "evolution30j": 7.7,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio (14 sondages, 30 jours)",
+    "plus_de_5": true,
+    "lecture": "Troisième (17,0 %, +7,7 pts sur 30 jours) — Favorable : chemin de vie 11 = La Force, l'arcane de l'année 2027. Donné seul capable de battre Le Pen au second tour (50,4–49,6)."
+   },
+   "regard_tarot": {
+    "climat": "Épreuve",
+    "texte": "L'Empereur porte (l'autorité, l'ancrage dans le scrutin), le Pape traverse (l'institution), l'issue est L'Arcane Sans Nom — la transformation radicale, une fin de cycle. Lecture : épreuve ; la dynamique peut se briser."
+   }
   },
   {
    "nom": "Mira Markovic",
@@ -657,9 +1762,77 @@
    "croisement_texte": "Ses nombres (7, 16, 8, 5) ne rejoignent aucun des quatre arcanes du scrutin. Ni le 6 de l'alliance, ni le 11 de l'année, ni la Lune du second tour ne figurent dans son profil.",
    "pronostic": "Épreuve. Le 7 du Chariot pousse à la conquête ; le calendrier 2027, lui, réclame l'alliance (6) et la Force (11) — deux arcanes absents de sa carte.",
    "meta_description": "Jean-Luc Mélenchon : chemin de vie 7 (Le Mystère), ticún 5 — portrait numérologique et tirage croisé du scrutin 2027.",
-   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : l'équité, la répartition, la sanction des abus. C'est la matrice de son discours social et de sa colère froide.",
-   "droit_texte": "Son côté droit est un 16 — La Maison-Dieu : le don de la rupture, de la foudre qui renverse l'ordre ancien. Le tribun est fait pour briser, moins pour bâtir.",
-   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la trajectoire propre, la stratégie du solitaire qui lit les rapports de forces."
+   "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice. Dans la méthode Durán, le 8 est la conquête et la stratégie (ombre : l'avidité, la manipulation) ; la Justice y ajoute l'équité et la répartition — le cœur de son discours social.",
+   "droit_texte": "Son côté droit est un 16 — La Maison-Dieu. Dans la lecture de Durán, le 16 est le perfectionniste : le don de l'excellence dans le détail (ombre : l'auto-exigence qui devient souffrance). Chez Mélenchon, ce don se lit dans la précision des programmes et une intransigeance qui se retourne parfois contre lui.",
+   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la trajectoire propre, la stratégie du solitaire qui lit les rapports de forces.",
+   "v3": {
+    "ap2027": 11,
+    "ap2027_arc": "La Force",
+    "ap2026": 10,
+    "mois_avril": 15,
+    "mois_avril_arc": "Le Diable",
+    "mois_mai": 16,
+    "mois_mai_arc": "La Maison-Dieu",
+    "indicateurs": [
+     "année personnelle 2027",
+     "nombre du nom"
+    ],
+    "secondaires": [],
+    "verdict": "Très favorable",
+    "meta_description": "Jean-Luc Mélenchon : chemin 7, année personnelle 2027 → 11, 2/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 11
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "14",
+      "name": "Tempérance",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_14_Temperance.webp",
+      "num": 14,
+      "meaning": "Harmonie, guérison, circulation des énergies.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "10",
+      "name": "La Roue de Fortune",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_10_Wheel_of_Fortune.webp",
+      "num": 10,
+      "meaning": "Changement de cycle, opportunité, destin.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "16",
+      "name": "La Maison Dieu",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_16_Tower.webp",
+      "num": 16,
+      "meaning": "Bouleversement, libération de l'ego, illumination.",
+      "hits": [
+       "côté droit"
+      ],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 18.8,
+    "evolution30j": 0.4,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio (14 sondages, 30 jours)",
+    "plus_de_5": true,
+    "lecture": "Deuxième des sondages (18,8 %, +0,4 pt sur 30 jours) et profil accordé (année personnelle 11 = La Force, nombre du nom 11). Principal challenger."
+   },
+   "regard_tarot": {
+    "climat": "Contredit",
+    "texte": "Tempérance ouvre (la patience, le compromis), la Roue de Fortune traverse (le cycle qui tourne), mais l'issue est La Maison-Dieu — la tour foudroyée, la chute. Lecture classique : le tarot contredit la numérologie et conclut à l'échec."
+   }
   },
   {
    "nom": "Antoine Mikolajczak",
@@ -690,7 +1863,60 @@
    "meta_description": "Antoine Mikolajczak : chemin de vie 8 (La Justice), ticún 6 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de juillet donne un nombre central 7 — Le Mystère : le recueillement, l'analyse, la spiritualité. Le jeune ingénieur écologiste parle peu et calcule beaucoup.",
    "droit_texte": "Son côté droit est un 9 — L'Ermite : le don de la étude et de la mesure. Le 9 donne à son écologie une tonalité de sagesse plutôt que de combat.",
-   "guematrie_texte": "La guématrie 44 se réduit à 8 — La Justice : la règle et l'équilibre. Le nombre de celui qui veut réparer plutôt que renverser."
+   "guematrie_texte": "La guématrie 44 se réduit à 8 — La Justice : la règle et l'équilibre. Le nombre de celui qui veut réparer plutôt que renverser.",
+   "v3": {
+    "ap2027": 10,
+    "ap2027_arc": "La Roue de Fortune",
+    "ap2026": 9,
+    "mois_avril": 14,
+    "mois_avril_arc": "Tempérance",
+    "mois_mai": 15,
+    "mois_mai_arc": "Le Diable",
+    "indicateurs": [],
+    "secondaires": [
+     "ticún 6"
+    ],
+    "verdict": "Résonance",
+    "meta_description": "Antoine Mikolajczak : chemin 8, année personnelle 2027 → 10, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 10
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "12",
+      "name": "Le Pendu",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_12_Hanged_Man.webp",
+      "num": 12,
+      "meaning": "Lâcher-prise, sacrifice, renversement de perspective.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "15",
+      "name": "Le Diable",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_15_Devil.webp",
+      "num": 15,
+      "meaning": "Passions, puissance, attachement matériel.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "20",
+      "name": "Le Jugement",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_20_Judgement.webp",
+      "num": 20,
+      "meaning": "Renaissance, appel intérieur, pardon, réveil.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Manolo Mlekuz",
@@ -730,7 +1956,78 @@
    "meta_description": "Édouard Philippe : chemin de vie 11 (La Force), ticún 4 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de novembre donne un nombre central 11 — La Force : la même carte que son chemin de vie. Chez lui, la maîtrise est double : tenue extérieure et intuition intérieure.",
    "droit_texte": "Son côté droit est un 17 — L'Étoile : le don de l'espoir mesuré et de la rectitude. Le maire du Havre cultive une lumière sans éclat.",
-   "guematrie_texte": "La guématrie 29 se réduit à 11 — La Force. Le nombre de l'année 2027 répété : le calendrier semble écrit pour lui."
+   "guematrie_texte": "La guématrie 29 se réduit à 11 — La Force. Le nombre de l'année 2027 répété : le calendrier semble écrit pour lui.",
+   "v3": {
+    "ap2027": 5,
+    "ap2027_arc": "L'Hiérophante",
+    "ap2026": 4,
+    "mois_avril": 9,
+    "mois_avril_arc": "L'Ermite",
+    "mois_mai": 10,
+    "mois_mai_arc": "La Roue de Fortune",
+    "indicateurs": [
+     "chemin de vie",
+     "nombre central"
+    ],
+    "secondaires": [
+     "ticún 4"
+    ],
+    "verdict": "Très favorable",
+    "meta_description": "Édouard Philippe : chemin 11, année personnelle 2027 → 5, 2/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 15
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "15",
+      "name": "Le Diable",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_15_Devil.webp",
+      "num": 15,
+      "meaning": "Passions, puissance, attachement matériel.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "11",
+      "name": "La Force",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp",
+      "num": 11,
+      "meaning": "Maîtrise des instincts, courage, énergie douce.",
+      "hits": [
+       "chemin de vie",
+       "nombre central"
+      ],
+      "scrutin": true
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "20",
+      "name": "Le Jugement",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_20_Judgement.webp",
+      "num": 20,
+      "meaning": "Renaissance, appel intérieur, pardon, réveil.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 9.3,
+    "evolution30j": -2.6,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio (14 sondages, 30 jours)",
+    "plus_de_5": true,
+    "lecture": "Cinquième (9,3 %, −2,6 pts sur 30 jours) — Très favorable au plan numérologique (chemin 11, centre 11), mais en recul marqué dans les sondages : le profil ne suit pas la dynamique."
+   },
+   "regard_tarot": {
+    "climat": "Favorable",
+    "texte": "Le Diable porte (l'attachement, la séduction), La Force traverse (la maîtrise), Le Jugement conclut (renaissance, réveil). Lecture : favorable ; le profil tient, malgré la chute dans les sondages."
+   }
   },
   {
    "nom": "Florian Philippot",
@@ -761,7 +2058,60 @@
    "meta_description": "Florian Philippot : chemin de vie 8 (La Justice), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'octobre donne un nombre central 10 — La Roue de Fortune : le destin qui tourne, le besoin de ne pas être seul. Sa trajectoire politique est une rotation permanente.",
    "droit_texte": "Son côté droit est un 19 — Le Soleil : le don du rayonnement et de l'exemplarité — avec le risque de l'ombre du 19, l'implosion et l'isolement.",
-   "guematrie_texte": "La guématrie 26 correspond au Nom YHVH (יהוה = 26), et se réduit à 8 — La Justice. Le nombre de la droiture et de la fidélité à une ligne."
+   "guematrie_texte": "La guématrie 26 correspond au Nom YHVH (יהוה = 26), et se réduit à 8 — La Justice. Le nombre de la droiture et de la fidélité à une ligne.",
+   "v3": {
+    "ap2027": 9,
+    "ap2027_arc": "L'Ermite",
+    "ap2026": 8,
+    "mois_avril": 13,
+    "mois_avril_arc": "L'Arcane Sans Nom",
+    "mois_mai": 14,
+    "mois_mai_arc": "Tempérance",
+    "indicateurs": [],
+    "secondaires": [
+     "jour réduit 6"
+    ],
+    "verdict": "Résonance",
+    "meta_description": "Florian Philippot : chemin 8, année personnelle 2027 → 9, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 16
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "21",
+      "name": "Le Monde",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_21_World.webp",
+      "num": 21,
+      "meaning": "Accomplissement total, plénitude, ouverture au monde.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "00",
+      "name": "Le Mat",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_00_Fool.webp",
+      "num": 22,
+      "meaning": "Nouveaux départs, audace, besoin de liberté.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "04",
+      "name": "L'Empereur",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_04_Emperor.webp",
+      "num": 4,
+      "meaning": "Stabilité, autorité, réalisation matérielle.",
+      "hits": [],
+      "scrutin": true
+     }
+    ]
+   }
   },
   {
    "nom": "Gilles Platret",
@@ -792,7 +2142,60 @@
    "meta_description": "Gilles Platret : chemin de vie 7 (Le Mystère), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'avril donne un nombre central 4 — L'Empereur : l'ordre, l'autorité, la loi. Son programme d'abrogation et de rétablissement des frontières en porte la marque.",
    "droit_texte": "Son côté droit est un 20 — Le Jugement : le don de la reconnaissance et de la vocation. Le maire de Chalon-sur-Saône se vit en homme qui a mérité sa place.",
-   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la trajectoire propre, hors des appareils qui l'ont formé."
+   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la trajectoire propre, hors des appareils qui l'ont formé.",
+   "v3": {
+    "ap2027": 7,
+    "ap2027_arc": "Le Mystère / Le Chariot",
+    "ap2026": 6,
+    "mois_avril": 11,
+    "mois_avril_arc": "La Force",
+    "mois_mai": 12,
+    "mois_mai_arc": "Le Pendu",
+    "indicateurs": [],
+    "secondaires": [
+     "mois personnel d'avril 11"
+    ],
+    "verdict": "Résonance",
+    "meta_description": "Gilles Platret : chemin 7, année personnelle 2027 → 7, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 12
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "00",
+      "name": "Le Mat",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_00_Fool.webp",
+      "num": 22,
+      "meaning": "Nouveaux départs, audace, besoin de liberté.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "21",
+      "name": "Le Monde",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_21_World.webp",
+      "num": 21,
+      "meaning": "Accomplissement total, plénitude, ouverture au monde.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Natacha Polony",
@@ -823,7 +2226,68 @@
    "meta_description": "Natacha Polony : chemin de vie 5 (L'Hiérophante), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'avril donne un nombre central 4 — L'Empereur : l'ordre, la structure, la langue comme institution. Son « gaullisme social » parle précisément depuis cette carte.",
    "droit_texte": "Son côté droit est un 22 — Le Joker : le don de toutes les possibilités, la liberté de ton. La journaliste n'a jamais été enfermée dans une case.",
-   "guematrie_texte": "La guématrie 32 correspond à Lev (לב), « le cœur », et se réduit à 5 — L'Hiérophante. Le cœur comme lieu de la parole juste."
+   "guematrie_texte": "La guématrie 32 correspond à Lev (לב), « le cœur », et se réduit à 5 — L'Hiérophante. Le cœur comme lieu de la parole juste.",
+   "v3": {
+    "ap2027": 3,
+    "ap2027_arc": "L'Impératrice",
+    "ap2026": 11,
+    "mois_avril": 7,
+    "mois_avril_arc": "Le Mystère / Le Chariot",
+    "mois_mai": 8,
+    "mois_mai_arc": "La Justice",
+    "indicateurs": [],
+    "secondaires": [],
+    "verdict": "Neutre",
+    "meta_description": "Natacha Polony : chemin 5, année personnelle 2027 → 3, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 10
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "03",
+      "name": "L'Impératrice",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_03_Empress.webp",
+      "num": 3,
+      "meaning": "Créativité, communication, abondance.",
+      "hits": [
+       "ticún"
+      ],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "01",
+      "name": "Le Bateleur",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_01_Magician.webp",
+      "num": 1,
+      "meaning": "Potentiel, initiative, astuce.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [
+       "chemin de vie"
+      ],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 1.3,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio",
+    "plus_de_5": false
+   }
   },
   {
    "nom": "Bruno Retailleau",
@@ -853,8 +2317,71 @@
    "pronostic": "Convergence. Accordé à l'année 11 par le chemin et le centre ; sans le 6 de l'alliance ni le 18 de la Lune, il devra les forcer par la campagne.",
    "meta_description": "Bruno Retailleau : chemin de vie 11 (La Force), ticún 7 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de novembre donne un nombre central 11 — La Force, comme son chemin de vie. Double 11 : la fermeté est chez lui une nature autant qu'une doctrine.",
-   "droit_texte": "Son côté droit est un 16 — La Maison-Dieu : le don de la rupture et du coup de foudre politique. L'ordre ancien doit être renversé pour être reconstruit.",
-   "guematrie_texte": "La guématrie 20 correspond à Kaf (כ), la « paume » — le réceptacle, la capacité de contenir. Le nombre de celui qui tient l'État comme on tient un rempart."
+   "droit_texte": "Son côté droit est un 16 — La Maison-Dieu. Dans la lecture de Durán, le 16 est le perfectionniste : l'exigence et l'excellence dans le détail (ombre : l'auto-exigence excessive). Chez Retailleau, ce don se lit dans la rigueur, le goût de l'ordre et une exigence qui ne laisse aucune place au flou.",
+   "guematrie_texte": "La guématrie 20 correspond à Kaf (כ), la « paume » — le réceptacle, la capacité de contenir. Le nombre de celui qui tient l'État comme on tient un rempart.",
+   "v3": {
+    "ap2027": 6,
+    "ap2027_arc": "Les Amoureux",
+    "ap2026": 5,
+    "mois_avril": 10,
+    "mois_avril_arc": "La Roue de Fortune",
+    "mois_mai": 11,
+    "mois_mai_arc": "La Force",
+    "indicateurs": [
+     "chemin de vie",
+     "année personnelle 2027",
+     "nombre central"
+    ],
+    "secondaires": [
+     "mois personnel de mai 11"
+    ],
+    "verdict": "Très favorable",
+    "meta_description": "Bruno Retailleau : chemin 11, année personnelle 2027 → 6, 3/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 12
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "06",
+      "name": "L'Amoureux",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_06_Lovers.webp",
+      "num": 6,
+      "meaning": "Choix, relations, carrefour.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "02",
+      "name": "La Papesse",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_02_High_Priestess.webp",
+      "num": 2,
+      "meaning": "Intuition, mystère, gestation.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 3.6,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio",
+    "plus_de_5": false
+   }
   },
   {
    "nom": "Teddy Riner",
@@ -885,7 +2412,66 @@
    "meta_description": "Teddy Riner : chemin de vie 20 (Le Jugement), ticún 2 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'avril donne un nombre central 4 — L'Empereur : l'ordre, la discipline, le corps maîtrisé. Le tatami est une école de l'Empereur.",
    "droit_texte": "Son côté droit est un 9 — L'Ermite : le don de l'analyse et du calme intérieur. Le champion se retire pour travailler, loin des caméras.",
-   "guematrie_texte": "La guématrie 38 se réduit à 2 — La Papesse : la patience et le savoir gardé. Le nombre de celui qui prépare en silence ses combats."
+   "guematrie_texte": "La guématrie 38 se réduit à 2 — La Papesse : la patience et le savoir gardé. Le nombre de celui qui prépare en silence ses combats.",
+   "v3": {
+    "ap2027": 22,
+    "ap2027_arc": "Le Joker",
+    "ap2026": 21,
+    "mois_avril": 8,
+    "mois_avril_arc": "La Justice",
+    "mois_mai": 9,
+    "mois_mai_arc": "L'Ermite",
+    "indicateurs": [],
+    "secondaires": [],
+    "verdict": "Neutre",
+    "meta_description": "Teddy Riner : chemin 20, année personnelle 2027 → 22, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 14
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "02",
+      "name": "La Papesse",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_02_High_Priestess.webp",
+      "num": 2,
+      "meaning": "Intuition, mystère, gestation.",
+      "hits": [
+       "ticún"
+      ],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "00",
+      "name": "Le Mat",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_00_Fool.webp",
+      "num": 22,
+      "meaning": "Nouveaux départs, audace, besoin de liberté.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "10",
+      "name": "La Roue de Fortune",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_10_Wheel_of_Fortune.webp",
+      "num": 10,
+      "meaning": "Changement de cycle, opportunité, destin.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 1.7,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio",
+    "plus_de_5": false
+   }
   },
   {
    "nom": "Erwan Rohou",
@@ -916,7 +2502,62 @@
    "meta_description": "Erwan Rohou : chemin de vie 16 (La Maison-Dieu), ticún 22 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la mesure, l'équité, la règle. L'ingénieur écologiste parle en normes et en responsabilités.",
    "droit_texte": "Son côté droit est un 7 — Le Mystère : le don de l'analyse et de la vision hors cadre. Le 7 du technicien qui voit ce que le système ne dit pas.",
-   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la trajectoire propre, celle de celui qui n'a pas suivi la voie du parti écologiste."
+   "guematrie_texte": "La guématrie 34 se réduit à 7 — Le Mystère / Le Chariot : la trajectoire propre, celle de celui qui n'a pas suivi la voie du parti écologiste.",
+   "v3": {
+    "ap2027": 20,
+    "ap2027_arc": "Le Jugement",
+    "ap2026": 19,
+    "mois_avril": 6,
+    "mois_avril_arc": "Les Amoureux",
+    "mois_mai": 7,
+    "mois_mai_arc": "Le Mystère / Le Chariot",
+    "indicateurs": [],
+    "secondaires": [
+     "mois personnel d'avril 6"
+    ],
+    "verdict": "Résonance",
+    "meta_description": "Erwan Rohou : chemin 16, année personnelle 2027 → 20, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 12
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "10",
+      "name": "La Roue de Fortune",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_10_Wheel_of_Fortune.webp",
+      "num": 10,
+      "meaning": "Changement de cycle, opportunité, destin.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "02",
+      "name": "La Papesse",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_02_High_Priestess.webp",
+      "num": 2,
+      "meaning": "Intuition, mystère, gestation.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "07",
+      "name": "Le Chariot",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_07_Chariot.webp",
+      "num": 7,
+      "meaning": "Triomphe, maîtrise, déplacement.",
+      "hits": [
+       "côté droit"
+      ],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Fabien Roussel",
@@ -947,7 +2588,68 @@
    "meta_description": "Fabien Roussel : chemin de vie 9 (L'Ermite), ticún 5 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'avril donne un nombre central 4 — L'Empereur : l'ordre, la structure, l'État protecteur. Son programme de recrutements publics est une lettre de cachet adressée à l'Empereur.",
    "droit_texte": "Son côté droit est un 7 — Le Mystère : le don de la vision intérieure et de l'analyse. Le 7 du militant qui a gardé une profondeur spirituelle.",
-   "guematrie_texte": "La guématrie 36 correspond aux Lamed-Vav, les 36 justes de la tradition juive, et se réduit à 9 — L'Ermite. La fidélité à une vérité tenue hors des modes."
+   "guematrie_texte": "La guématrie 36 correspond aux Lamed-Vav, les 36 justes de la tradition juive, et se réduit à 9 — L'Ermite. La fidélité à une vérité tenue hors des modes.",
+   "v3": {
+    "ap2027": 4,
+    "ap2027_arc": "L'Empereur",
+    "ap2026": 3,
+    "mois_avril": 8,
+    "mois_avril_arc": "La Justice",
+    "mois_mai": 9,
+    "mois_mai_arc": "L'Ermite",
+    "indicateurs": [
+     "nombre du nom"
+    ],
+    "secondaires": [],
+    "verdict": "Favorable",
+    "meta_description": "Fabien Roussel : chemin 9, année personnelle 2027 → 4, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 11
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "09",
+      "name": "L'Ermite",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_09_Hermit.webp",
+      "num": 9,
+      "meaning": "Introspection, sagesse, patience.",
+      "hits": [
+       "chemin de vie"
+      ],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "15",
+      "name": "Le Diable",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_15_Devil.webp",
+      "num": 15,
+      "meaning": "Passions, puissance, attachement matériel.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "00",
+      "name": "Le Mat",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_00_Fool.webp",
+      "num": 22,
+      "meaning": "Nouveaux départs, audace, besoin de liberté.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 1.8,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio",
+    "plus_de_5": false
+   }
   },
   {
    "nom": "Serge Tinland",
@@ -978,7 +2680,63 @@
    "meta_description": "Serge Tinland : chemin de vie 9 (L'Ermite), ticún 22 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la mesure et la sanction. Son projet de « République citoyenne » veut juger les élites et rétablir l'équilibre.",
    "droit_texte": "Son côté droit est un 18 — La Lune : le don de lire les rêves et les secrets enfouis. Le 18 est la carte du second tour : il la porte dans son année de naissance.",
-   "guematrie_texte": "La guématrie 27 se réduit à 9 — L'Ermite : la vérité solitaire, l'étude hors des instituts. Le nombre de celui qui écrit seul."
+   "guematrie_texte": "La guématrie 27 se réduit à 9 — L'Ermite : la vérité solitaire, l'étude hors des instituts. Le nombre de celui qui écrit seul.",
+   "v3": {
+    "ap2027": 11,
+    "ap2027_arc": "La Force",
+    "ap2026": 10,
+    "mois_avril": 15,
+    "mois_avril_arc": "Le Diable",
+    "mois_mai": 16,
+    "mois_mai_arc": "La Maison-Dieu",
+    "indicateurs": [
+     "année personnelle 2027",
+     "nombre du nom"
+    ],
+    "secondaires": [],
+    "verdict": "Très favorable",
+    "meta_description": "Serge Tinland : chemin 9, année personnelle 2027 → 11, 2/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 11
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "12",
+      "name": "Le Pendu",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_12_Hanged_Man.webp",
+      "num": 12,
+      "meaning": "Lâcher-prise, sacrifice, renversement de perspective.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "08",
+      "name": "La Justice",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_11_Justice.webp",
+      "num": 8,
+      "meaning": "Équilibre, rigueur, décision karmique.",
+      "hits": [
+       "nombre central"
+      ],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "16",
+      "name": "La Maison Dieu",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_16_Tower.webp",
+      "num": 16,
+      "meaning": "Bouleversement, libération de l'ego, illumination.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   }
   },
   {
    "nom": "Éric Zemmour",
@@ -1009,7 +2767,68 @@
    "meta_description": "Éric Zemmour : chemin de vie 17 (L'Étoile), ticún 1 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois d'août donne un nombre central 8 — La Justice : la loi, le jugement, la sévérité. Son discours procède par condamnations et sentences.",
    "droit_texte": "Son côté droit est un 5 — L'Hiérophante : le don de la parole doctrinale, la transmission d'un récit. L'écrivain polémiste prêche une mémoire.",
-   "guematrie_texte": "La guématrie 35 se réduit à 8 — La Justice : la même carte que son nombre central. Le nombre de la loi et de la balance."
+   "guematrie_texte": "La guématrie 35 se réduit à 8 — La Justice : la même carte que son nombre central. Le nombre de la loi et de la balance.",
+   "v3": {
+    "ap2027": 5,
+    "ap2027_arc": "L'Hiérophante",
+    "ap2026": 22,
+    "mois_avril": 9,
+    "mois_avril_arc": "L'Ermite",
+    "mois_mai": 10,
+    "mois_mai_arc": "La Roue de Fortune",
+    "indicateurs": [
+     "nombre du nom"
+    ],
+    "secondaires": [
+     "jour réduit 4"
+    ],
+    "verdict": "Favorable",
+    "meta_description": "Éric Zemmour : chemin 17, année personnelle 2027 → 5, 1/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 11
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "11",
+      "name": "La Force",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_08_Strength.webp",
+      "num": 11,
+      "meaning": "Maîtrise des instincts, courage, énergie douce.",
+      "hits": [],
+      "scrutin": true
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "14",
+      "name": "Tempérance",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_14_Temperance.webp",
+      "num": 14,
+      "meaning": "Harmonie, guérison, circulation des énergies.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "06",
+      "name": "L'Amoureux",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_06_Lovers.webp",
+      "num": 6,
+      "meaning": "Choix, relations, carrefour.",
+      "hits": [],
+      "scrutin": true
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 3.3,
+    "date": "16/12/2026",
+    "source": "Moyenne VotAntonio",
+    "plus_de_5": false
+   }
   },
   {
    "nom": "Xavier Bertrand",
@@ -1040,7 +2859,155 @@
    "meta_description": "Xavier Bertrand : chemin de vie 9 (L'Ermite), ticún 3 — portrait numérologique et tirage croisé du scrutin 2027.",
    "centre_texte": "Le mois de mars donne un nombre central 3 — L'Impératrice : la création, la communication, le faire grandir. Le président de région a bâti sa carrière sur des projets visibles.",
    "droit_texte": "Son côté droit est un 21 — Le Monde : le don de la vision globale et du réseau. Le 21 relie les territoires et les langues.",
-   "guematrie_texte": "La guématrie 27 se réduit à 9 — L'Ermite : la vérité solitaire, la constance hors des appareils. Le nombre de celui qui avance seul."
+   "guematrie_texte": "La guématrie 27 se réduit à 9 — L'Ermite : la vérité solitaire, la constance hors des appareils. Le nombre de celui qui avance seul.",
+   "v3": {
+    "ap2027": 8,
+    "ap2027_arc": "La Justice",
+    "ap2026": 7,
+    "mois_avril": 12,
+    "mois_avril_arc": "Le Pendu",
+    "mois_mai": 13,
+    "mois_mai_arc": "L'Arcane Sans Nom",
+    "indicateurs": [],
+    "secondaires": [],
+    "verdict": "Neutre",
+    "meta_description": "Xavier Bertrand : chemin 9, année personnelle 2027 → 8, 0/5 indicateurs — pronostic 2027.",
+    "nombre_nom": 8
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "05",
+      "name": "Le Pape",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_05_Hierophant.webp",
+      "num": 5,
+      "meaning": "Enseignement, tradition, bénédiction.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "20",
+      "name": "Le Jugement",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_20_Judgement.webp",
+      "num": 20,
+      "meaning": "Renaissance, appel intérieur, pardon, réveil.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "04",
+      "name": "L'Empereur",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_04_Emperor.webp",
+      "num": 4,
+      "meaning": "Stabilité, autorité, réalisation matérielle.",
+      "hits": [],
+      "scrutin": true
+     }
+    ]
+   }
+  },
+  {
+   "nom": "Jordan Bardella",
+   "slug": "jordan-bardella",
+   "parti": "Rassemblement national",
+   "naissance": "13/09/1995",
+   "hypothese": true,
+   "bio": "Président du Rassemblement national, donné par les sondages comme le candidat du RN si Marine Le Pen était déclarée inéligible. Sa candidature n'est pas déclarée à ce jour.",
+   "profil": {
+    "jour": 13,
+    "mois": 9,
+    "annee": 6,
+    "chemin": 10,
+    "ticun": 2,
+    "guematrie": 37
+   },
+   "arcanes": {
+    "jour": "L'Arcane Sans Nom",
+    "mois": "L'Ermite",
+    "annee": "Les Amoureux",
+    "chemin": "La Roue de Fortune",
+    "ticun": "La Papesse"
+   },
+   "chemin_texte": "Le 10 — La Roue de Fortune : le destin qui tourne, la jeunesse propulsée par un cycle. Bardella incarne le 10 de celui qui monte avec la roue du parti.",
+   "centre_texte": "Le mois de septembre donne un nombre central 9 — L'Ermite : le retrait, l'étude, la maturité avant l'âge. L'image de celui qui écoute d'abord.",
+   "droit_texte": "Son côté droit est un 6 — Les Amoureux : le don du choix de valeur et de la fidélité au clan. Le 6 est l'arcane même du premier tour.",
+   "ticun_texte": "Son ticún 2 — La Papesse : le défi est la patience et le savoir gardé, apprendre à attendre sans brûler les étapes.",
+   "guematrie_texte": "La guématrie 37 se réduit à 1 — Le Bateleur : l'outil et le commencement, le nombre de celui qui hérite une machine et doit apprendre à s'en servir.",
+   "verdict": "Très favorable",
+   "v3": {
+    "ap2027": 6,
+    "ap2027_arc": "Les Amoureux",
+    "ap2026": 5,
+    "mois_avril": 10,
+    "mois_avril_arc": "La Roue de Fortune",
+    "mois_mai": 11,
+    "mois_mai_arc": "La Force",
+    "nombre_nom": 9,
+    "indicateurs": [
+     "année personnelle 2027",
+     "côté droit"
+    ],
+    "secondaires": [
+     "ticún 2"
+    ],
+    "verdict": "Très favorable",
+    "meta_description": "Jordan Bardella (hypothèse RN) : chemin 10, année personnelle 2027 → 6, 2/5 indicateurs — pronostic 2027."
+   },
+   "test2": {
+    "tirage": [
+     {
+      "pos": "atout",
+      "pos_label": "Ce qui porte la candidature",
+      "id": "16",
+      "name": "La Maison Dieu",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_16_Tower.webp",
+      "num": 16,
+      "meaning": "Bouleversement, libération de l'ego, illumination.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "epreuve",
+      "pos_label": "Ce qui la traverse",
+      "id": "17",
+      "name": "L'Étoile",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_17_Star.webp",
+      "num": 17,
+      "meaning": "Espoir, chance, pureté, connexion cosmique.",
+      "hits": [],
+      "scrutin": false
+     },
+     {
+      "pos": "issue",
+      "pos_label": "Ce vers quoi elle tend",
+      "id": "21",
+      "name": "Le Monde",
+      "img": "/images/tarot/rider-waite/RWS_Tarot_21_World.webp",
+      "num": 21,
+      "meaning": "Accomplissement total, plénitude, ouverture au monde.",
+      "hits": [],
+      "scrutin": false
+     }
+    ]
+   },
+   "sondage": {
+    "moyenne": 35,
+    "date": "23/06/2026",
+    "source": "Moyenne PrésiTracker (11 sondages sur 12 mois, dernier le 24/06/2026)",
+    "plus_de_5": true,
+    "atout_rn": true,
+    "lecture": "Atout RN — si Marine Le Pen est déclarée inéligible (pourvoi examiné le 4 mars 2027), Jordan Bardella prend le relais. Année personnelle 2027 = 6 (Les Amoureux) et côté droit 6 : le même double signal que Le Pen. Dernière moyenne connue : 35 % (juin 2026), non testé depuis."
+   },
+   "regard_tarot": {
+    "climat": "Favorable",
+    "texte": "La Maison-Dieu porte (le bouleversement — l'hypothèse même de la substitution), L'Étoile traverse (l'espoir), Le Monde conclut (l'accomplissement total). Lecture : très favorable."
+   }
   }
  ]
 }

@@ -2,39 +2,37 @@
 import Layout from '../../layouts/Layout.astro';
 import data from '../../data/presidentielle-2027.json';
 
-const ORDRE: Record<string, number> = { 'Convergence': 0, 'Passage': 1, 'Résonance': 2, 'Épreuve': 3, 'Non calculable': 4 };
-const candidats = [...data.candidats].sort((a: any, b: any) => {
-  const d = ORDRE[a.verdict] - ORDRE[b.verdict];
-  return d !== 0 ? d : a.nom.localeCompare(b.nom, 'fr');
-});
-const groupes: Record<string, any[]> = {};
-for (const c of candidats) (groupes[c.verdict] ??= []).push(c);
-const comptes = Object.fromEntries(Object.entries(groupes).map(([k, v]) => [k, v.length]));
+const ARCS: Record<number, string> = {
+  1: "Le Bateleur", 2: "La Papesse", 3: "L'Impératrice", 4: "L'Empereur", 5: "L'Hiérophante",
+  6: "Les Amoureux", 7: "Le Mystère / Le Chariot", 8: "La Justice", 9: "L'Ermite",
+  10: "La Roue de Fortune", 11: "La Force", 12: "Le Pendu", 13: "L'Arcane Sans Nom",
+  14: "Tempérance", 15: "Le Diable", 16: "La Maison-Dieu", 17: "L'Étoile", 18: "La Lune",
+  19: "Le Soleil", 20: "Le Jugement", 21: "Le Monde", 22: "Le Joker"
+};
 
-const title = "Spéciale présidentielle 2027 — Les 37 candidats au crible de la numérologie et du tarot";
-const description = "Les 37 candidats déclarés à la présidentielle 2027 : chemin de vie, ticún et tirage croisé du tarot avec les arcanes du scrutin des 18 avril et 2 mai 2027.";
+const filtres = data.candidats
+  .filter((c: any) => c.profil && !c.hypothese && c.sondage?.moyenne >= 5)
+  .sort((a: any, b: any) => b.sondage.moyenne - a.sondage.moyenne);
+const atoutRN = data.candidats.filter((c: any) => c.profil && c.sondage?.atout_rn);
+const panel = [...filtres, ...atoutRN];
+
+const title = "Spéciale présidentielle 2027 — pronostic numérologique";
+const description = "Les candidats à la présidentielle 2027 au-dessus de 5 % dans les sondages de décembre 2026, lus par la numérologie.";
 const url = "https://plateforme-des-mysteres.com/presidentielle-2027/";
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": title,
+  "@type": "WebPage",
+  "name": title,
   "description": description,
-  "author": { "@type": "Person", "name": "BlaiseG.", "url": "https://plateforme-des-mysteres.com/a-propos/" },
-  "inLanguage": "fr",
   "url": url,
-  "mainEntityOfPage": { "@type": "WebPage", "@id": url },
-  "image": "https://plateforme-des-mysteres.com/images/og-default.png",
-  "datePublished": "2026-12-16",
-  "dateModified": "2026-12-16",
-  "publisher": { "@type": "Organization", "name": "Plateforme des Mystères", "url": "https://plateforme-des-mysteres.com" }
+  "inLanguage": "fr"
 };
 ---
 
 <Layout
   title={title}
   description={description}
-  keywords="présidentielle 2027, candidats, numérologie, tarot, chemin de vie, ticún, Raúl Durán, présidentielle française"
   canonicalPath="presidentielle-2027/"
   jsonLd={jsonLd}
   breadcrumb={[
@@ -48,160 +46,147 @@ const jsonLd = {
 
   <h1>Spéciale présidentielle 2027</h1>
   <p class="article-subtitle">
-    Les 37 candidats déclarés passés au crible de la numérologie cabalistique et d'un tirage croisé du tarot —
-    avec les arcanes du scrutin des 18 avril et 2 mai 2027.
+    Les candidats réellement en lice en décembre 2026 — au-dessus de 5 % dans les sondages — passés au crible
+    de la numérologie, avec un pronostic expliqué simplement.
   </p>
 
   <div class="article-meta-bar">
     <span>📅 Décembre 2026</span>
-    <span>📖 12 min de lecture</span>
-    <span>🏷️ Présidentielle 2027 · Numérologie · Tarot</span>
+    <span>🏷️ Présidentielle 2027 · Numérologie</span>
   </div>
 
   <p>
-    À quatre mois du premier tour, ils sont <strong>37 candidats déclarés</strong> à briguer l'Élysée.
-    La numérologie ne dit pas qui gagnera — elle ne remplace pas les sondages ni le vote.
-    Mais elle offre une grille de lecture : celle des archétypes qui structurent une personne et un moment.
-    Ce dossier croise donc deux choses : le profil numérologique de chaque candidat (méthode de Raúl Durán)
-    et le profil du scrutin lui-même, lu comme un tirage de tarot.
+    <strong>En bref :</strong> cinq candidats déclarés dépassent 5 % dans les sondages de décembre 2026, et
+    Jordan Bardella s'y ajoute comme « atout RN » si Marine Le Pen était déclarée inéligible. Pour chacun,
+    on calcule un profil numérologique, on le confronte aux deux nombres qui commandent le scrutin 2027,
+    et on en tire un pronostic en deux niveaux.
   </p>
 
-  <h2>Le scrutin en numérologie</h2>
-
-  <p>Les deux dates du scrutin donnent, selon la même méthode :</p>
-
-  <ul>
-    <li><strong>Premier tour — 18 avril 2027</strong> : 18 + 4 + 11 = 33 → <strong>6</strong>, <strong>Les Amoureux</strong>.
-      L'arcane du choix, de l'alliance et de la valeur. Le pays est invité à choisir ce à quoi il tient.</li>
-    <li><strong>Second tour — 2 mai 2027</strong> : 2 + 5 + 11 = 18, <strong>La Lune</strong>.
-      L'arcane des illusions, de l'image, de l'inconscient collectif : le moment où l'on ne distingue plus le rêve de la promesse.</li>
-    <li><strong>Année 2027</strong> : 2 + 0 + 2 + 7 = <strong>11</strong>, <strong>La Force</strong>.
-      L'énergie de la maîtrise, de l'intuition et de la tenue.</li>
-    <li><strong>Mois d'avril</strong> : <strong>4</strong>, <strong>L'Empereur</strong>.
-      La carte de l'ordre, de la structure et de l'autorité.</li>
-  </ul>
+  <h2>Deux nombres à retenir pour comprendre</h2>
 
   <p>
-    Quatre arcanes dessinent donc l'année : <strong>4 L'Empereur</strong>, <strong>6 Les Amoureux</strong>,
-    <strong>11 La Force</strong>, <strong>18 La Lune</strong>.
-  </p>
-
-  <h2>La méthode</h2>
-
-  <p>
-    Chaque date de naissance est réduite avec les règles du calculateur cabalistique du site :
-    le jour, le mois et l'année sont réduits à 22 maximum en somme de chiffres. Leur somme donne le
-    <strong>chemin de vie</strong> (l'arcane de destinée) ; l'année réduite est le <strong>côté droit</strong> (le don) ;
-    le mois est le <strong>nombre central</strong> ; l'écart décroissant entre les trois composants donne le
-    <strong>ticún</strong> (le défi d'âme). La guématrie est la somme de tous les chiffres de la date.
-  </p>
-
-  <p>
-    Le <strong>tirage croisé</strong> confronte ensuite l'arcane du candidat (son chemin de vie) et son défi (ticún)
-    aux quatre arcanes du scrutin. De cette confrontation naît un verdict :
+    Le calendrier du scrutin donne deux nombres directeurs :
   </p>
 
   <ul>
-    <li><strong>Convergence</strong> — le chemin de vie est l'un des quatre arcanes du scrutin {comptes['Convergence'] ?? 0} candidats.</li>
-    <li><strong>Passage</strong> — le ticún est l'un des quatre arcanes : le scrutin lui impose son nombre comme défi {comptes['Passage'] ?? 0} candidats.</li>
-    <li><strong>Résonance</strong> — le jour, le mois ou l'année de naissance porte l'un des quatre arcanes {comptes['Résonance'] ?? 0} candidats.</li>
-    <li><strong>Épreuve</strong> — aucun nombre de la date ne touche les arcanes du scrutin {comptes['Épreuve'] ?? 0} candidats.</li>
-  </ul>
-
-  <h2>Le palmarès ésotérique</h2>
-
-  <p>
-    Six candidats portent dans leur chemin de vie l'un des arcanes du scrutin 2027 :
-  </p>
-
-  <ul>
-    {groupes['Convergence']?.map((c: any) => (
-      <li>
-        <a href={`/presidentielle-2027/${c.slug}/`} style="color:var(--gold-text);"><strong>{c.nom}</strong></a>
-        ({c.parti}) — chemin de vie {c.profil.chemin}, {c.arcanes.chemin.split(' / ')[0]}
-      </li>
-    ))}
+    <li><strong>6 — Les Amoureux</strong> : c'est le nombre du <strong>premier tour</strong>, le 18 avril 2027
+      (18 + 4 + 11 = 33 → 6). Dans le tarot, cet arcane représente le <em>choix</em>, l'alliance, les valeurs du cœur.</li>
+    <li><strong>11 — La Force</strong> : c'est le nombre de l'<strong>année 2027</strong> (2 + 0 + 2 + 7 = 11).
+      L'arcane de la maîtrise et de la tenue.</li>
   </ul>
 
   <p>
-    Viennent ensuite les candidats du <strong>Passage</strong>, dont le ticún est l'un des arcanes du calendrier —
-    le scrutin les convoque sur leur défi :
+    Pour chaque candidat, on calcule <strong>cinq nombres</strong> à partir de sa date de naissance et de son nom :
   </p>
 
   <ul>
-    {groupes['Passage']?.map((c: any) => (
-      <li>
-        <a href={`/presidentielle-2027/${c.slug}/`} style="color:var(--gold-text);"><strong>{c.nom}</strong></a>
-        ({c.parti}) — ticún {c.profil.ticun}, {c.arcanes.ticun.split(' / ')[0]}
-      </li>
-    ))}
+    <li><strong>Chemin de vie</strong> — le nombre de destinée (somme du jour, du mois et de l'année de naissance réduits à 22 maximum).</li>
+    <li><strong>Année personnelle 2027</strong> — le climat de l'année de l'élection pour lui : jour + mois + 11 (11 = 2027).</li>
+    <li><strong>Nombre central</strong> — le mois de naissance : sa manière d'être au quotidien.</li>
+    <li><strong>Côté droit</strong> — l'année de naissance réduite : le don, la ressource que la personne apporte (un apport, pas un jugement).</li>
+    <li><strong>Nombre du nom</strong> — la somme des lettres de son prénom et de son nom (méthode pythagoricienne).</li>
   </ul>
 
-  <h2>Les 37 candidats</h2>
+  <p>
+    <strong>Chaque fois que l'un de ces cinq nombres tombe sur 6 ou 11, c'est un « accord » avec le scrutin.</strong>
+    Deux accords ou plus donnent un pronostic <strong>très favorable</strong> ; un seul accord donne
+    <strong>favorable</strong>.
+  </p>
+
+  <h2>Le pronostic des candidats en lice</h2>
+
+  <p>
+    Filtre retenu : les candidats déclarés qui dépassent <strong>5 %</strong> dans la moyenne des sondages du
+    16 décembre 2026 (moyenne VotAntonio, 14 sondages sur 30 jours). Jordan Bardella, non déclaré, est ajouté
+    comme <strong>atout RN</strong> : il prendrait le relais si Marine Le Pen était déclarée inéligible
+    (pourvoi examiné le 4 mars 2027, décision attendue début avril).
+  </p>
 
   <table>
     <thead>
-      <tr>
-        <th>Candidat</th>
-        <th>Parti</th>
-        <th>Chemin de vie</th>
-        <th>Ticún</th>
-        <th>Verdict</th>
-      </tr>
+      <tr><th>Candidat</th><th>Parti</th><th>Moyenne 1er tour</th><th>30 jours</th><th>Pronostic numérologique</th><th>Regard du tarot</th></tr>
     </thead>
     <tbody>
-      {candidats.map((c: any) => (
+      {filtres.map((c: any) => (
         <tr>
-          <td>
-            {c.profil
-              ? <a href={`/presidentielle-2027/${c.slug}/`} style="color:var(--gold-text);">{c.nom}</a>
-              : c.nom}
-          </td>
+          <td><a href={`/presidentielle-2027/${c.slug}/`} style="color:var(--gold-text);">{c.nom}</a></td>
           <td>{c.parti}</td>
-          <td>{c.profil ? `${c.profil.chemin} — ${c.arcanes.chemin.split(' / ')[0]}` : '—'}</td>
-          <td>{c.profil ? `${c.profil.ticun} — ${c.arcanes.ticun.split(' / ')[0]}` : '—'}</td>
-          <td>{c.verdict}</td>
+          <td>{c.sondage.moyenne} %</td>
+          <td>{c.sondage.evolution30j > 0 ? '+' : ''}{c.sondage.evolution30j} pt</td>
+          <td><strong>{c.v3.verdict}</strong> ({c.v3.indicateurs.length}/5 accords)</td>
+          <td>{c.regard_tarot?.climat ?? '—'}</td>
+        </tr>
+      ))}
+      {atoutRN.map((c: any) => (
+        <tr>
+          <td><a href={`/presidentielle-2027/${c.slug}/`} style="color:var(--gold-text);">{c.nom}</a> <em>— atout RN</em></td>
+          <td>Rassemblement national</td>
+          <td>{c.sondage.moyenne} % <small>({c.sondage.date})</small></td>
+          <td>—</td>
+          <td><strong>{c.v3.verdict}</strong> ({c.v3.indicateurs.length}/5 accords)</td>
+          <td>{c.regard_tarot?.climat ?? '—'}</td>
         </tr>
       ))}
     </tbody>
   </table>
 
-  <h2>Sans date de naissance publique</h2>
+  <h3>Candidat par candidat</h3>
+
+  {panel.map((c: any) => (
+    <section>
+      <h4>{c.nom} — {c.parti}{c.hypothese && ' — atout RN'}</h4>
+      <p>
+        <strong>{c.sondage.moyenne} %</strong> au premier tour{c.sondage.date !== '16/12/2026' && ` (dernière moyenne connue, ${c.sondage.date})`}{c.sondage.evolution30j !== undefined && ` (${c.sondage.evolution30j > 0 ? '+' : ''}${c.sondage.evolution30j} pt sur 30 jours)`}.
+        Naissance : le {c.naissance}.
+      </p>
+
+      <ul>
+        <li>Chemin de vie : {c.profil.chemin} — {c.arcanes.chemin.split(' / ')[0]} {c.v3.indicateurs.includes('chemin de vie') ? '✓ (6 ou 11)' : ''}</li>
+        <li>Année personnelle 2027 : {c.v3.ap2027} — {c.v3.ap2027_arc.split(' / ')[0]} {c.v3.indicateurs.includes('année personnelle 2027') ? '✓ (6 ou 11)' : ''}</li>
+        <li>Nombre central : {c.profil.mois} — {c.arcanes.mois.split(' / ')[0]} {c.v3.indicateurs.includes('nombre central') ? '✓ (6 ou 11)' : ''}</li>
+        <li>Côté droit : {c.profil.annee} — {c.arcanes.annee.split(' / ')[0]} {c.v3.indicateurs.includes('côté droit') ? '✓ (6 ou 11)' : ''}</li>
+        <li>Nombre du nom : {c.v3.nombre_nom} — {ARCS[c.v3.nombre_nom]} {c.v3.indicateurs.includes('nombre du nom') ? '✓ (6 ou 11)' : ''}</li>
+      </ul>
+
+      <p>
+        <strong>Accords avec le scrutin : {c.v3.indicateurs.length} sur 5</strong>
+        {c.v3.indicateurs.length > 0 && ` (${c.v3.indicateurs.join(', ')})`}.
+        {c.v3.verdict === 'Très favorable' && ' Deux accords ou plus : le profil est fortement accordé au calendrier du scrutin.'}
+        {c.v3.verdict === 'Favorable' && " Un seul accord : un point d'appui net, sans que l'ensemble du profil soit aligné."}
+      </p>
+
+      {c.regard_tarot && (
+        <p>
+          <strong>Regard du tarot (3 cartes)</strong> — {c.test2.tirage.map((t: any) => t.name).join(' → ')}.
+          {" "}{c.regard_tarot.texte}
+        </p>
+      )}
+
+      <p>{c.sondage.lecture}</p>
+      <p><a href={`/presidentielle-2027/${c.slug}/`} style="color:var(--gold-text);">Fiche complète de {c.nom} →</a></p>
+    </section>
+  ))}
+
+  <h2>Ce qui reste hors du panel</h2>
 
   <p>
-    Cinq candidats déclarés n'ont pas de date de naissance exacte publiée à ce jour : ils ne peuvent donc pas
-    recevoir de profil numérologique et figurent dans le tableau sans chiffres, par honnêteté de méthode.
+    Sont écartés du pronostic les candidats sous 5 % dans les sondages de décembre 2026 (Retailleau 3,6 %,
+    Attal 3,5 %, Zemmour 3,3 %, Villepin 2,3 %, Dupont-Aignan 1,9 %, Roussel 1,8 %, Riner 1,7 %,
+    Asselineau 1,5 %, Polony 1,3 %, Arthaud 0,8 %) ainsi que les cinq candidats déclarés sans date de naissance
+    publique. François Hollande est testé à 8,0 % mais n'est pas candidat déclaré.
+    Chaque candidat déclaré conserve par ailleurs sa fiche numérologique complète.
   </p>
 
-  <ul>
-    {groupes['Non calculable']?.map((c: any) => (
-      <li><strong>{c.nom}</strong> ({c.parti}) — {c.bio}</li>
-    ))}
-  </ul>
-
-  <h2>Périmètre et sources</h2>
-
-  <ul>
-    <li>Liste arrêtée au <strong>16 décembre 2026</strong> : candidats déclarés non retirés, d'après le trombinoscope
-      <a href="https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html" rel="nofollow noopener" target="_blank" style="color:var(--gold-text);">franceinfo</a>
-      (37 candidats au 3 décembre 2026), complété par la page Wikipédia « Candidatures à l'élection présidentielle française de 2027 ».</li>
-    <li><strong>Marine Tondelier</strong>, encore comptée parmi les 37 le 3 décembre, s'est retirée le 13 décembre 2026 après le ralliement des Écologistes à Jean-Luc Mélenchon : elle n'est pas dans ce dossier.</li>
-    <li><strong>Xavier Bertrand</strong>, absent du trombinoscope franceinfo au 3 décembre mais déclaré sur Wikipédia, est inclus.</li>
-    <li>Les dates de naissance viennent de Wikipédia et Wikidata, complétées par la presse pour quatre candidatures (Chevé, Collovati, Mikolajczak, Tinland).</li>
-    <li>La liste officielle ne sera connue qu'après les 500 parrainages, publiés par le Conseil constitutionnel au plus tard quatre semaines avant le premier tour.</li>
-  </ul>
-
-  <hr>
+  <h2>Le rôle du tarot</h2>
 
   <p>
-    <em>Lecture symbolique : la numérologie et le tarot ne prédisent pas un résultat électoral.
-    Ils proposent une grille de lecture des tempéraments et des moments — à prendre comme telle.</em>
+    Le pronostic reste numérologique : seuls les accords 6 ou 11 décident du « très favorable » ou du « favorable ».
+    Le tirage de trois cartes (l'atout, l'épreuve, l'issue) est lu en <strong>regard de confirmation</strong> :
+    quand l'issue est une lame de chute — comme La Maison-Dieu pour Jean-Luc Mélenchon —, elle contredit la
+    numérologie et invite à corriger le pronostic.
   </p>
 
-  <p>
-    🔢 Calculez votre propre profil avec le <a href="/numerologie/cabalistique/" style="color:var(--gold-text);">calculateur de numérologie cabalistique</a> ·
-    🔮 Tirez les cartes sur la page <a href="/tarologie/" style="color:var(--gold-text);">tarologie</a>
-  </p>
+  <p><em>Lecture symbolique : la numérologie ne prédit pas un vote. Elle propose une grille de lecture des tempéraments et des moments.</em></p>
 
 </article>
 </Layout>
